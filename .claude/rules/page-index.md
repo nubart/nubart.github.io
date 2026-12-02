@@ -371,6 +371,9 @@
 - PT-BR: (still pending)
 - JA: (still pending)
 
+### Mehrsprachigkeit wird bezahlbar: Rosa Sala Rose im Interview mit dem IHK-Magazin Berlin
+- DE: de/blog/interview-ihk-berlin-mehrsprachigkeit-bezahlbar.html (2026-12-02; DE-only, SEO/GEO and backlink support for the BW Berliner Wirtschaft article of 2026-12-02; lives in de/blog/ unlike other articles; no translations planned)
+
 ## Product Pages
 
 ### Nubart LIVE
