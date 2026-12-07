@@ -2192,7 +2192,11 @@ section {
 .translate-lp-dark h2, .translate-lp-darker h2 { color: #fff; }
 .translate-lp-dark h3, .translate-lp-darker h3 { color: #fff; }
 .translate-lp-dark p, .translate-lp-darker p { color: #ccc; }
-.translate-lp-card { height: 100%; padding: 1.5rem; background: #243340; border: 1px solid #2ec4b6; border-radius: .375rem; }
+.translate-lp-card { height: 100%; padding: 1.5rem; background: linear-gradient(160deg, #2a3d4c 0%, #1f2e3a 100%); border: 1px solid rgba(46, 196, 182, .35); border-top: 4px solid #2ec4b6; border-radius: .5rem; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.translate-lp-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(0, 0, 0, .35); border-color: #2ec4b6; }
+.translate-lp-icon { width: 48px; height: 48px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(46, 196, 182, .15); color: #2ec4b6; font-size: 1.4rem; }
+.translate-lp-step { background: #2ec4b6; color: #121d24; font-size: 1.3rem; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .translate-lp-card { transition: none; } .translate-lp-card:hover { transform: none; } }
 .translate-lp-card h4 { color: #2ec4b6; font-size: 1.15rem; font-weight: 700; }
 .translate-lp-card p:last-child { margin-bottom: 0; }
 .translate-lp-link { color: #2ec4b6; }
@@ -2201,3 +2205,15 @@ section {
 .translate-lp-figure figcaption { color: #fff; }
 .translate-lp-card p.translate-lp-small { color: #aaa; font-size: .9rem; }
 .translate-video-poster { object-fit: cover; }
+
+/*--------------------------------------------------------------
+# Testimonials with brand gradient (replaces the grey photo overlay)
+# Same teal-to-brown gradient as the Nubart LIVE page.
+# Light overlay keeps white text above WCAG 4.5:1 contrast.
+--------------------------------------------------------------*/
+.testimonials.testimonials-gradient {
+    background: linear-gradient(135deg, #028a8c 0%, #783119 100%);
+}
+.testimonials.testimonials-gradient::before {
+    background: rgba(0, 0, 0, 0.2);
+}
