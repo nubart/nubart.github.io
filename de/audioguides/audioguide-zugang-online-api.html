@@ -45,363 +45,196 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
     <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-
-
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=7" rel="stylesheet">
 
-    <style>
-        /* Page-specific: lightweight process-flow diagram for the API integration overview.
-           Scoped locally since this pattern isn't part of custom.css yet. */
-        .nubart-flow-diagram {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: stretch;
-            justify-content: center;
-            gap: 0;
-        }
-        .nubart-flow-step {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            width: 110px;
-            padding: 0.75rem 0.5rem;
-        }
-        .nubart-flow-step i {
-            font-size: 1.8rem;
-            color: #028a8c;
-            margin-bottom: 0.4rem;
-        }
-        .nubart-flow-step span {
-            font-size: 0.85rem;
-            line-height: 1.3;
-        }
-        .nubart-flow-arrow {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #6ec7ba;
-            font-size: 1.3rem;
-            width: 22px;
-        }
-        /* On desktop the diagram breaks out symmetrically beyond the narrow
-           text column so all five steps sit on one line without overflowing. */
-        @media (min-width: 768px) {
-            .nubart-flow-diagram {
-                width: calc(100% + 240px);
-                margin-left: -120px;
-                margin-right: -120px;
-            }
-        }
-        @media (max-width: 767px) {
-            .nubart-flow-diagram { flex-direction: column; }
-            .nubart-flow-step { width: 100%; }
-            .nubart-flow-arrow { transform: rotate(90deg); width: 100%; height: 20px; }
-        }
-    </style>
-
-
-    <!-- =======================================================
-    * Template Name: Dewi - v4.6.0
-    * Template URL: https://bootstrapmade.com/dewi-free-multi-purpose-html-template/
-    * Author: BootstrapMade.com
-    * License: https://bootstrapmade.com/license/
-    ======================================================== -->
 </head>
 
-<body>
-
-
-<!-- ======= Header ======= -->
-<header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown primary-menu">
-                    <a href="#"><span>Produkte</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul style="text-align: left;">
-                        <li>
-                            <a href="../audioguides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">QR-basierte Multimedia-Audioguides (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="../personenfuehrungsanlage-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Gruppenführungssystem mit KI-Übersetzung in Echtzeit</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="../audioguides/fuer-bootsfahrten-und-schiffstouren.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="../simultan-uebersetzung-ki/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audioguides/ar-quiz-spiel.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interaktives AR-Spiel und Quiz für Audioguides</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="https://www.nubart.eu/de/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../ueber-uns.html">Über uns</a></li>
-                        <li><a href="../kontakt.html">Kontakt zu Nubart</a></li>
-                    </ul>
-                </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
-
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="/">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../he/">עִברִית</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i
-                        class="bi bi-headphones product-icon"></i>&nbsp<span>NUBART GUIDE</span></li>
-                <li class="dropdown d-md-none">
-                    <a href="#"><span>Inhaltsproduktion</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="produktion/">Unser Prozess für die Inhaltsproduktion</a></li>
-                        <li><a href="produktion/was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
-                    </ul>
-                </li>
-
-                <li class="d-md-none"><a
-                        href="#" onclick="ZohoLightbox.open(); return false;">Angebot
-                    anfordern</a></li>
-
-            </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
-        </nav>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #6ec7ba">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="../audioguides/" style="font-size: 20px;">
-                        <i class="bi bi-headphones" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>NUBART GUIDE:</b>
-                    </a>
-                </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li class="dropdown secondary-menu" style="margin-right: 22px;">
-                        <a href="#"><span>Anwendungsfälle</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../audioguides/">Museen</a></li>
-                            <li><a href="../audioguides/fuer-zoos.html">Zoos & Tiergärten</a></li>
-                            <li><a href="../audioguides/fuer-bootsfahrten-und-schiffstouren.html">Bootsfahrten
-                                und Schiffstouren</a></li>
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Zum Hauptinhalt springen</a>
+<!-- nubart:header:start -->
+<header class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../de/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – Startseite"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Hauptmenü" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Hauptnavigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkte <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/audioguides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>QR-basierte Multimedia-Audioguides (PWA)</small></span></a></li>
+                            <li><a href="../../de/personenfuehrungsanlage-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Gruppenführungssystem mit KI-Übersetzung in Echtzeit</small></span></a></li>
+                            <li><a href="../../de/audioguides/fuer-bootsfahrten-und-schiffstouren.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</small></span></a></li>
+                            <li><a href="../../de/simultan-uebersetzung-ki/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</small></span></a></li>
+                            <li><a href="../../de/audioguides/ar-quiz-spiel.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interaktives AR-Spiel und Quiz für Audioguides</small></span></a></li>
+                            <li><a href="../../de/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</small></span></a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;">
-                        <a href="../audioguides/multimedia.html">Multimedia-Elemente</a>
-                    </li>
-                    <li class="dropdown" style="margin-right: 22px;">
-                        <a href="#"><span>Content-Produktion</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a href="../../de/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/ueber-uns.html">Über uns</a></li>
+                            <li><a href="../../de/kontakt.html">Kontakt zu Nubart</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Sprachen</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
+                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile">
+                    <details name="nb-site-navigation">
+                        <summary>Content-Produktion <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="produktion/">Unser Produktionsprozess</a></li>
                             <li><a href="produktion/was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;">
-                        <a href="../audioguides/barrierefrei.html">Barrierefreiheit</a>
-                    </li>
-
-                    <li><a class="nav-link scrollto" href="../kunden/">Kunden</a></li>
-                    <li style="margin-right: 30px;">
-                        <a class="getstarted scrollto"
-                           href="#" onclick="ZohoLightbox.open(); return false;">Angebot anfordern</a>
-                    </li>
-                </ul>
-            </div>
+                    </details>
+                </li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Angebot anfordern</a></li>
+<!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
 </header>
-<main id="main">
-
-    <!-- ======= Breadcrumbs ======= -->
-    <div class="d-md-none" style="height: 60px;"></div>
-    <section class="breadcrumbs d-none d-md-block">
-        <div class="container">
-            <ol>
-                <li><a href="../">Startseite</a></li>
-                <li><a href=".">Nubart GUIDE</a></li>
-                <li>Nubart GUIDE-Zugänge über Ihren Online-Shop verkaufen</li>
-            </ol>
+<!-- nubart:header:end -->
+<main id="main" class="nb-article" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense" aria-label="Nubart GUIDE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
+            <div class="nb-product-nav__links" id="secondary-menu-items">
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Anwendungsfälle <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../audioguides/">Museen</a></li>
+                        <li><a href="fuer-zoos.html">Zoos &amp; Tiergärten</a></li>
+                        <li><a href="fuer-bootsfahrten-und-schiffstouren.html">Bootsfahrten und Schiffstouren</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="multimedia.html">Multimedia-Elemente</a>
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Content-Produktion <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="produktion/">Unser Produktionsprozess</a></li>
+                        <li><a href="produktion/was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="barrierefrei.html">Barrierefreiheit</a>
+                <a class="nb-product-nav__extra" href="../kunden/">Kunden</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Angebot anfordern</a>
+            </div>
         </div>
-    </section>
-    <!-- End Breadcrumbs -->
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-2">
-                    <div>
-
-                        <img src="../../assets/img/team/nubart-profile.webp" class="img-thumbnail rounded-circle d-none d-lg-block"
-                             style="margin-right:30px;" width="45%" alt="Nubart">
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Nubarts Team</h4>
-                        <p class="nubart-blog-author">IT-Entwicklung</p>
-
-                    </div>
+    </nav>
+    <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+        <div class="nb-wrap">
+            <nav class="nb-breadcrumb" aria-label="Brotkrumennavigation">
+                <a class="nb-link" href="../">Startseite</a>
+                <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <a class="nb-link" href="./">Nubart GUIDE</a>
+                <svg class="nb-icon d-none d-md-block" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <span class="nb-breadcrumb__context ms-0" aria-current="page">Leitfaden Online-Shop-Integration</span>
+            </nav>
+            <h1 class="nb-title nb-title--display">Nubart GUIDE-Zugänge über Ihren Online-Shop verkaufen – Implementierungsleitfaden</h1>
+            <div class="nb-article__byline">
+                <img src="../../assets/img/team/nubart-profile.webp?v=2" width="325" height="325" alt="">
+                <p><strong>Nubarts Team</strong><br>IT-Entwicklung</p>
+            </div>
+        </div>
+    </header>
+    <div class="nb-wrap nb-article__layout">
+        <div class="nb-article__opening">
+            <p class="nb-lede nb-article__intro">Auf dieser Seite erfahren Sie, was Ihr Museum wissen sollte, bevor Sie Ihren Webentwickler oder Ticketing-Anbieter mit der Anbindung Ihres Online-Shops an Nubart GUIDE beauftragen. Sie erklärt, wie die Integration funktioniert, was Ihr Entwickler benötigt, wie Sie Ihre API-Zugangsdaten sicher weitergeben und welches wichtige Implementierungsdetail spätere Probleme für Ihre Besucher vermeidet.</p>
+            <div class="nb-card nb-article__callout mt-4">
+                <p><strong>Für Ihren Entwickler:</strong> Alle technischen Details (Authentifizierung, Endpunkte sowie Anfrage- und Antwortformat) finden Sie in der Dokumentation der Nubart-LWAC-API. Leiten Sie den folgenden Link direkt an die Person weiter, die die Integration umsetzt.</p>
+                <div class="nb-actions mt-3">
+                    <a class="nb-button" href="../../lwac-api-documentation.html">Dokumentation der Nubart-LWAC-API öffnen</a>
                 </div>
-                <div class="col-md-8 nubart-blog">
+            </div>
+        </div>
+        <div class="nb-article__rail">
+            <nav class="nb-card nb-article__toc" aria-labelledby="nb-guide-api-toc">
+                <h2 class="nb-card__title" id="nb-guide-api-toc">Inhalt</h2>
+                <ul role="list">
+                    <li><a class="nb-link" href="#before-you-start">Bevor Sie beginnen</a></li>
+                    <li><a class="nb-link" href="#api-delivery">Was die API tatsächlich liefert</a></li>
+                    <li><a class="nb-link" href="#api-key">So erhalten Sie Ihren API-Schlüssel</a></li>
+                    <li><a class="nb-link" href="#ticket-link-and-qr-code">Das entscheidende Implementierungsdetail: Zeigen Sie immer sowohl den Link als auch den QR-Code an</a></li>
+                    <li><a class="nb-link" href="#two-devices">Was passiert, wenn ein Besucher den Link auf zwei verschiedenen Geräten öffnet?</a></li>
+                    <li><a class="nb-link" href="#token-activation">Wie die Aktivierung von Token Sie davor schützt, für einen technischen Fehler bezahlen zu müssen</a></li>
+                    <li><a class="nb-link" href="#activated-tokens-and-usage">So prüfen Sie aktivierte Token und die Nutzung</a></li>
+                    <li><a class="nb-link" href="#lower-usage-rate">Warum könnte meine Nutzungsrate niedriger als erwartet sein?</a></li>
+                    <li><a class="nb-link" href="#guide-changes">Muss dafür der Audioguide geändert werden?</a></li>
+                    <li><a class="nb-link" href="#running-out-of-codes">Was passiert, wenn meine Zugangscodes aufgebraucht sind?</a></li>
+                    <li><a class="nb-link" href="#integration-questions">Fragen zur Integration?</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="nb-article__body">
+            <div class="nb-card nb-article__callout mt-0">
+                <h2 class="nb-card__title" id="before-you-start">Bevor Sie beginnen</h2>
+                <p class="mb-2">Bevor Sie Ihren Entwickler mit der API-Integration beauftragen, stellen Sie bitte sicher, dass Folgendes vorhanden ist:</p>
+                <ul>
+                    <li>Ein <a class="nb-link" href="https://www.nub.art/customer/login" rel="nofollow noopener" target="_blank">Administratorkonto</a> im Nubart-Kundenportal</li>
+                    <li>Ein existierendes Modul, das online verkauft werden soll</li>
+                    <li>Eine Entscheidung darüber, wer den API-Schlüssel abrufen soll (siehe unten)</li>
+                    <li>Der Link zur Dokumentation der Nubart-LWAC-API (siehe oben) bereit zur Weitergabe an Ihren Entwickler</li>
+                </ul>
+            </div>
 
-                    <h1>Nubart GUIDE-Zugänge über Ihren Online-Shop verkaufen – Implementierungsleitfaden</h1>
+            <ol class="nb-steps nb-card nb-article__callout nb-article__process" role="list" aria-label="Ablauf beim Online-Ticketkauf">
+                <li>Besucher kauft Ticket</li>
+                <li>Online-Shop fordert Zugangscode an</li>
+                <li>Nubart-API liefert Code</li>
+                <li>Ticket enthält QR-Code und Direktlink</li>
+                <li>Besucher öffnet Audioguide</li>
+            </ol>
 
-                    <p class="lead">Auf dieser Seite erfahren Sie, was Ihr Museum wissen sollte, bevor Sie Ihren Webentwickler oder Ticketing-Anbieter mit der Anbindung Ihres Online-Shops an Nubart GUIDE beauftragen. Sie erklärt, wie die Integration funktioniert, was Ihr Entwickler benötigt, wie Sie Ihre API-Zugangsdaten sicher weitergeben und welches wichtige Implementierungsdetail spätere Probleme für Ihre Besucher vermeidet.</p>
-
-                    <div class="alert alert-info">
-                        <strong>Für Ihren Entwickler:</strong> Alle technischen Details (Authentifizierung, Endpunkte sowie Anfrage- und Antwortformat) finden Sie in der Dokumentation der Nubart-LWAC-API. Leiten Sie den folgenden Link direkt an die Person weiter, die die Integration umsetzt.
-                        <div class="mt-3">
-                            <a href="../../lwac-api-documentation.html" class="btn btn-primary text-white">
-                                <i class="bi bi-file-earmark-code"></i>&nbsp; Dokumentation der Nubart-LWAC-API öffnen
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="alert alert-light border" style="border-left: 4px solid #028a8c !important;">
-                        <h3 class="h5 mt-0 mb-2">Bevor Sie beginnen</h3>
-                        <p class="mb-2">Bevor Sie Ihren Entwickler mit der API-Integration beauftragen, stellen Sie bitte sicher, dass Folgendes vorhanden ist:</p>
-                        <ul class="list-unstyled mb-0">
-                            <li><i class="bi bi-check2-circle" style="color:#028a8c;"></i>&nbsp; Ein <a href="https://www.nub.art/customer/login" rel="nofollow" target="_blank">Administratorkonto</a> im Nubart-Kundenportal</li>
-                            <li><i class="bi bi-check2-circle" style="color:#028a8c;"></i>&nbsp; Ein existierendes Modul, das online verkauft werden soll</li>
-                            <li><i class="bi bi-check2-circle" style="color:#028a8c;"></i>&nbsp; Eine Entscheidung darüber, wer den API-Schlüssel abrufen soll (siehe unten)</li>
-                            <li><i class="bi bi-check2-circle" style="color:#028a8c;"></i>&nbsp; Der Link zur Dokumentation der Nubart-LWAC-API (siehe oben) bereit zur Weitergabe an Ihren Entwickler</li>
-                        </ul>
-                    </div>
-                    <div class="nubart-flow-diagram my-4">
-                        <div class="nubart-flow-step"><i class="bi bi-ticket-perforated"></i><span>Besucher kauft Ticket</span></div>
-                        <div class="nubart-flow-arrow"><i class="bi bi-arrow-right"></i></div>
-                        <div class="nubart-flow-step"><i class="bi bi-cloud-arrow-up"></i><span>Online-Shop fordert Zugangscode an</span></div>
-                        <div class="nubart-flow-arrow"><i class="bi bi-arrow-right"></i></div>
-                        <div class="nubart-flow-step"><i class="bi bi-cloud-arrow-down"></i><span>Nubart-API liefert Code</span></div>
-                        <div class="nubart-flow-arrow"><i class="bi bi-arrow-right"></i></div>
-                        <div class="nubart-flow-step"><i class="bi bi-qr-code"></i><span>Ticket enthält QR-Code und Direktlink</span></div>
-                        <div class="nubart-flow-arrow"><i class="bi bi-arrow-right"></i></div>
-                        <div class="nubart-flow-step"><i class="bi bi-headphones"></i><span>Besucher öffnet Audioguide</span></div>
-                    </div>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <h2>Was die API tatsächlich liefert</h2>
+            <h2 id="api-delivery">Was die API tatsächlich liefert</h2>
 
                     <p>Die API erstellt keine andere Version von Nubart GUIDE. Sie liefert lediglich den gleichen sicheren Zugangscode in digitaler Form, statt ihn auf einer physischen Karte bereitzustellen. Anstatt dem Besucher am Ticketschalter eine Karte auszuhändigen, fordert Ihr Online-Shop den Code zum Zeitpunkt des Kaufs bei Nubart an und stellt ihn dem Besucher als Teil seines Tickets zur Verfügung.</p>
 
                     <p>Alles, was die Kartenversion auszeichnet – Nicht-Übertragbarkeit, kein Login, keine App – funktioniert in der digitalen Version genauso.</p>
 
-                    <h2>So erhalten Sie Ihren API-Schlüssel</h2>
+                    <h2 id="api-key">So erhalten Sie Ihren API-Schlüssel</h2>
 
                     <p>Für die Anbindung Ihres Online-Shops benötigt Ihr Webentwickler Ihren API-Schlüssel. Aus Sicherheitsgründen haben wir als Nubart-Mitarbeiter keinen Zugriff auf diesen Schlüssel. <strong>Nur Benutzer mit der Rolle „Admin“ können den API-Schlüssel abrufen.</strong> Das bedeutet in der Praxis, dass vor Beginn der Implementierung zunächst ein zusätzlicher Schritt erforderlich ist, um den Schlüssel Ihrem Webentwickler zur Verfügung zu stellen.</p>
 
-                    <figure class="figure">
-                        <img src="../../assets/img/api-how-to-get-key.png"
-                             class="figure-img img-fluid rounded" alt="Dropdown-Menü im Kundenportal mit dem Menüpunkt zum Abrufen des API-Schlüssels für Administratoren">
-                        <figcaption class="figure-caption">Benutzer mit Administratorrechten können den API-Schlüssel über dieses Menü im Nubart-Kundenportal abrufen.</figcaption>
+                    <figure class="nb-article__figure nb-article__figure--detail">
+                        <img src="../../assets/img/api-how-to-get-key.png" width="443" height="268"
+                             loading="lazy" decoding="async" alt="Dropdown-Menü im Kundenportal mit dem Menüpunkt zum Abrufen des API-Schlüssels für Administratoren">
+                        <figcaption>Benutzer mit Administratorrechten können den API-Schlüssel über dieses Menü im Nubart-Kundenportal abrufen.</figcaption>
                     </figure>
 
-                    <h3>Option 1: Geben Sie Ihrem Webentwickler vorübergehend Administratorrechte</h3>
+                    <h3 id="temporary-admin-access">Option 1: Geben Sie Ihrem Webentwickler vorübergehend Administratorrechte</h3>
 
                     <p>Am einfachsten ist es, Ihren Webentwickler in Ihr Nubart-Kundenportal einzuladen. Dort kann er den API-Schlüssel selbst abrufen. Dies ist im Reiter „Mitarbeiter“ möglich. Der Nachteil besteht darin, dass Ihr Webentwickler dadurch nicht nur Zugriff auf den API-Schlüssel erhält, sondern vollständige Administratorrechte. Er kann also beispielsweise auch die Nutzungsstatistiken Ihres Audioguides einsehen. Wenn Sie diesen Zugriff nicht dauerhaft gewähren möchten, können Sie nach Abschluss der Implementierung zum Reiter „Mitarbeiter“ zurückkehren und den Benutzer dort wieder sperren.</p>
 
-                    <h3>Option 2: Ein Administrator ruft den Schlüssel ab und gibt ihn sicher weiter</h3>
+                    <h3 id="secure-key-sharing">Option 2: Ein Administrator ruft den Schlüssel ab und gibt ihn sicher weiter</h3>
 
                     <p>Wenn Sie Ihrem Webentwickler keinen Zugang zum Kundenportal gewähren möchten, kann sich stattdessen ein Benutzer mit Admin-Rechten anmelden, den API-Schlüssel kopieren und ihn auf einem sicheren Weg weitergeben.</p>
 
@@ -415,7 +248,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>Für welche Methode Sie sich auch entscheiden: Wichtig ist, den vollständigen API-Schlüssel niemals als Klartext in einer einzigen E-Mail oder Chat-Nachricht zu versenden. Die Aufteilung auf verschiedene Kommunikationswege oder Zeitpunkte erhöht die Sicherheit erheblich.</p>
 
-                    <h2>Das entscheidende Implementierungsdetail: Zeigen Sie immer sowohl den Link als auch den QR-Code an</h2>
+                    <h2 id="ticket-link-and-qr-code">Das entscheidende Implementierungsdetail: Zeigen Sie immer sowohl den Link als auch den QR-Code an</h2>
 
                     <p>Wenn ein Besucher ein Ticket online kauft, wissen Sie im Voraus nicht, auf welchem Gerät er den Audioguide später öffnen wird. Manche öffnen den Link direkt nach dem Kauf zu Hause auf ihrem Laptop. Andere warten bis zum Museumsbesuch und scannen den QR-Code erst am Eingang mit ihrem Smartphone.</p>
 
@@ -423,18 +256,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>Außerdem empfehlen wir, neben dem Link bzw. QR-Code einen kurzen Hinweis einzufügen:</p>
 
-                    <blockquote class="blockquote">
+                    <blockquote class="nb-article__sample">
                         <p>„Tipp: Öffnen Sie diesen Link auf dem Smartphone, das Sie während Ihres Museumsbesuchs verwenden werden.“</p>
                     </blockquote>
 
                     <p>Dieser Hinweis muss von Ihrem Team in Ihre eigene Ticketvorlage eingefügt werden – Nubart fügt ihn nicht automatisch ein.</p>
-                    <figure class="figure">
-                        <img src="../../assets/img/api-integration-in-museum-ticket.png"
-                             class="figure-img img-fluid rounded" alt="Beispiel für eine hypothetische Einbindung unseres QR-Codes und des entsprechenden Links in eine Eintrittskarte für ein Museum.">
-                        <figcaption class="figure-caption">Beispiel für eine hypothetische Einbindung unseres QR-Codes und des entsprechenden Links in eine Online-Eintrittskarte.</figcaption>
+                    <figure class="nb-article__figure">
+                        <img src="../../assets/img/api-integration-in-museum-ticket.png" width="869" height="474"
+                             loading="lazy" decoding="async" alt="Beispiel für eine hypothetische Einbindung unseres QR-Codes und des entsprechenden Links in eine Eintrittskarte für ein Museum.">
+                        <figcaption>Beispiel für eine hypothetische Einbindung unseres QR-Codes und des entsprechenden Links in eine Online-Eintrittskarte.</figcaption>
                     </figure>
 
-                    <h2>Was passiert, wenn ein Besucher den Link auf zwei verschiedenen Geräten öffnet?</h2>
+                    <h2 id="two-devices">Was passiert, wenn ein Besucher den Link auf zwei verschiedenen Geräten öffnet?</h2>
 
                     <p>Öffnet ein Besucher den Link zunächst zu Hause auf seinem PC und später denselben Link auf seinem Smartphone, wird er lediglich aufgefordert, seine E-Mail-Adresse anzugeben. Anschließend erhält er einen neuen Zugangslink für das richtige Gerät. Der Besucher behält selbstverständlich weiterhin vollen Zugriff – es kommt lediglich ein zusätzlicher Schritt hinzu.</p>
 
@@ -442,7 +275,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p><em>Hinweis:</em> Einige E-Mail-Dienste prüfen Links in eingehenden Nachrichten automatisch auf Sicherheitsrisiken. Unser System erkennt diese automatischen Prüfungen, sodass Ihre Besucher ihren Audioguide trotzdem problemlos öffnen können.</p>
 
-                    <h2>Wie die Aktivierung von Token Sie davor schützt, für einen technischen Fehler bezahlen zu müssen</h2>
+                    <h2 id="token-activation">Wie die Aktivierung von Token Sie davor schützt, für einen technischen Fehler bezahlen zu müssen</h2>
 
                     <p>Bei Nubart erstellen wir im Voraus eine Serie von Zugangstoken für Ihr Modul. Diese Serie wird Ihnen in Rechnung gestellt, genauso wie es bei einer Auflage von physischen Karten der Fall wäre. Wenn Ihr Online-Shop über die API verbunden ist, entnimmt er einzelne Token aus dieser Serie, anstatt eine gedruckte Karte zu verwenden.</p>
 
@@ -463,7 +296,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         eine fehlgeschlagene Antwort automatisch erneut angefordert wird, anstatt stillschweigend als Fehler
                         behandelt zu werden.</p>
 
-                    <h2>So prüfen Sie aktivierte Token und die Nutzung</h2>
+                    <h2 id="activated-tokens-and-usage">So prüfen Sie aktivierte Token und die Nutzung</h2>
 
                     <p>Die Nutzung der API verändert die Darstellung Ihrer Statistiken nicht. In Ihrem Kundenbereich erscheint lediglich ein zusätzlicher Eintrag mit dem Namen des Audioguides und dem Zusatz „(API)” – zum Beispiel <strong>„[Name des Audioguides] (API)”</strong>.</p>
 
@@ -471,10 +304,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         Token dieses Eintrags aktiviert wurden, dargestellt im Verhältnis zur Größe der von Ihnen
                         erworbenen Token-Serie:</p>
 
-                    <figure class="figure">
-                        <img src="../../assets/img/api-token-stats.png"
-                             class="figure-img img-fluid rounded" alt="Illustratives Beispiel der API-Eintragsansicht unter Stats, die aktivierte Token im Verhältnis zur Größe der Token-Serie und die Anzahl der Benutzer zeigt">
-                        <figcaption class="figure-caption">Illustratives Beispiel der API-Eintragsansicht unter Stats.
+                    <figure class="nb-article__figure">
+                        <img src="../../assets/img/api-token-stats.png" width="900" height="250"
+                             loading="lazy" decoding="async" alt="Illustratives Beispiel der API-Eintragsansicht unter Stats, die aktivierte Token im Verhältnis zur Größe der Token-Serie und die Anzahl der Benutzer zeigt">
+                        <figcaption>Illustratives Beispiel der API-Eintragsansicht unter Stats.
                             Die angezeigten Zahlen dienen nur zur Veranschaulichung.</figcaption>
                     </figure>
 
@@ -487,7 +320,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     <p>In den Modulstatistiken werden beide Besuchergruppen gemeinsam ausgewertet: Sowohl die Nutzung über physische Karten als auch die Zugriffe über die API fließen in dieselben Statistiken ein. So erhalten Sie einen vollständigen Überblick über die Nutzung Ihres Audioguides.</p>
 
-                    <h2>Warum könnte meine Nutzungsrate niedriger als erwartet sein?</h2>
+                    <h2 id="lower-usage-rate">Warum könnte meine Nutzungsrate niedriger als erwartet sein?</h2>
 
                     <p>Wir beobachten durchgängig niedrigere Nutzungsraten bei Token, die über die API bereitgestellt
                         werden, als bei unseren gedruckten QR-Karten, die vor Ort ausgegeben werden – dort ist die
@@ -523,105 +356,59 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         arbeiten wir das gemeinsam mit jedem Kunden durch, der seine eigenen Zahlen genauer
                         untersuchen möchte.</p>
 
-                    <h2>Muss dafür der Audioguide geändert werden?</h2>
+                    <h2 id="guide-changes">Muss dafür der Audioguide geändert werden?</h2>
 
                     <p>Nein. Der Audioguide selbst bleibt unverändert. Lediglich die Art und Weise, wie Besucher ihren Zugangscode erhalten, ändert sich.</p>
-                    <h2>Was passiert, wenn meine Zugangscodes aufgebraucht sind?</h2>
+                    <h2 id="running-out-of-codes">Was passiert, wenn meine Zugangscodes aufgebraucht sind?</h2>
 
                     <p>Keine Sorge – Sie müssen den Bestand Ihrer Zugangscodes nicht selbst überwachen. Unser System benachrichtigt uns automatisch, sobald nur noch etwa 20&nbsp;% Ihrer bestellten Codes verfügbar sind.</p>
 
                     <p>Ihr persönlicher Nubart-Ansprechpartner wird sich dann proaktiv mit Ihnen in Verbindung setzen und nachfragen, ob Sie weitere Codes bestellen möchten. Nach Eingang Ihrer Bestellung werden die neuen Codes innerhalb weniger Stunden aktiviert. Anschließend erhalten Sie von uns eine Bestätigung.</p>
 
-                    <h2>Fragen zur Integration?</h2>
+                    <h2 id="integration-questions">Fragen zur Integration?</h2>
 
                     <p>Kontaktieren Sie unseren CTO, Simon Effing:
-                        <a href="mailto:simon.effing@nubart.eu">simon.effing@nubart.eu</a></p>
-                </div>
-            </div>
-        </div>
-    </section>
-</main><!-- End #main -->
-
-
-                <!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
+                        <a class="nb-link" href="mailto:simon.effing@nubart.eu">simon.effing@nubart.eu</a></p>
                         </div>
-                    </div>
+    </div>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Nützliche Links</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../impressum.html" rel="nofollow">Impressum</a>
-                        </li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="agb.html" rel="nofollow">AGB für Nubart GUIDE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../datenschutz-web.html" rel="nofollow">Datenschutz</a>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
-
-                    </ul>
-
-                </div>
-
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Nützliche Links</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../de/kontakt.html">Kontakt</a></li>
+                    <li><a href="../../de/impressum.html" rel="nofollow">Impressum</a></li>
+                    <li><a href="agb.html" rel="nofollow">AGB für Nubart GUIDE</a></li>
+                    <li><a href="../../de/datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie-Einstellungen</button></li>
+                    <li><a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Alle Rechte vorbehalten</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="Nach oben" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Alle Rechte vorbehalten
-        </div>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=18" defer></script>
 
-    </div>
-</footer><!-- End Footer -->
-
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
-
-<!-- Hubspot Analytics scripts with proper async loading -->
+<!-- HubSpot analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener("DOMContentLoaded", function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de');
-    });
-</script>
-
 </body>
 </html>

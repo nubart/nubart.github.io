@@ -13,8 +13,14 @@
   <!-- CSS -->
   <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
+  <link href="../../assets/css/nubart.css" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-article.css" rel="stylesheet"/>
 
   <style>
+    @media screen and (max-width: 36rem) {
+      .content-area.nb-article__body { overflow-x: clip; }
+    }
+
     /* Page-specific overrides: monospace code blocks and inline code for API reference content.
        printable-terms.css does not define these, so they're scoped locally to this page. */
     .content-area code {
@@ -66,22 +72,22 @@
     }
   </style>
 </head>
-<body>
+<body id="top" class="nb-theme nb-article-page">
 
 <main id="main">
 <div class="terms-container">
   <div class="row justify-content-center">
    <div class="col-lg-8">
-    <div class="content-area">
+    <div class="content-area nb-article nb-article__body">
 
     <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
+      <button onclick="window.print()" class="btn nb-button no-print">
         🖨️ imprimir este documento
       </button>
       <img src="../../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC" style="width: 260px;">
     </div>
 
-    <h1>INTEGRACIÓN DE VÍDEO NUBART SYNC</h1>
+    <h1 class="nb-title nb-title--display">INTEGRACIÓN DE VÍDEO NUBART SYNC</h1>
 
         <p><strong>Servicio:</strong> Nubart SYNC — Integración directa de la posición de vídeo</p>
         <p><strong>Versión del documento:</strong> 2.0</p>
