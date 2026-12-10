@@ -22,23 +22,24 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css" rel="stylesheet">
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Imprimer les instructions (A4 portrait)
     </button>
     <!-- Header -->
     <div class="page-header">
         <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart" class="nubart-logo">
         <h1>Comment tester votre démonstration Nubart MOTION - Phase 1</h1>
-        <p class="subtitle">Guide audio déclenché par GPS &mdash; instructions étape par étape</p>
+        <p class="subtitle">Guide audio déclenché par GPS &ndash; instructions étape par étape</p>
     </div>
 
     <!-- QR Code (generated dynamically from ?demo= parameter) -->
@@ -55,13 +56,13 @@
 
     <!-- What this covers -->
     <div class="situation-box">
-        <strong>Phase 1 sur 2 &mdash; Validation du GPS et de la connectivité</strong>
+        <strong>Phase 1 sur 2 &ndash; Validation du GPS et de la connectivité</strong>
         Cette démonstration constitue la première des deux étapes menant à la configuration finale de votre guide audio. Elle poursuit un double objectif :
         vous permettre de découvrir comment les pistes audio se déclenchent automatiquement lorsque votre véhicule passe devant chaque point d'intérêt,
         et nous permettre d'analyser les cartes thermiques de géolocalisation générées pendant votre parcours afin d'évaluer la couverture GPS et internet sur l'ensemble de l'itinéraire.<br>
         Les résultats de cette première phase nous fourniront, à vous comme à nous, toutes les informations nécessaires pour passer en toute confiance à la phase 2,
         au cours de laquelle nous configurerons le système complet de pilotage à distance destiné à vos passagers.<br>
-        Veuillez noter les pistes qui se déclenchent trop tôt, trop tard ou pas du tout &mdash; tous ces paramètres pourront être ajustés avec précision après analyse commune des données.
+        Veuillez noter les pistes qui se déclenchent trop tôt, trop tard ou pas du tout &ndash; tous ces paramètres pourront être ajustés avec précision après analyse commune des données.
     </div>
 
 
@@ -74,13 +75,13 @@
         <div class="step-body">
             <p><strong>Autorisez l'accès à votre position.</strong> Comme Nubart est une application web (et non une application native),
                 votre navigateur doit pouvoir accéder à votre position. Une demande d'autorisation s'affichera automatiquement lorsque vous scannerez le QR code
-                &mdash; appuyez sur <em>Autoriser</em> à chaque demande.<br>Pendant le test, ne verrouillez pas manuellement l'écran de votre téléphone.</p>
+                &ndash; appuyez sur <em>Autoriser</em> à chaque demande.<br>Pendant le test, ne verrouillez pas manuellement l'écran de votre téléphone.</p>
             <p><strong>Réglez le volume suffisamment fort</strong> avant de commencer.</p>
             <p>Si la démonstration ne fonctionne pas correctement, le problème est généralement lié aux autorisations de localisation. Celles-ci peuvent être configurées à trois niveaux :</p>
             <ul>
-                <li><strong>Niveau système</strong> &mdash; les paramètres du système d'exploitation de votre téléphone</li>
-                <li><strong>Niveau navigateur</strong> &mdash; ouvrez les paramètres système, recherchez votre navigateur dans la rubrique « Applications » et activez l'accès à la localisation</li>
-                <li><strong>Niveau domaine</strong> &mdash; nos guides fonctionnent sur <code>nub.art</code>. Dans les paramètres de confidentialité et de sécurité de votre navigateur, vérifiez que <code>nub.art</code> est autorisé à accéder à votre position.</li>
+                <li><strong>Niveau système</strong> &ndash; les paramètres du système d'exploitation de votre téléphone</li>
+                <li><strong>Niveau navigateur</strong> &ndash; ouvrez les paramètres système, recherchez votre navigateur dans la rubrique « Applications » et activez l'accès à la localisation</li>
+                <li><strong>Niveau domaine</strong> &ndash; nos guides fonctionnent sur <code>nub.art</code>. Dans les paramètres de confidentialité et de sécurité de votre navigateur, vérifiez que <code>nub.art</code> est autorisé à accéder à votre position.</li>
             </ul>
             <p>Si votre démonstration fonctionne en <strong>mode hors ligne</strong>, attendez que toutes les pistes audio soient entièrement préchargées avant de poursuivre.</p>
         </div>
@@ -89,13 +90,13 @@
     <div class="step-block">
         <div class="step-header">
             <span class="step-number">2</span>
-            <h3>Vérifiez la première piste &mdash; depuis vos locaux</h3>
+            <h3>Vérifiez la première piste &ndash; depuis vos locaux</h3>
         </div>
         <div class="step-body">
             <p>Nous avons placé une piste audio temporaire à l'emplacement de vos locaux. Scannez le QR code ci-dessus et patientez quelques instants. Si la piste démarre automatiquement, cela signifie que les autorisations sont correctement configurées et que vous êtes prêt à effectuer le parcours.</p>
             <div class="callout tip">
                 <i class="bi bi-lightbulb me-1"></i>
-                Si la piste se lance dans vos locaux, tout fonctionne correctement &mdash; vous pouvez vous rendre directement au véhicule.
+                Si la piste se lance dans vos locaux, tout fonctionne correctement &ndash; vous pouvez vous rendre directement au véhicule.
             </div>
             <p>Si rien ne se lance, consultez la section « Résolution des problèmes » ci-dessous avant de poursuivre.</p>
         </div>
@@ -111,9 +112,9 @@
             <p>Emportez votre smartphone à bord de votre véhicule et effectuez votre itinéraire comme d'habitude. Les pistes audio se lanceront automatiquement à l'approche de chaque point d'intérêt.</p>
             <ul>
                 <li>Assurez-vous que les données mobiles restent activées pendant toute la durée du parcours.</li>
-                <li>Laissez le navigateur ouvert et l'écran actif &mdash; ne verrouillez pas manuellement votre téléphone.</li>
+                <li>Laissez le navigateur ouvert et l'écran actif &ndash; ne verrouillez pas manuellement votre téléphone.</li>
                 <li>Si vous constatez des problèmes de déclenchement, tenez le téléphone près d'une fenêtre.</li>
-                <li>Si une piste se lance légèrement trop tôt ou trop tard, notez-le &mdash; les zones de déclenchement peuvent être ajustées.</li>
+                <li>Si une piste se lance légèrement trop tôt ou trop tard, notez-le &ndash; les zones de déclenchement peuvent être ajustées.</li>
                 <li>Pour refaire le test, <strong>actualisez la page ou scannez de nouveau le QR code</strong> afin de redémarrer le guide depuis le début.</li>
             </ul>
             <div class="callout">
@@ -154,17 +155,17 @@
 
         <div class="trouble-item">
             <strong><i class="bi bi-crosshair me-2 text-warning"></i>Votre position est visible, mais elle saute sur la carte</strong>
-            <p>Assurez-vous d'avoir autorisé l'accès à la <em>position précise</em> et non à une localisation approximative. Si le problème persiste à l'extérieur, il est possible que votre appareil soit équipé d'une puce GPS peu performante &mdash; essayez avec un autre modèle de smartphone.</p>
+            <p>Assurez-vous d'avoir autorisé l'accès à la <em>position précise</em> et non à une localisation approximative. Si le problème persiste à l'extérieur, il est possible que votre appareil soit équipé d'une puce GPS peu performante &ndash; essayez avec un autre modèle de smartphone.</p>
         </div>
 
         <div class="trouble-item">
             <strong><i class="bi bi-reception-0 me-2 text-danger"></i>Certaines pistes audio ne se déclenchent jamais</strong>
-            <p>Ces points se trouvent probablement dans des zones où la couverture internet ou GPS est limitée. Notez lesquels sont concernés et informez-nous-en &mdash; dans les rares zones de faible couverture, nous pouvons mettre en œuvre d'autres stratégies de déclenchement, par exemple un déclenchement temporisé.</p>
+            <p>Ces points se trouvent probablement dans des zones où la couverture internet ou GPS est limitée. Notez lesquels sont concernés et informez-nous-en &ndash; dans les rares zones de faible couverture, nous pouvons mettre en œuvre d'autres stratégies de déclenchement, par exemple un déclenchement temporisé.</p>
         </div>
 
         <div class="trouble-item">
             <strong><i class="bi bi-x-circle me-2 text-danger"></i>De nombreuses pistes audio ne se déclenchent pas</strong>
-            <p>Cela signifie généralement que votre véhicule ne bénéficie pas d'un signal GPS ou d'une connexion internet suffisamment fiable. Essayez d'actualiser la page, puis recommencez le parcours en tenant le téléphone près d'une fenêtre. Si le problème persiste sur l'ensemble de l'itinéraire, votre zone pourrait nécessiter une antenne satellite &mdash; contactez-nous et nous vous conseillerons sur la meilleure solution.</p>
+            <p>Cela signifie généralement que votre véhicule ne bénéficie pas d'un signal GPS ou d'une connexion internet suffisamment fiable. Essayez d'actualiser la page, puis recommencez le parcours en tenant le téléphone près d'une fenêtre. Si le problème persiste sur l'ensemble de l'itinéraire, votre zone pourrait nécessiter une antenne satellite &ndash; contactez-nous et nous vous conseillerons sur la meilleure solution.</p>
         </div>
 
     </div>

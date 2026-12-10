@@ -1,4 +1,13 @@
 /* GUIDE AI illustrations and static page composition. Interactive controls use shared Nubart styles. */
+/* Hero overlay: 25% more transparent than the shared split-hero overlay (alpha x 0.75) */
+.nb-hero--split.nb-hero--guide-ai {
+    --nb-photo-overlay: linear-gradient(180deg, rgb(12 24 26 / 41%), rgb(10 29 30 / 66%) 60%, rgb(12 31 32 / 51%));
+}
+@media (min-width: 62rem) {
+    .nb-hero--split.nb-hero--guide-ai {
+        --nb-photo-overlay: linear-gradient(90deg, rgb(9 24 26 / 68%), rgb(12 29 30 / 55%) 55%, rgb(11 21 24 / 35%));
+    }
+}
 .gai {
     --gai-ink: #15222b;
     --gai-text: #3d4a52;
