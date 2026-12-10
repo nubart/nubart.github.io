@@ -19,6 +19,13 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <style>
+        @media (max-width: 35rem) {
+            .trial-wrap .page-header { flex-direction: column; align-items: flex-start; gap: .75rem; }
+            .trial-wrap .nubart-logo { inline-size: min(150px, 100%); block-size: auto; max-width: 100%; }
+        }
+    </style>
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
@@ -26,12 +33,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 <main id="main">
 <div class="trial-wrap">
 
     <!-- Print button (screen only) -->
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Drucken (A4 Hochformat)
     </button>
 
@@ -101,7 +108,7 @@
                 <span style="font-size:0.85rem; color:#888;">Mit dieser Adresse melden Sie sich an. Halten Sie sie bereit.</span>
             </p>
             <p><strong>Anmeldelink</strong> (verwenden Sie diesen danach jedes Mal):</p>
-            <a class="reg-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+            <a class="reg-link nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                 https://www.nub.art/customer/login
             </a>
         </div>
@@ -382,7 +389,7 @@
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>Fragen? Schreiben Sie uns an <a href="mailto:info@nubart.eu">info@nubart.eu</a> — <a href="https://www.nubart.eu">www.nubart.eu</a></p>
+        <p>Fragen? Schreiben Sie uns an <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a> – <a class="nb-link" href="https://www.nubart.eu">www.nubart.eu</a></p>
     </div>
 
     <!-- ══ PAGE 2: QR CARDS ══════════════════════════════════════════════ -->
@@ -410,7 +417,7 @@
 
         <!-- Print-only footer -->
         <div class="qr-print-footer">
-            Fragen? Schreiben Sie uns an <strong>info@nubart.eu</strong> — <strong>
+            Fragen? Schreiben Sie uns an <strong>info@nubart.eu</strong> – <strong>
             www.nubart.eu</strong>
         </div>
     </div>
@@ -435,7 +442,7 @@
         const regDisplay = document.getElementById('reg-link-display');
         if (regUrl) {
             regDisplay.innerHTML =
-                '<a class="reg-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
+                '<a class="reg-link nb-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
                 regUrl + '</a>';
         } else {
             regDisplay.innerHTML =

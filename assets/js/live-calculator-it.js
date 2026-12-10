@@ -23,7 +23,13 @@ function liveCalcGoToStep(n) {
     [1,2,3,4].forEach(i => {
         document.getElementById('live-calc-step-' + i).classList.add('d-none');
     });
-    document.getElementById('live-calc-step-' + n).classList.remove('d-none');
+    const step = document.getElementById('live-calc-step-' + n);
+    step.classList.remove('d-none');
+    const heading = step.querySelector('h3');
+    if (heading) {
+        heading.tabIndex = -1;
+        heading.focus();
+    }
 }
 
 // ---- Step 1: Pacchetto schede ----
@@ -33,6 +39,7 @@ function liveCalcSetPackage(pkg) {
         const btn = document.getElementById('btn-pkg-' + p);
         btn.classList.toggle('btn-primary', p === pkg);
         btn.classList.toggle('btn-outline-secondary', p !== pkg);
+        btn.setAttribute('aria-pressed', String(p === pkg));
     });
     document.getElementById('live-calc-pyo-form').classList.toggle('d-none', pkg !== 'pyo');
     document.getElementById('live-calc-basic-form').classList.toggle('d-none', pkg !== 'basic');
@@ -139,6 +146,8 @@ function liveCalcSetMedia(yes) {
     document.getElementById('btn-media-no').classList.toggle('btn-outline-secondary', yes);
     document.getElementById('btn-media-yes').classList.toggle('btn-primary', yes);
     document.getElementById('btn-media-yes').classList.toggle('btn-outline-secondary', !yes);
+    document.getElementById('btn-media-no').setAttribute('aria-pressed', String(!yes));
+    document.getElementById('btn-media-yes').setAttribute('aria-pressed', String(yes));
     document.getElementById('live-calc-media-form').classList.toggle('d-none', !yes);
 }
 
@@ -162,6 +171,8 @@ function liveCalcSetTranslation(yes) {
     document.getElementById('btn-translate-no').classList.toggle('btn-outline-secondary', yes);
     document.getElementById('btn-translate-yes').classList.toggle('btn-primary', yes);
     document.getElementById('btn-translate-yes').classList.toggle('btn-outline-secondary', !yes);
+    document.getElementById('btn-translate-no').setAttribute('aria-pressed', String(!yes));
+    document.getElementById('btn-translate-yes').setAttribute('aria-pressed', String(yes));
     document.getElementById('live-calc-translate-form').classList.toggle('d-none', !yes);
 }
 
@@ -290,9 +301,16 @@ function liveCalcRequestQuote() {
     };
 
     document.getElementById('live-calc-quote-panel').classList.remove('d-none');
-    document.getElementById('live-calc-quote-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const panel = document.getElementById('live-calc-quote-panel');
+    const heading = panel.querySelector('h3');
+    if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+    }
+    panel.scrollIntoView({ block: 'nearest' });
 }
 
 function liveCalcCloseQuotePanel() {
     document.getElementById('live-calc-quote-panel').classList.add('d-none');
+    document.querySelector('[data-live-quote-trigger]')?.focus();
 }

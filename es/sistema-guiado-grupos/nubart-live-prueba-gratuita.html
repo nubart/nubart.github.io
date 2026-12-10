@@ -19,6 +19,13 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <style>
+        @media (max-width: 35rem) {
+            .trial-wrap .page-header { flex-direction: column; align-items: flex-start; gap: .75rem; }
+            .trial-wrap .nubart-logo { inline-size: min(150px, 100%); block-size: auto; max-width: 100%; }
+        }
+    </style>
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
@@ -26,12 +33,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 <main id="main">
 <div class="trial-wrap">
 
     <!-- Print button (screen only) -->
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Imprimir (A4 vertical)
     </button>
 
@@ -100,7 +107,7 @@
                 <span style="font-size:0.85rem; color:#888;">Es la dirección con la que inicias sesión. Tenla a mano.</span>
             </p>
             <p><strong>Enlace de inicio de sesión</strong> (utilízalo cada vez que entres):</p>
-            <a class="reg-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+            <a class="reg-link nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                 https://www.nub.art/customer/login
             </a>
         </div>
@@ -109,7 +116,7 @@
 
             <div class="callout info">
                <i class="bi bi-info-circle me-1"></i> 
-               <strong>Consejo para cuando hagas la prueba:</strong> Añádelo a tus favoritos <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a>
+               <strong>Consejo para cuando hagas la prueba:</strong> Añádelo a tus favoritos <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a>
                 en tu smartphone ahora mismo, para que puedas iniciar sesión rápidamente cuando estés con tu grupo.
             </div>
         </div>
@@ -147,7 +154,7 @@
             <h3>Inicia sesión y abre el grupo</h3>
         </div>
         <div class="step-body">
-            <p>En tu smartphone, ve a <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a> (o guárdalo en tus favoritos) e inicia sesión con la contraseña que creaste en el paso 1.</p>
+            <p>En tu smartphone, ve a <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a> (o guárdalo en tus favoritos) e inicia sesión con la contraseña que creaste en el paso 1.</p>
             <p>Una vez que hayas iniciado sesión, pulsa <strong> «Abrir grupo</strong>».</p>
             <div class="callout info">
                <i class="bi bi-info-circle me-1"></i> 
@@ -376,9 +383,9 @@
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>¿Preguntas? Escríbenos a <a href="mailto:info@nubart.eu">info@nubart.eu</a>
-             — 
- <a href="https://www.nubart.eu/es/">www.nubart.eu</a>
+        <p>¿Preguntas? Escríbenos a <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>
+             – 
+ <a class="nb-link" href="https://www.nubart.eu/es/">www.nubart.eu</a>
         </p>
     </div>
 
@@ -407,7 +414,7 @@
 
         <!-- Print-only footer -->
         <div class="qr-print-footer">
-            ¿Preguntas? Escríbenos a <strong>info@nubart.eu</strong> — <strong>
+            ¿Preguntas? Escríbenos a <strong>info@nubart.eu</strong> – <strong>
             www.nubart.eu</strong>
         </div>
     </div>
@@ -432,7 +439,7 @@
         const regDisplay = document.getElementById('reg-link-display');
         if (regUrl) {
             regDisplay.innerHTML =
-                '<a class="reg-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
+                '<a class="reg-link nb-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
                 regUrl + '</a>';
         } else {
             regDisplay.innerHTML =

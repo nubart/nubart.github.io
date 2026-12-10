@@ -16,7 +16,8 @@
     if (event.target.id !== 'calc-room-count') return;
     const rows = pricing.querySelectorAll('#calc-room-table-wrap tbody tr');
     rows.forEach((row) => {
-      row.querySelector('input').setAttribute('aria-label', `Hours for ${row.cells[0].textContent.trim()}`);
+      const template = pricing.dataset.rowLabel || 'Hours for {room}';
+      row.querySelector('input').setAttribute('aria-label', template.replace('{room}', row.cells[0].textContent.trim()));
     });
   });
 })();
@@ -51,13 +52,21 @@
       root.dataset.paused = String(userPaused);
       toggle.setAttribute('aria-label', toggle.dataset[userPaused ? 'labelPlay' : 'labelPause']);
       root.querySelector('.nb-carousel__slides').setAttribute('aria-live', userPaused ? 'polite' : 'off');
-      if (!userPaused && !hovering && !document.hidden) timer = setInterval(() => show(index + 1), 4000);
+      if (!userPaused && !hovering && !document.hidden) timer = setInterval(() => show(index + 1), 2500);
     };
+    // Hover and keyboard focus pause the rotation, but a mouse click on a control must not leave it
+    // stuck: only keyboard focus pauses, and pressing play overrides hover until the pointer leaves.
+    let playOverride = false;
     dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); sync(); }));
-    toggle.addEventListener('click', () => { userPaused = !userPaused; sync(); });
-    root.addEventListener('mouseenter', () => { hovering = true; sync(); });
-    root.addEventListener('mouseleave', () => { hovering = false; sync(); });
-    root.addEventListener('focusin', () => { hovering = true; sync(); });
+    toggle.addEventListener('click', () => {
+      userPaused = !userPaused;
+      playOverride = !userPaused;
+      if (playOverride) hovering = false;
+      sync();
+    });
+    root.addEventListener('mouseenter', () => { hovering = !playOverride; sync(); });
+    root.addEventListener('mouseleave', () => { hovering = false; playOverride = false; sync(); });
+    root.addEventListener('focusin', (event) => { if (event.target.matches(':focus-visible')) { hovering = true; sync(); } });
     root.addEventListener('focusout', () => { hovering = false; sync(); });
     document.addEventListener('visibilitychange', sync);
     root.dataset.ready = '';

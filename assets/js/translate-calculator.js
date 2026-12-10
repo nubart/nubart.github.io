@@ -19,8 +19,17 @@ let calcState = {
 
 // Format a money amount, showing cents only when the value is fractional
 // (PYO totals can land on a half-euro because of the €1.50 per-code price).
+// Per-page options in window.CALC_I18N: `locale` (number format, default 'de-DE' as before) and
+// `money(formatted)` (where the euro sign goes, default prefix: €1.234).
+function calcLocale() {
+    return (window.CALC_I18N && window.CALC_I18N.locale) || 'de-DE';
+}
+function calcMoney(formatted) {
+    const fn = window.CALC_I18N && window.CALC_I18N.money;
+    return fn ? fn(formatted) : '€' + formatted;
+}
 function calcFmt(n) {
-    return n.toLocaleString('de-DE', {
+    return n.toLocaleString(calcLocale(), {
         minimumFractionDigits: n % 1 === 0 ? 0 : 2,
         maximumFractionDigits: 2
     });
@@ -240,24 +249,24 @@ function calcCompute() {
     const total = baseFee + extraFee + lwacCost;
 
     // Render total
-    document.getElementById('calc-result-total').textContent = '€' + calcFmt(total);
+    document.getElementById('calc-result-total').textContent = calcMoney(calcFmt(total));
 
     // Render breakdown
     const bd = document.getElementById('calc-result-breakdown');
     const lwacRow = calcState.lwac === 'pyo' ? `
         <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
             <span class="text-muted">${lwacLabel}</span>
-            <strong>€${calcFmt(lwacCost)}</strong>
+            <strong>${calcMoney(calcFmt(lwacCost))}</strong>
         </li>` : '';
 
     bd.innerHTML = `
         <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
             <span class="text-muted">${ui.baseFee(days)}</span>
-            <strong>€${baseFee.toLocaleString('de-DE')}</strong>
+            <strong>${calcMoney(baseFee.toLocaleString(calcLocale()))}</strong>
         </li>
         <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
             <span class="text-muted">${ui.extraHours(totalExtraHours)}</span>
-            <strong>${totalExtraHours > 0 ? '€'+(totalExtraHours * CALC_EXTRA).toLocaleString('de-DE') : i18n.emptyValue}</strong>
+            <strong>${totalExtraHours > 0 ? calcMoney((totalExtraHours * CALC_EXTRA).toLocaleString(calcLocale())) : i18n.emptyValue}</strong>
         </li>
         ${lwacRow}
         <li class="d-flex justify-content-between">

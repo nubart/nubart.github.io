@@ -19,6 +19,13 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart.css" rel="stylesheet" />
+    <style>
+        @media (max-width: 35rem) {
+            .trial-wrap .page-header { flex-direction: column; align-items: flex-start; gap: .75rem; }
+            .trial-wrap .nubart-logo { inline-size: min(150px, 100%); block-size: auto; max-width: 100%; }
+        }
+    </style>
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
@@ -26,12 +33,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 <main id="main">
 <div class="trial-wrap">
 
     <!-- Print button (screen only) -->
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Stampa (A4 verticale)
     </button>
 
@@ -43,7 +50,7 @@
         <div>
             <h1>Come testare Nubart LIVE</h1>
             <p class="subtitle">
-                Fai in modo che il tuo gruppo ti senta chiaramente sui propri smartphone — con traduzione AI opzionale e contenuti multimediali sincronizzati
+                Fai in modo che il tuo gruppo ti senta chiaramente sui propri smartphone – con traduzione AI opzionale e contenuti multimediali sincronizzati
             </p></div>
     </div>
 
@@ -100,7 +107,7 @@
                 <span style="font-size:0.85rem; color:#888;">È l'indirizzo con cui accedi. Tienilo a portata di mano.</span>
             </p>
             <p><strong>Link di accesso</strong> (usalo ogni volta in seguito):</p>
-            <a class="reg-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+            <a class="reg-link nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                 https://www.nub.art/customer/login
             </a>
         </div>
@@ -109,7 +116,7 @@
 
             <div class="callout info">
                <i class="bi bi-info-circle me-1"></i> 
-               <strong>Consiglio per il giorno del test:</strong> aggiungi ai preferiti <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a>
+               <strong>Consiglio per il giorno del test:</strong> aggiungi ai preferiti <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a>
                 sul tuo smartphone, così potrai accedere velocemente quando sarai con il tuo gruppo.
             </div>
         </div>
@@ -147,13 +154,13 @@
             <h3>Accedi e apri il gruppo</h3>
         </div>
         <div class="step-body">
-            <p>Sul tuo smartphone, vai su <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a> (o usa i preferiti) e accedi con la password che hai creato al Passo 1.</p>
+            <p>Sul tuo smartphone, vai su <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener"><strong>www.nub.art/customer/login</strong></a> (o usa i preferiti) e accedi con la password che hai creato al Passo 1.</p>
             <p>Una volta effettuato l'accesso, tocca <strong>"Apri gruppo"</strong>.</p>
             <div class="callout info">
                <i class="bi bi-info-circle me-1"></i> 
                <strong>Traduzione AI:</strong> subito dopo aver effettuato l'accesso, un pop-up ti chiederà se vuoi
                 attivare il
-                componente aggiuntivo di traduzione. Puoi abilitarlo o saltarlo qui — puoi sempre cambiarlo in seguito.
+                componente aggiuntivo di traduzione. Puoi abilitarlo o saltarlo qui – puoi sempre cambiarlo in seguito.
             </div>
         </div>
     </div>
@@ -168,7 +175,7 @@
             <p><strong>Per prima cosa, tu (la guida) scansiona le QR card.</strong></p>
             <p>Tocca <strong>"Apri scanner"</strong> nella schermata della guida e scansiona i codici QR dei partecipanti
                 che si uniscono
-                al tuo test — non è necessario scansionarli tutti e <span class="card-count">6</span> se stai testando solo con un gruppo più piccolo.</p>
+                al tuo test – non è necessario scansionarli tutti e <span class="card-count">6</span> se stai testando solo con un gruppo più piccolo.</p>
             <div class="callout info">
                <i class="bi bi-info-circle me-1"></i> 
                 Ti consigliamo di scansionare le card prima di distribuirli: è il modo più semplice. Detto questo,
@@ -181,7 +188,7 @@
     <div class="step-block">
         <div class="step-header">
             <span class="step-number">5</span>
-            <h3>Distribuisci le QR card — chiedi ai partecipanti di scansionare la propria</h3>
+            <h3>Distribuisci le QR card – chiedi ai partecipanti di scansionare la propria</h3>
         </div>
         <div class="step-body">
             <p><strong>A questo punto, ogni partecipante scansiona la propria card.</strong></p>
@@ -197,7 +204,7 @@
     <div class="step-block">
         <div class="step-header">
             <span class="step-number">6</span>
-            <h3>Inizia a parlare — e prova la traduzione AI se vuoi</h3>
+            <h3>Inizia a parlare – e prova la traduzione AI se vuoi</h3>
         </div>
         <div class="step-body">
 
@@ -267,7 +274,7 @@
         <div class="step-body">
             <p>Se vuoi eseguire un altro test con lo stesso gruppo in un secondo momento, lascia semplicemente il gruppo aperto. La prossima volta che
                 accedi,
-                i tuoi partecipanti saranno già connessi — non sarà necessario scansionare nuovamente le QR card.</p>
+                i tuoi partecipanti saranno già connessi – non sarà necessario scansionare nuovamente le QR card.</p>
             <p>Se hai finito il test, tocca <strong>"Chiudi gruppo"</strong> per terminare la sessione.</p>
         </div>
     </div>
@@ -277,10 +284,10 @@
        <strong>Cosa vedranno e potranno fare i partecipanti:</strong><br>
         Una volta connessi, i partecipanti ascoltano la guida tramite il proprio smartphone. Se la traduzione è attiva, la
         ricevono
-        automaticamente nella lingua del browser — oppure possono toccare l'icona <i class="bi bi-translate"></i> per sceglierne una
-        diversa. Quando la guida invia un contenuto multimediale, questo appare automaticamente sullo schermo — non serve fare nulla
+        automaticamente nella lingua del browser – oppure possono toccare l'icona <i class="bi bi-translate"></i> per sceglierne una
+        diversa. Quando la guida invia un contenuto multimediale, questo appare automaticamente sullo schermo – non serve fare nulla
         . Possono
-        anche inviare una domanda scritta alla guida in qualsiasi momento senza interromperla — la guida le visualizza in un
+        anche inviare una domanda scritta alla guida in qualsiasi momento senza interromperla – la guida le visualizza in un
         elenco e
         può rispondere quando preferisce.
     </div>
@@ -350,7 +357,7 @@
         <div class="trouble-item">
             <strong><i class="bi bi-person-x me-2 text-danger"></i>Un partecipante non compare nell'elenco dei partecipanti
                 </strong>
-            <p>Potrebbe non aver ancora scansionato la propria carta. Chiedigli di scansionare nuovamente la propria carta QR — oppure, se
+            <p>Potrebbe non aver ancora scansionato la propria carta. Chiedigli di scansionare nuovamente la propria carta QR – oppure, se
                 non riesce a scansionarla,
                 di andare su <strong>nub.art</strong> e digitare il codice privato stampato sulla carta. La connessione
                 può
@@ -366,7 +373,7 @@
 
         <div class="trouble-item">
             <strong><i class="bi bi-collection me-2 text-warning"></i>Un pulsante della libreria multimediale diventa rosso</strong>
-            <p>Il contenuto non è stato consegnato — di solito a causa di un breve problema di connessione. Basta toccare di nuovo il
+            <p>Il contenuto non è stato consegnato – di solito a causa di un breve problema di connessione. Basta toccare di nuovo il
                 pulsante
                 per inviarlo nuovamente. Se diversi pulsanti diventano rossi contemporaneamente, controlla che sia il telefono della guida che quelli dei partecipanti
                 abbiano
@@ -377,15 +384,15 @@
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>Domande? Scrivici all'indirizzo <a href="mailto:info@nubart.eu">info@nubart.eu</a> —
- <a href="https://www.nubart.eu/it/">www.nubart.eu</a>
+        <p>Domande? Scrivici all'indirizzo <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a> –
+ <a class="nb-link" href="https://www.nubart.eu/it/">www.nubart.eu</a>
         </p>
     </div>
 
     <!-- ══ PAGE 2: QR CARDS ══════════════════════════════════════════════ -->
     <div class="qr-page">
         <div class="qr-page-header no-print">
-            <h2><i class="bi bi-qr-code me-2"></i>QR card dei partecipanti — stampa, ritaglia e distribuisci</h2>
+            <h2><i class="bi bi-qr-code me-2"></i>QR card dei partecipanti – stampa, ritaglia e distribuisci</h2>
             <p>Ogni QR card è unica e non trasferibile. Consegna una card per partecipante.</p>
         </div>
 
@@ -407,7 +414,7 @@
 
         <!-- Print-only footer -->
         <div class="qr-print-footer">
-            Domande? Scrivici all'indirizzo <strong>info@nubart.eu</strong> — <strong>www.nubart.eu</strong>
+            Domande? Scrivici all'indirizzo <strong>info@nubart.eu</strong> – <strong>www.nubart.eu</strong>
         </div>
     </div>
 
@@ -431,7 +438,7 @@
         const regDisplay = document.getElementById('reg-link-display');
         if (regUrl) {
             regDisplay.innerHTML =
-                '<a class="reg-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
+                '<a class="reg-link nb-link" href="' + regUrl + '" target="_blank" rel="noopener">' +
                 regUrl + '</a>';
         } else {
             regDisplay.innerHTML =

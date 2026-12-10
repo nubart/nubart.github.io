@@ -139,8 +139,16 @@
     padding: var(--nb-space-3) 0;
     list-style: none;
 }
-.nb-carousel__logos li { display: grid; place-items: center; min-block-size: clamp(4.5rem, 8vw, 6.25rem); }
-.nb-carousel__logos img { display: block; inline-size: min(100%, 9rem); block-size: auto; }
+/* Every logo gets an equal cell, so a slide is one row of five on wide screens whatever the
+   artwork's own pixel size (two logos are 800 px PNGs and would otherwise widen their cell). */
+.nb-carousel__logos li { display: grid; place-items: center; flex: 0 0 calc((100% - 4 * var(--nb-space-5)) / 5); min-inline-size: 0; min-block-size: clamp(4.5rem, 8vw, 6.25rem); }
+.nb-carousel__logos img { display: block; inline-size: min(100%, 9rem); block-size: auto; max-block-size: 5rem; object-fit: contain; }
+@media (max-width: 62rem) {
+    .nb-carousel__logos li { flex-basis: calc((100% - 2 * var(--nb-space-5)) / 3); }
+}
+@media (max-width: 36rem) {
+    .nb-carousel__logos li { flex-basis: calc((100% - var(--nb-space-5)) / 2); }
+}
 .nb-carousel__logos .nb-client-grid__inverse { padding: var(--nb-space-2); }
 .nb-carousel__controls { display: flex; align-items: center; justify-content: center; gap: var(--nb-space-3); margin-block-start: var(--nb-space-3); }
 .nb-carousel__dots { display: flex; gap: var(--nb-space-2); }
