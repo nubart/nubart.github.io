@@ -691,3 +691,11 @@ html:has(.nb-site-header--inner):not(:has(.nb-product-nav)) { scroll-padding-blo
 @media print {
     .nb-chrome :is(.nb-site-header, .nb-skip, .nb-back-top) { display: none; }
 }
+
+/* Right-to-left adjustments for the shared Nubart shell (used by Hebrew pages).
+   The shared sheets use logical properties; the icon sprite only has right-pointing arrows,
+   so mirror those, and flip the one physical shadow in the comparison table. */
+[dir="rtl"] .nb-breadcrumb > .nb-icon,
+[dir="rtl"] .nb-icon--mirror,
+[dir="rtl"] .nb-guide-end__actions .nb-button > .nb-icon:last-child { transform: scaleX(-1); }
+[dir="rtl"] .nb-comparison tr > :first-child { box-shadow: -1px 0 var(--nb-line); }

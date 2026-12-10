@@ -1,0 +1,8 @@
+/* Status tints for comparison-table cells (BG comparison page).
+   Scoped to .nb-comparison--status; uses the shared status tokens from nubart.css. */
+.nb-comparison--status td.nb-cell--good { background-color: color-mix(in srgb, var(--nb-success) 14%, var(--nb-surface, #fff)); }
+.nb-comparison--status td.nb-cell--caution { background-color: color-mix(in srgb, var(--nb-caution) 14%, var(--nb-surface, #fff)); }
+.nb-comparison--status td.nb-cell--bad { background-color: color-mix(in srgb, var(--nb-danger) 12%, var(--nb-surface, #fff)); }
+@media (forced-colors: active) {
+    .nb-comparison--status td[class*="nb-cell--"] { background-color: Canvas; border: 1px solid CanvasText; }
+}

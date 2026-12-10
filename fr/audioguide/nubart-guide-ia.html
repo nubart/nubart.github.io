@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <!-- Non indexée pour l'instant (NE PAS bloquer dans robots.txt, sinon le noindex ne pourra pas être lu) -->
+    <meta name="robots" content="noindex" />
+
+    <!-- Structured Data: FAQ (schema only, not shown on the page) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Un audioguide à IA peut-il se baser uniquement sur les sources propres du musée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Nubart GUIDE AI fonde ses récits uniquement sur des sources approuvées par le musée, comme les catalogues d'exposition, les articles, les textes de salle et les scripts existants. Lorsque les sources ne contiennent aucune information sur un détail, Nubart GUIDE AI le dit au visiteur au lieu d'inventer une réponse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les commissaires doivent-ils relire tous les textes générés par un audioguide à IA ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Avec Nubart GUIDE AI, les commissaires peuvent lire, modifier ou supprimer n'importe quel texte à tout moment dans le portail client de Nubart, et ils peuvent relire certains objets avant l'ouverture, mais ce n'est pas obligatoire. Chaque texte est automatiquement comparé aux sources du musée avant d'être enregistré, puis il reste identique : ce que lisent les commissaires est exactement ce qu'entendent les visiteurs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment un audioguide de musée à IA reconnaît-il un objet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec Nubart GUIDE AI, le visiteur pointe la caméra de son téléphone vers l'objet ou son cartel. Nubart GUIDE AI compare d'abord l'image aux objets susceptibles de se trouver à proximité, peut lire les cartels et les numéros d'inventaire, utilise des repères discrets pour les très petits objets, comme les pièces de monnaie, et demande au visiteur de choisir lorsqu'il n'est pas sûr. Les visiteurs n'ont jamais à partager leur position."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un audioguide à IA pour musées nécessite-t-il une application ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pas Nubart GUIDE AI. Il fonctionne comme une application web progressive (PWA) dans le navigateur du visiteur et s'ouvre avec une carte Nubart, imprimée ou numérique. Il n'y a ni téléchargement ni compte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un musée peut-il faire payer un audioguide à IA ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. L'accès à Nubart GUIDE AI se fait par des cartes Nubart non transférables, protégées par la méthode brevetée de Nubart pour le contrôle d'accès web léger (LWAC, Light-Weight Web Access Control), brevetée dans l'UE, en Espagne et aux États-Unis. Les musées peuvent vendre les cartes aux visiteurs comme option supplémentaire dans le cadre d'un accord de partage des recettes avec Nubart, ou remettre une carte avec chaque billet d'entrée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment un audioguide à IA prononce-t-il correctement les noms des artistes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nubart GUIDE AI tient à jour une liste de prononciation pour chaque musée, avec une entrée par nom et par langue de l'audioguide. Le musée approuve la liste une seule fois, et un contrôle automatique signale les noms qui semblent mal prononcés avant que les visiteurs ne les entendent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un audioguide à IA remplace-t-il l'audioguide existant du musée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pas avec Nubart GUIDE AI. Les pistes de l'audioguide réalisé par des humains restent exactement telles quelles, et Nubart GUIDE AI couvre le reste de la collection comme une seconde couche clairement identifiée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment les pistes d'audioguide réalisées par des humains et les récits générés par l'IA fonctionnent-ils ensemble dans un même audioguide ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans Nubart GUIDE AI, les visiteurs utilisent toujours la caméra de leur téléphone pour choisir un objet. S'il existe une piste réalisée par des humains pour cet objet dans la langue du visiteur, Nubart GUIDE AI la lit. S'il n'y a aucune piste humaine, ou si elle n'existe pas dans cette langue, Nubart GUIDE AI lit un récit généré par l'IA, clairement identifié comme tel, fondé sur les sources approuvées par le musée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un audioguide de musée à IA est-il un chatbot ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nubart GUIDE AI n'est pas un chatbot. Les visiteurs ne tapent pas de questions : ils pointent la caméra vers un objet et écoutent un court récit fondé sur les sources approuvées par le musée. Chaque récit est rédigé une seule fois puis enregistré, de sorte que les commissaires peuvent lire et modifier exactement ce qu'entendent les visiteurs."
+      }
+    }
+  ]
+}
+    </script>
+
+    <!-- Breadcrumb Structured data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Nubart",
+                    "item": "https://www.nubart.eu/fr/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Nubart GUIDE",
+                    "item": "https://www.nubart.eu/fr/audioguides.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Nubart GUIDE AI",
+                    "item": "https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html"
+                }
+            ]
+        }
+    </script>
+    <!-- End Structured data -->
+
+    <!-- Google Tag Manager -->
+    <script type="text/plain" data-category="analytics">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TRW7KZS');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script async src="https://plausible.io/js/pa-_SS5raLBVT-tHypWms35n.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init()
+    </script>
+
+    <!-- Cookie consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css" />
+    <script type="module" src="/js/cookieconsent-config.js"></script>
+
+    <title>Nubart GUIDE AI : un audioguide pour chaque objet exposé</title>
+    <meta name="description" content="Nubart GUIDE AI fait parler chaque objet, en s'appuyant uniquement sur les sources approuvées par votre musée. Les commissaires gardent le contrôle. Candidatez pour devenir musée partenaire fondateur." />
+
+    <meta name="author" content="Nubart" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nubart GUIDE AI : l'interprétation du patrimoine par l'IA" />
+    <meta name="twitter:description" content="Nubart GUIDE AI est un nouvel outil d'interprétation du patrimoine qui permet de découvrir chaque pièce grâce à des récits générés par l'IA à partir des sources approuvées par le musée. L'équipe du musée garde le contrôle éditorial. Candidatez pour devenir musée partenaire fondateur." />
+    <meta name="twitter:site" content="@NubartEN" />
+    <meta name="twitter:creator" content="@nubartEN" />
+    <meta name="twitter:image" content="https://www.nubart.eu/assets/img/nubart-guide.webp" />
+
+    <!-- Canonical + hreflang -->
+    <link rel="canonical" href="https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html" />
+    <link rel="alternate" href="https://www.nubart.eu/audio-guides/nubart-guide-ai.html" hreflang="x-default" />
+    <link rel="alternate" href="https://www.nubart.eu/audio-guides/nubart-guide-ai.html" hreflang="en-gb" />
+    <link rel="alternate" href="https://www.nubart.eu/audio-guides/nubart-guide-ai.html" hreflang="en" />
+    <link rel="alternate" href="https://www.nubart.eu/audio-guides/nubart-guide-ai.html" hreflang="en-us" />
+    <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ai.html" hreflang="de" />
+    <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ai.html" hreflang="de-ch" />
+    <link rel="alternate" href="https://www.nubart.eu/es/audioguias/nubart-guide-con-inteligencia-artificial.html" hreflang="es" />
+    <link rel="alternate" href="https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html" hreflang="fr" />
+
+    <!-- OpenGraph for LinkedIn -->
+    <meta property="og:title" content="Nubart GUIDE AI : l'interprétation du patrimoine par l'IA" />
+    <meta property="og:image" content="https://www.nubart.eu/assets/img/nubart-guide.webp" />
+    <meta property="og:author" content="Nubart International" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:description" content="Nubart GUIDE AI est un nouvel outil d'interprétation du patrimoine qui permet de découvrir chaque pièce grâce à des récits générés par l'IA à partir des sources approuvées par le musée. L'équipe du musée garde le contrôle éditorial. Candidatez pour devenir musée partenaire fondateur." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html" />
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+    <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#076e72">
+    <meta name="theme-color" content="#ffffff">
+
+    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=29" rel="stylesheet">
+    <link href="../../assets/css/nubart-guide.css?v=18" rel="stylesheet">
+    <link href="../../assets/css/nubart-guide-ai.css" rel="stylesheet">
+</head>
+
+<body class="nb-theme nb-chrome nb-guide" id="top" data-nb-form-label="Devis Nubart GUIDE" data-nb-form-close="Fermer le formulaire de devis">
+<a class="nb-skip nb-button" href="#main">Aller au contenu</a>
+<span class="nb-scroll-marker" aria-hidden="true"></span>
+<!-- nubart:header:start -->
+<header class="nb-site-header">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../fr/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – accueil"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menu principal" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navigation principale">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produits <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../fr/audioguides.html" aria-current="page"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguides multimédias via code QR (PWA)</small></span></a></li>
+                            <li><a href="../../fr/systeme-audio-visite-guidee/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Système de visite guidée avec traduction par IA</small></span></a></li>
+                            <li><a href="../../fr/audioguide-bateaux-bus.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguide automatisé pour véhicules touristiques</small></span></a></li>
+                            <li><a href="../../fr/traduction-simultanee-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traduction simultanée par IA pour événements</small></span></a></li>
+                            <li><a href="../../fr/gamification-jeu-audioguide.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Jeu en réalité augmentée avec quiz pour audioguides</small></span></a></li>
+                            <li><a href="../../fr/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Son multilingue parfaitement synchronisé via QR pour écrans vidéo</small></span></a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="../../fr/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../fr/a-propos.html">À propos de Nubart</a></li>
+                            <li><a href="../../fr/contact.html">Contacts</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Langues</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../de/">Deutsch</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile">
+                    <details name="nb-site-navigation">
+                        <summary>Production de contenu <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../production-contenus.html">Notre processus de production</a></li>
+                            <li><a href="../materiaux.html">Ce dont nous avons besoin pour produire votre audioguide</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/Demanderundevisouunchantillon/formperma/5sNo8E7lE5KXjTPdE4CXTwFxbt_TZEUNR1QeHRmvew4" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Demander un devis</a></li>
+                <!-- nubart:mobile-items:end -->
+            </ul>
+        </nav>
+    </div>
+</header>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+
+    <section id="hero" class="nb-hero nb-hero--split nb-photo nb-section--dark" aria-labelledby="nb-guide-ai-hero-title">
+        <picture>
+            <source media="(max-width: 40rem)" srcset="../../assets/img/guide/ai/hero-640.webp">
+            <img class="nb-photo__media nb-hero__image" src="../../assets/img/bg/hero-guide-ai.webp" width="2720" height="1536" alt="" fetchpriority="high">
+        </picture>
+        <div class="nb-wrap nb-hero__content">
+            <div class="nb-hero__copy">
+                <p class="nb-hero__tagline mb-3">Nubart GUIDE AI · Programme des musées partenaires fondateurs · Places limitées</p>
+                <h1 class="nb-title nb-title--display" id="nb-guide-ai-hero-title">La voix de votre musée devant chaque pièce</h1>
+                <p class="nb-lede">Un nouvel outil d'interprétation du patrimoine qui propose des récits générés par l'IA pour toute votre collection, fondés exclusivement sur les sources que votre musée a approuvées.</p>
+                <div class="nb-actions">
+                    <a class="nb-button" href="#apply">Candidater comme musée partenaire fondateur <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-right-short"/></svg></a>
+                    <a class="nb-button nb-button--outline" href="#visit">Découvrir le déroulement d'une visite</a>
+                </div>
+            </div>
+            <div class="nb-hero__product gai">
+                <div class="gai-phone position-static mx-auto" role="img" aria-label="Écran de téléphone Nubart GUIDE AI : la caméra est pointée vers un objet et un récit généré par l'IA, clairement identifié comme tel, est lu avec son texte, fondé sur les sources approuvées par le musée.">
+                    <div class="gai-phone-camera">
+                        <span class="gai-phone-target"></span>
+                        <span class="gai-phone-cam-label"><i class="bi bi-camera"></i>Caméra</span>
+                    </div>
+                    <div class="gai-phone-body">
+                        <span class="gai-badge">Récit généré par l'IA</span>
+                        <div>
+                            <p class="gai-phone-title">[Nom de l'objet]</p>
+                            <p class="gai-phone-meta">[Artiste] · [Date] · [Salle]</p>
+                        </div>
+                        <div class="gai-player">
+                            <span class="gai-play"><i class="bi bi-play-fill"></i></span>
+                            <span class="gai-progress"></span>
+                        </div>
+                        <div class="gai-lines">
+                            <span></span><span></span><span class="gai-w88"></span><span class="gai-w64"></span>
+                        </div>
+                        <p class="gai-phone-foot"><i class="bi bi-shield-check"></i>Fondé sur les sources approuvées par le musée</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense" aria-label="Nubart GUIDE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="../audioguides.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
+            <div class="nb-product-nav__links" id="secondary-menu-items">
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Cas d'utilisation <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../audioguides.html">Musées</a></li>
+                        <li><a href="../application-zoo.html">Zoos</a></li>
+                        <li><a href="../audioguide-bateaux-bus.html">Bateaux touristiques</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="../multimedia-audioguide.html">Éléments multimédias</a>
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Production de contenu <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../production-contenus.html">Notre processus de production</a></li>
+                        <li><a href="../materiaux.html">Ce dont nous avons besoin pour produire votre audioguide</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="../blog/audioguides-numeriques-accessibles-musees.html">Accessibilité</a>
+                <a class="nb-product-nav__extra" href="../nubart-clients-projets.html">Clients</a>
+                <a class="nb-button nb-button--outline" href="#apply">Candidater comme partenaire fondateur</a>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="nb-wrap nb-breadcrumb" aria-label="Fil d'Ariane">
+        <a class="nb-link" href="../">Accueil</a>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+        <a class="nb-link" href="../audioguides.html">Nubart GUIDE</a>
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+        <span aria-current="page">Nubart GUIDE AI</span>
+    </nav>
+
+<div class="gai">
+    <!-- ======= Key points ======= -->
+    <section class="nb-section nb-section--tint" aria-label="Points clés">
+        <div class="nb-wrap">
+            <p class="nb-guide-business__intro mb-4">Une extension de Nubart GUIDE, l'audioguide par code QR utilisé par <a class="nb-link" href="../nubart-clients-projets.html">environ 200 institutions dans 28 pays</a>, dont l'Albertina de Vienne et l'Alcázar de Ségovie.</p>
+            <div class="nb-grid nb-guide-cards">
+                <article class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#journal-text"/></svg></span>
+                    <h2 class="nb-card__title">Uniquement les sources approuvées par le musée</h2>
+                    <p>Catalogues, articles, textes de salle et scripts. Si un détail ne figure pas dans les sources du musée, l'audioguide ne l'invente pas.</p>
+                </article>
+                <article class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#file-text"/></svg></span>
+                    <h2 class="nb-card__title">L'équipe du musée garde le contrôle</h2>
+                    <p>Elle peut consulter, modifier ou supprimer n'importe quel texte de récit à tout moment depuis le portail client de Nubart.</p>
+                </article>
+                <article class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#boxes"/></svg></span>
+                    <h2 class="nb-card__title">Toute la collection</h2>
+                    <p>Pas seulement les pièces maîtresses. Les visiteurs peuvent écouter des informations sur n'importe quel objet exposé.</p>
+                </article>
+                <article class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone"/></svg></span>
+                    <h2 class="nb-card__title">Sans application ni compte</h2>
+                    <p>Il s'ouvre dans le navigateur grâce à une carte Nubart. Les visiteurs n'ont jamais à partager leur position.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Why ======= -->
+    <section id="lead" class="nb-section">
+        <div class="nb-wrap gai-split gai-split-top">
+            <div class="gai-col">
+                <h2 class="nb-title mb-4">Une application d'IA généraliste ne connaît pas votre collection</h2>
+                <p>L'équipe de conservation passe des mois à préparer une exposition : elle étudie les pièces, comprend comment elles se répondent et construit un récit autour d'elles. Pourtant, il suffit à un visiteur de pointer son téléphone vers une pièce, ou de la regarder à travers des lunettes connectées, pour obtenir la réponse d'une application d'IA généraliste fondée sur des informations trouvées sur Internet.</p>
+                <p class="gai-quote">Ce sont souvent des informations génériques, parfois inexactes, et jamais l'histoire que l'équipe du musée a construite avec tant de soin.</p>
+                <p>Nubart GUIDE AI met le savoir du musée à la portée de ce visiteur. Il suffit de pointer la caméra du téléphone vers une pièce pour écouter un court récit fondé exclusivement sur les sources approuvées par le musée : catalogues, articles, textes de salle et scripts. Si un détail ne figure pas dans ces sources, l'audioguide ne l'invente pas.</p>
+                <p>Et cela fonctionne pour toute la collection, pas seulement pour les pièces maîtresses qu'un audioguide traditionnel peut se permettre de couvrir. Les visiteurs peuvent écouter des informations sur n'importe quel objet exposé, ce qui leur donne une raison d'utiliser l'audioguide de la première salle à la dernière. Comme les récits sont élaborés à partir de documents que le musée possède déjà, étendre la couverture à des centaines de pièces n'exige pas de préparer et d'enregistrer des centaines de pistes audio.</p>
+            </div>
+            <figure class="gai-figure">
+                <img src="../../assets/img/guide-ai/museum-ai-glasses.webp" width="900" height="1100"
+                     loading="lazy" decoding="async"
+                     alt="Lunettes connectées devant un buste romain en marbre. Une fiche de description générée par l'IA sur le verre indique : Buste en marbre, romain. Probablement une déesse. Source : non indiquée.">
+                <figcaption>Source inconnue, résultat peu crédible, IA générique : le message du musée se perd. Aucun musée ne veut cela.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ======= A visit ======= -->
+    <section id="visit" class="nb-section nb-section--tint">
+        <div class="nb-wrap">
+            <div class="gai-center-head">
+                <h2 class="nb-title mb-4">Voici à quoi ressemble une visite avec Nubart GUIDE AI</h2>
+                <p>Le visiteur accède à l'audioguide avec sa carte Nubart et son propre smartphone. Il n'a pas besoin d'installer d'application ni de créer de compte, et il n'a jamais à partager sa position.</p>
+            </div>
+            <ol class="nb-grid nb-grid--three list-unstyled mb-4" role="list">
+                <li class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#1-circle-fill"/></svg></span>
+                    <h3 class="nb-card__title">Pointer la caméra vers une pièce</h3>
+                    <p>Le visiteur pointe la caméra de son téléphone vers une pièce ou son cartel. Le navigateur lui demande l'autorisation d'accéder à la caméra.</p>
+                </li>
+                <li class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#2-circle-fill"/></svg></span>
+                    <h3 class="nb-card__title">Écouter le récit et lire le texte</h3>
+                    <p>L'audioguide lit un court récit pendant que le texte s'affiche à l'écran. Les visiteurs qui ne peuvent pas écouter l'audio ont ainsi eux aussi accès à l'information.</p>
+                </li>
+                <li class="nb-card">
+                    <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#3-circle-fill"/></svg></span>
+                    <h3 class="nb-card__title">Enregistrer la pièce dans sa collection personnelle</h3>
+                    <p>Chaque pièce découverte s'ajoute à sa collection personnelle, liée à sa carte Nubart, pour pouvoir la retrouver chez lui.</p>
+                </li>
+            </ol>
+            <div class="gai-split gai-split-top" style="gap: 48px;">
+                <div class="gai-col-side">
+                    <h3 class="nb-card__title">Trois styles, un même ensemble de sources</h3>
+                    <div class="gai-chips">
+                        <span class="gai-chip">Pour les enfants</span>
+                        <span class="gai-chip">Version courte</span>
+                        <span class="gai-chip">Plus de détails</span>
+                    </div>
+                    <p class="gai-small">Au début de la visite, chaque visiteur choisit le style qui correspond le mieux à ses centres d'intérêt. Ceux qui abordent le sujet pour la première fois reçoivent des explications simples et faciles à comprendre ; ceux qui le connaissent déjà peuvent aller plus loin. Les trois styles reposent sur les mêmes sources approuvées par le musée. Pour ajouter une nouvelle langue, il suffit de préparer un guide de prononciation. Il n'est pas nécessaire de réécrire ni de réenregistrer les contenus de toute la collection.</p>
+                </div>
+                <div class="gai-col-side">
+                    <h3 class="nb-card__title">Comment l'audioguide identifie chaque pièce</h3>
+                    <ul class="gai-checks">
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Il compare l'image captée par la caméra aux pièces susceptibles de se trouver près du visiteur, par exemple dans la salle où il a identifié la dernière pièce.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Il peut lire le cartel ou le numéro d'inventaire d'une pièce.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Les très petites pièces, comme les pièces de monnaie, peuvent porter un repère discret qui facilite leur identification.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>S'il n'est pas sûr de la pièce concernée, il propose plusieurs possibilités et demande au visiteur de choisir.</span></li>
+                    </ul>
+                    <p class="gai-note">L'efficacité de ces méthodes face aux vitrines, aux reflets et aux pièces similaires exposées côte à côte sera testée sur place avec nos musées partenaires fondateurs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Sources ======= -->
+    <section id="sources" class="nb-section">
+        <div class="nb-wrap gai-split">
+            <div class="gai-col">
+                <h2 class="nb-title mb-4">D'où viennent les informations : uniquement des sources approuvées par le musée</h2>
+                <p>Le musée peut déposer directement les documents dont il dispose déjà : catalogues d'exposition, articles scientifiques, textes de salle et scripts existants, au format Word, PowerPoint, Excel, ou même sous forme de documents numérisés. Il n'est pas nécessaire de les classer ni d'attribuer des textes à chaque pièce. La seule chose dont nous avons besoin sous une forme structurée est une liste des pièces indiquant, pour chacune, son nom ou son numéro d'inventaire, une image et, si possible, la salle où elle se trouve.</p>
+                <p style="margin-bottom: 24px;">Pour chaque pièce, le système analyse les sources approuvées par le musée, repère toutes les informations pertinentes et en enregistre la provenance. Le catalogue constitue la source principale, tandis que certains textes scientifiques sélectionnés peuvent apporter des informations complémentaires. Le récit est généré en utilisant exclusivement ces informations. Si les sources du musée ne contiennent pas un détail précis, l'audioguide indique au visiteur qu'il ne dispose pas de cette information.</p>
+                <div class="gai-rights">
+                    <p class="gai-label">Droits et utilisation des documents</p>
+                    <p>Avant d'utiliser une source, le musée confirme qu'il dispose des droits nécessaires à cet effet. Pour les essais de catalogue rédigés par des auteurs extérieurs, leur autorisation peut également être nécessaire. Si le musée le souhaite, l'audioguide peut citer l'auteur de chaque source. Les images sont gérées séparément : elles n'apparaissent dans les collections personnelles des visiteurs que lorsque les droits d'image correspondants le permettent.</p>
+                    <p>Les documents du musée sont utilisés exclusivement pour son audioguide et ne servent jamais à entraîner des modèles d'IA.</p>
+                </div>
+            </div>
+            <figure class="gai-col-side" style="margin: 0;" role="img" aria-label="Exemple : un extrait mis en évidence du catalogue de l'exposition et le récit généré par l'IA exclusivement à partir de cet extrait, avec une référence à la page du catalogue.">
+                <div class="gai-mock">
+                    <div class="gai-mock-head">
+                        <span class="gai-label">Extrait du catalogue</span>
+                        <span>[Titre du catalogue], p. [00]</span>
+                    </div>
+                    <div class="gai-lines gai-lines-lg">
+                        <span></span><span class="gai-w95"></span><span class="gai-hl gai-w78"></span><span class="gai-hl gai-w88"></span><span class="gai-w64"></span>
+                    </div>
+                </div>
+                <div class="gai-mock-arrow"><i class="bi bi-arrow-down"></i>Récit généré exclusivement à partir de l'extrait mis en évidence</div>
+                <div class="gai-mock gai-mock-strong">
+                    <div class="gai-mock-head">
+                        <span class="gai-badge">Récit généré par l'IA</span>
+                        <span>[Nom de la pièce] · EN</span>
+                    </div>
+                    <div class="gai-lines gai-lines-lg">
+                        <span></span><span class="gai-w88"></span><span class="gai-w78"></span>
+                    </div>
+                    <p class="gai-mock-ref"><i class="bi bi-book"></i>Source consultée : [Titre du catalogue], p. [00]</p>
+                </div>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ======= Curators ======= -->
+    <section id="curators" class="nb-section nb-section--tint">
+        <div class="nb-wrap gai-split gai-split-reverse">
+            <figure class="gai-portal" role="img" aria-label="Vue de l'équipe du musée dans le portail client de Nubart : un récit confronté aux sources du musée, avec les boutons Modifier et Supprimer, et des statistiques sur les pièces les plus scannées, celles qui le sont le moins et celles pour lesquelles les sources n'offrent aucune réponse.">
+                <div class="gai-portal-bar"><strong>Portail client de Nubart</strong><span>Vue de l'équipe du musée</span></div>
+                <div class="gai-portal-body">
+                    <div class="gai-portal-row">
+                        <div>
+                            <p class="gai-phone-title" style="font-size: 18px;">[Nom de la pièce]</p>
+                            <p class="gai-phone-meta" style="font-size: 13px;">[N° d'inventaire] · [Salle]</p>
+                        </div>
+                        <div class="gai-tags"><span class="gai-tag">FR</span><span class="gai-tag">Pièces maîtresses</span></div>
+                    </div>
+                    <span class="gai-badge" style="text-transform: none; letter-spacing: 0;"><i class="bi bi-check-lg"></i>Confronté aux sources du musée</span>
+                    <div class="gai-textbox gai-lines gai-lines-lg">
+                        <span></span><span class="gai-w95"></span><span class="gai-w88"></span><span class="gai-w52"></span>
+                    </div>
+                    <div class="gai-fake-buttons">
+                        <span class="gai-fake-btn gai-fake-btn-primary"><i class="bi bi-pencil"></i>Modifier</span>
+                        <span class="gai-fake-btn">Supprimer</span>
+                    </div>
+                    <div class="gai-stats">
+                        <div class="gai-stat">Les plus scannées<span style="width: 90%; background: #028a8c;"></span></div>
+                        <div class="gai-stat">Rarement scannées<span style="width: 30%; background: #6ec7ba;"></span></div>
+                        <div class="gai-stat">Sans réponse dans les sources<span style="width: 18%; background: #c9301e;"></span></div>
+                    </div>
+                </div>
+            </figure>
+            <div class="gai-col">
+                <h2 class="nb-title mb-4">L'équipe du musée garde le contrôle éditorial de chaque texte</h2>
+                <p>Chaque récit n'est généré qu'une seule fois pour chaque pièce, chaque langue et chaque style. Il est automatiquement confronté aux documents de référence du musée dans toutes les langues, puis enregistré. Tous les visiteurs écoutent le même récit tant que l'équipe du musée ne l'a pas mis à jour. Ainsi, chaque texte peut être consulté, relu et corrigé comme n'importe quel contenu d'un audioguide traditionnel. De plus, comme le même texte n'est pas régénéré pour chaque visiteur, les besoins de traitement et la consommation d'énergie sont réduits.</p>
+                <p style="margin-bottom: 24px;">L'équipe de conservation et de médiation travaille depuis le portail client de Nubart, où elle peut déjà consulter les statistiques d'utilisation et les commentaires des visiteurs. Une nouvelle vue permet de lire n'importe quel récit à tout moment et de le modifier si nécessaire. À partir de ce moment, les visiteurs écoutent la version mise à jour.</p>
+                <ul class="gai-points">
+                    <li><strong>Supprimez un texte.</strong> La prochaine fois qu'un visiteur scannera cette pièce, un nouveau texte sera généré à partir des sources approuvées par le musée.</li>
+                    <li><strong>Corrigez une source.</strong> Si vous repérez une erreur dans l'une de vos sources, il suffit de la mettre à jour dans le portail. Tous les textes qui s'y appuient sont signalés pour relecture et régénérés avec l'information corrigée.</li>
+                    <li><strong>Relisez les textes à l'avance, si vous le souhaitez.</strong> Vous pouvez choisir de préparer et de relire les récits de certaines pièces <em>avant que</em> les visiteurs ne les écoutent, par exemple pour des objets particulièrement délicats. C'est une option, pas une obligation : l'audioguide utilise uniquement les sources approuvées par le musée et indique au visiteur lorsque celles-ci ne contiennent pas un détail précis.</li>
+                    <li><strong>Repérez les lacunes d'information.</strong> La vue de l'équipe du musée montre quelles pièces les visiteurs scannent le plus, lesquelles reçoivent le moins d'attention et dans quels cas les sources disponibles n'offrent pas assez d'informations.</li>
+
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Existing guide + personal collection ======= -->
+    <section class="nb-section" aria-label="Audioguide existant et collection personnelle">
+        <div class="nb-wrap nb-grid nb-grid--two align-items-stretch">
+            <article id="existing-guide" class="nb-card d-flex flex-column gap-3">
+                <h2 class="nb-card__title">Si vous avez déjà un audioguide, il reste tel quel</h2>
+                <p>De nombreux musées disposent déjà d'un audioguide soigneusement élaboré pour leurs pièces les plus importantes. Nubart GUIDE AI ne le modifie pas. Les enregistrements audio existants restent exactement tels quels. La couche d'IA étend la couverture aux autres pièces et aux langues que l'audioguide actuel ne propose pas.</p>
+                <div class="gai-flowbox">
+                    <div class="gai-flow-node"><i class="bi bi-camera" aria-hidden="true"></i>Le visiteur pointe la caméra vers une pièce</div>
+                    <div class="gai-flow-arrow" aria-hidden="true"><i class="bi bi-arrow-down"></i></div>
+                    <div class="gai-flow-branches">
+                        <div class="gai-flow-branch">
+                            <p class="gai-flow-when">Il existe un enregistrement dans sa langue</p>
+                            <p class="gai-flow-then">L'enregistrement existant est lu</p>
+                        </div>
+                        <div class="gai-flow-branch gai-flow-branch-ai">
+                            <p class="gai-flow-when">Il n'y a pas d'enregistrement, ou il n'existe pas dans sa langue</p>
+                            <p class="gai-flow-then">Un récit généré par l'IA, clairement identifié comme tel, est lu</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="gai-small">Si le musée n'a pas encore d'audioguide, Nubart GUIDE AI peut couvrir toute la collection à lui seul. Par la suite, il sera possible d'ajouter des enregistrements professionnels pour les pièces maîtresses de votre choix.</p>
+            </article>
+            <article id="collection" class="nb-card d-flex flex-column gap-3">
+                <h2 class="nb-card__title">Chaque visiteur crée sa propre collection</h2>
+                <p>Chaque pièce découverte par un visiteur s'ajoute à sa collection personnelle, liée à sa carte Nubart : l'audio, le texte et, lorsque les droits d'image le permettent, l'image du catalogue. La carte n'est pas transférable, mais elle peut être réutilisée sans limite. Les visiteurs peuvent ainsi réécouter les récits chez eux, sans compte ni mot de passe.</p>
+                <div class="gai-collection" role="img" aria-label="Collection personnelle d'un visiteur : des cases pour les pièces déjà découvertes et des cases vides pour les salles qu'il lui reste à visiter.">
+                    <p class="gai-collection-title"><i class="bi bi-bookmark"></i>Ma collection</p>
+                    <div class="gai-collection-grid">
+                        <span></span><span class="gai-tile-2"></span><span class="gai-tile-3"></span><span class="gai-tile-todo"></span>
+                        <span class="gai-tile-2"></span><span class="gai-tile-3"></span><span class="gai-tile-todo"></span><span class="gai-tile-todo"></span>
+                    </div>
+                    <p class="gai-collection-note">Cases pleines : pièces découvertes. Cases en pointillés : salles encore à visiter.</p>
+                </div>
+                <p class="gai-small">On parcourt rarement un grand musée en une seule visite. La collection permet aux visiteurs de se rappeler ce qu'ils ont déjà découvert, tandis que les salles qu'ils n'ont pas encore vues peuvent leur donner une raison de revenir. Si le musée corrige ou supprime un récit, le changement se répercute également dans toutes les collections personnelles qui le contiennent.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ======= Pronunciation ======= -->
+    <section id="pronunciation" class="nb-section nb-section--tint">
+        <div class="nb-wrap gai-split">
+            <div class="gai-col">
+                <h2 class="nb-title mb-4">Une prononciation correcte sans devoir écouter tous les enregistrements</h2>
+                <p>Les noms mal prononcés comptent parmi les reproches les plus fréquents faits aux voix de synthèse. Nubart GUIDE AI s'appuie sur les corrections de prononciation accumulées au fil des années de production d'audioguides et tient une liste propre à chaque musée.</p>
+                <p>Le système repère les noms propres et les termes étrangers dans les sources du musée et propose comment les prononcer dans chaque langue de l'audioguide. Notre équipe écoute et relit ces propositions, et le musée approuve la liste une seule fois.</p>
+                <p>Ensuite, un contrôle automatique de l'audio final détecte les éventuelles erreurs de prononciation avant que les visiteurs ne les entendent. Lorsqu'une entrée est corrigée, tous les enregistrements qui contiennent ce nom sont régénérés.</p>
+            </div>
+            <figure class="gai-table-card" aria-label="Exemple de liste de prononciation">
+                <figcaption class="gai-table-title">Liste de prononciation · [Nom du musée]</figcaption>
+                <table class="gai-table">
+                    <thead>
+                    <tr><th scope="col">Nom</th><th scope="col">Langue</th><th scope="col">Statut</th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>[Nom de l'artiste]</td><td>DE</td><td class="gai-ok">Approuvé</td></tr>
+                    <tr><td>[Nom du lieu]</td><td>ES</td><td class="gai-ok">Approuvé</td></tr>
+                    <tr><td>[Terme étranger]</td><td>FR</td><td class="gai-flag">En attente de relecture</td></tr>
+                    </tbody>
+                </table>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ======= Experience ======= -->
+    <section id="experience" class="nb-section gai-dark">
+        <div class="nb-wrap">
+            <h2 class="nb-title mb-4">Le fruit de nombreuses années d'expérience avec les musées et avec l'IA</h2>
+            <div class="gai-facts">
+                <div class="gai-fact"><p class="gai-fact-value">Depuis 2016</p><p>Les musées utilisent Nubart GUIDE depuis 2016.</p></div>
+                <div class="gai-fact"><p class="gai-fact-value">Environ 200</p><p>institutions dans 28 pays utilisent Nubart GUIDE.</p></div>
+                <div class="gai-fact"><p class="gai-fact-value">Brevet LWAC</p><p>Accès par la méthode Light-Weight de Nubart pour le contrôle d'accès web (LWAC), brevetée dans l'UE, en Espagne et aux États-Unis.</p></div>
+                <div class="gai-fact"><p class="gai-fact-value">Serveurs dans l'UE</p><p>Toutes les données sont traitées sur des serveurs situés dans l'UE, conformément au RGPD.</p></div>
+            </div>
+            <p class="gai-label">Institutions qui font déjà confiance à Nubart</p>
+            <p class="gai-customers">Albertina, Vienne · Dornier Museum · Alcázar de Ségovie · Antikenmuseum Bâle · Musée national de Slovénie · Ohio State Reformatory, États-Unis · <a class="nb-link" href="../nubart-clients-projets.html">Voir tous nos clients</a></p>
+            <div class="gai-two-col">
+                <p>Nubart GUIDE AI n'est pas notre premier produit fondé sur l'IA. <a href="../traduction-simultanee-ia/">Nubart TRANSLATE</a> propose l'interprétation en direct par IA pour les événements ; <a href="../systeme-audio-visite-guidee/">Nubart LIVE</a> intègre la traduction en direct par IA aux visites guidées, et les voix de synthèse font déjà partie de notre production d'audioguides. Cette expérience nous a appris dans quels domaines l'IA est fiable, où elle a besoin de règles claires et combien de travail de relecture est nécessaire pour que chaque détail soit juste.</p>
+                <p>Nous connaissons aussi les inquiétudes que l'IA suscite chez les professionnels des musées : informations inventées, noms mal prononcés et perte de contrôle sur la manière dont une collection est présentée. Nubart GUIDE AI a été conçu en tenant compte de ces inquiétudes. Il fonctionne comme une application web progressive (PWA), directement dans le navigateur du visiteur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Founding partner programme ======= -->
+    <section id="programme" class="nb-section">
+        <div class="nb-wrap gai-split gai-split-top" style="gap: 56px;">
+            <div class="gai-col">
+                <h2 class="nb-title mb-4">Le programme des musées partenaires fondateurs</h2>
+                <p class="gai-highlight"><i class="bi bi-check-lg" aria-hidden="true"></i>Les musées partenaires fondateurs ne paient pas de frais de mise en service</p>
+                <p>Le programme s'adresse aux musées possédant de vastes collections, dont l'audioguide actuel ne couvre qu'une partie, ou qui n'ont pas encore d'audioguide.</p>
+                <p>Nous sélectionnons un petit groupe de musées avec lesquels travailler étroitement. Ensemble, nous préparerons les sources et la liste des pièces, nous testerons l'audioguide sur place — y compris la reconnaissance des objets dans les salles mêmes du musée — et nous observerons comment les visiteurs l'utilisent et comment l'équipe du musée travaille avec lui. Ce que nous apprendrons ensemble contribuera à façonner la version qui sera proposée à tous les musées.</p>
+                <div class="gai-callout">
+                    <h3>Vous êtes déjà client de Nubart GUIDE ?</h3>
+                    <p>Vous pouvez ajouter la couche d'IA à votre audioguide actuel et continuer à utiliser vos cartes. Les parcours que vous avez déjà restent tels quels. Indiquez-le dans le formulaire ci-dessous ou contactez votre interlocuteur habituel chez Nubart.</p>
+                </div>
+            </div>
+            <div class="gai-col-side nb-card">
+                <h3 class="nb-card__title">Ce qu'apporte votre musée</h3>
+                <p class="gai-box-intro">Votre équipe n'a pas à rédiger ni à enregistrer de nouveaux contenus.</p>
+                <ul class="gai-checks">
+                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Une liste de pièces avec leur nom ou numéro d'inventaire, une image et la salle, si possible.</span></li>
+                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Les documents de référence du musée, avec les droits nécessaires confirmés.</span></li>
+                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Une personne de contact de l'équipe de conservation ou de médiation, capable de répondre aux questions sur les sources et la liste de prononciation.</span></li>
+                    <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Une bonne couverture mobile ou Wi-Fi dans les salles d'exposition.</span></li>
+                </ul>
+                <p class="gai-box-note">La reconnaissance des pièces et la génération des récits se font en ligne ; la couche d'IA ne fonctionne donc pas hors connexion. En revanche, les parcours et les enregistrements existants d'un Nubart GUIDE classique peuvent continuer à être utilisés hors connexion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Business model ======= -->
+    <section id="business" class="nb-section nb-section--tint">
+        <div class="nb-wrap">
+            <div class="gai-center-head" style="margin-bottom: 44px;">
+                <h2 class="nb-title mb-4">Comment fonctionne le modèle économique</h2>
+                <p>Nubart GUIDE AI parvient aux visiteurs par l'intermédiaire des cartes Nubart. Chaque carte permet d'accéder à l'audioguide numérique depuis son propre téléphone. Le musée reçoit les cartes et les distribue selon le modèle économique qu'il a choisi.</p>
+                <p>Il n'y a pas de licence annuelle : Nubart ne gagne de l'argent que sur les cartes. Le modèle fondé sur les cartes comprend l'hébergement, la maintenance et les outils de gestion de contenu, ainsi qu'une assistance continue de la part de Nubart. Chaque carte est liée à son titulaire ; une fois vendue, elle ne peut donc pas être transférée à une autre personne. Pendant la phase des partenaires fondateurs, Nubart GUIDE AI est disponible selon deux modèles de partage des recettes, tous deux soumis à contrat.</p>
+            </div>
+            <div class="nb-grid nb-grid--two mb-4">
+                <!-- Voluntary revenue share -->
+                <div class="nb-card d-flex flex-column gap-3">
+                    <div>
+                        <span class="gai-label">Partage volontaire des recettes</span>
+                        <h3 class="nb-card__title">Proposé comme option complémentaire</h3>
+                    </div>
+                    <ul class="gai-checks">
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Cartes en dépôt : pas besoin de les acheter à l'avance</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Le musée fixe le prix pour les visiteurs, dans la limite du maximum convenu</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Un tarif fixe par carte, et non un pourcentage des recettes</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Le musée conserve la marge qui dépasse le tarif convenu avec Nubart</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Seules les cartes utilisées par les visiteurs sont facturées</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Réapprovisionnement automatique, sans nouvelle commande</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Facturation mensuelle</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Soumis à contrat</span></li>
+                    </ul>
+                    <div class="gai-plan-fit">
+                        <p>Idéal pour</p>
+                        <p>Les musées qui vendent l'audioguide séparément</p>
+                        <p>Des recettes supplémentaires pour le musée sans investissement initial</p>
+                    </div>
+                </div>
+                <!-- Included in admission (subscription contract) -->
+                <div class="nb-card d-flex flex-column gap-3">
+                    <div>
+                        <span class="gai-label">Abonnement : une carte avec chaque billet</span>
+                        <h3 class="nb-card__title">Inclus dans le prix du billet d'entrée</h3>
+                    </div>
+                    <ul class="gai-checks">
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Une carte pour chaque visiteur, remise avec le billet d'entrée</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Le coût est récupéré via le prix du billet</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Tarif réduit par carte</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Cartes en dépôt</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Réapprovisionnement automatique, sans nouvelle commande</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Facturation des cartes utilisées et des cartes remises</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Soumis à contrat</span></li>
+                    </ul>
+                    <div class="gai-plan-fit">
+                        <p>Idéal pour</p>
+                        <p>Les musées qui souhaitent proposer l'audioguide à tous leurs visiteurs</p>
+                        <p>La plus large audience possible parmi les visiteurs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="gai-business-notes">
+                <p>Si vous vendez des billets en ligne, vous pouvez aussi proposer le même accès non transférable au moyen d'un code numérique associé à chaque billet, via notre API.</p>
+                <p>Nubart GUIDE AI fonctionne avec des cartes personnelles, imprimées ou numériques, car la collection de chaque visiteur est liée à sa carte. Les musées partenaires fondateurs ne paient pas de frais de mise en service. Une fois cette phase terminée, les nouveaux musées s'acquitteront de frais de mise en service uniques et modérés.</p>
+                <p>Nous serons ravis de discuter avec vous des différentes options et de trouver la solution la mieux adaptée à votre musée.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= FAQ ======= -->
+    <section id="faq" class="nb-section">
+        <div class="nb-wrap nb-wrap--narrow">
+            <h2 class="nb-title mb-4">Questions fréquentes des musées</h2>
+            <div class="accordion nb-accordion" id="gaiFaq">
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead1">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq1" aria-expanded="true" aria-controls="gaiFaq1">
+                            <span class="nb-accordion__label">Comment les enregistrements existants cohabitent-ils avec la couche d'IA ?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq1" class="accordion-collapse collapse show" aria-labelledby="gaiFaqHead1" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Le visiteur sélectionne toujours la pièce avec la caméra ; le fonctionnement de l'audioguide est donc le même dans les deux cas. S'il existe un enregistrement professionnel de cette pièce dans la langue du visiteur, c'est cet enregistrement qui est lu. S'il n'existe aucun enregistrement ou s'il n'est pas disponible dans sa langue, le récit généré par l'IA est lu, clairement identifié comme tel.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq2" aria-expanded="false" aria-controls="gaiFaq2">
+                            <span class="nb-accordion__label">Nubart GUIDE AI est-il un chatbot ?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq2" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead2" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Non. Les visiteurs ne tapent pas de questions et ne dialoguent pas avec l'IA. Ils pointent la caméra vers une pièce et écoutent un court récit fondé sur les sources approuvées par le musée. Chaque récit est généré une seule fois et enregistré, de sorte que l'équipe du musée peut consulter et modifier exactement le contenu qu'entendent les visiteurs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="apply" class="nb-section nb-section--tint nb-guide-band" aria-labelledby="nb-guide-ai-apply-title">
+        <div class="nb-wrap">
+            <h2 class="nb-title" id="nb-guide-ai-apply-title">Candidatez pour devenir musée partenaire fondateur</h2>
+            <p class="nb-lede">Parlez-nous un peu de votre musée. Nous vous répondrons personnellement et, si le programme correspond à vos besoins, nous vous proposerons un échange téléphonique.</p>
+            <script src="https://js.hsforms.net/forms/embed/2430134.js" defer></script>
+            <div class="hs-form-frame" data-region="na1" data-form-id="5ddad407-586e-4680-9886-6af83c4146ec" data-portal-id="2430134"></div>
+            <p class="small">Places limitées · Pas de frais de mise en service pour les musées partenaires fondateurs</p>
+        </div>
+    </section>
+</div>
+</main>
+
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Liens utiles</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../fr/contact.html">Contacts</a></li>
+                    <li><a href="../../fr/mentions-legales.html" rel="nofollow">Mentions légales</a></li>
+                    <li><a href="conditions-generales-service.html" rel="nofollow">Conditions générales de Nubart GUIDE</a></li>
+                    <li><a href="../../fr/privacy-policy.html" rel="nofollow">Protection des données</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Préférences en matière de cookies</button></li>
+                    <li><a href="https://share.hsforms.com/12gx6CSXPQzWecc32RwyQww1g33q" rel="nofollow">Abonnez-vous à notre newsletter</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Tous droits réservés</p>
+    </div>
+    <a href="#top" class="nb-back-top" aria-label="Retour en haut" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
+
+<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=17" defer></script>
+
+<!-- Hubspot Analytics scripts with proper async loading -->
+<script type="text/plain" data-category="analytics" id="hs-script-loader" async
+        src="//js.hs-scripts.com/2430134.js"></script>
+</body>
+</html>
