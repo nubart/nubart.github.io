@@ -16,6 +16,7 @@
                 <ul class="nb-footer__links" role="list">
                     <li><a href="{{root}}pt-br/contato.html"{{current_contact}}>Contato</a></li>
                     <li><a href="{{root}}pt-br/nota-legal.html" rel="nofollow">Nota legal</a></li>
+                    <li><a href="{{terms_path}}" rel="nofollow">{{terms_label}}</a></li>
                     <li><a href="{{root}}pt-br/politica-privacidade.html" rel="nofollow">Política de privacidade do site</a></li>
                     <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferências de cookies</button></li>
                     <li><a href="{{newsletter_url}}" rel="nofollow">Inscreva-se em nossa newsletter</a></li>
