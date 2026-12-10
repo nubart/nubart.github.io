@@ -8,45 +8,33 @@
   <title>Post-Event Transcript Authorization – Nubart TRANSLATE</title>
 
   <!-- Icons -->
-  <link rel="shortcut icon" href="https://www.nubart.eu/favicon.ico"/>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 
-  <!-- CSS -->
-  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-  <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
-
-  <style>
-    /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-    @media print {
-      @page { size: A4 portrait; margin: 2cm; }
-      /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-         while keeping each individual item from being split mid-line. */
-      .content-area ol { page-break-inside: auto; }
-      .content-area ol li { page-break-inside: avoid; }
-    }
-  </style>
+  <link href="../assets/css/nubart.css?v=17" rel="stylesheet"/>
+  <link href="../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
-        🖨️ Print this document
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        Print this document
       </button>
-      <img src="../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
+      <img src="../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
     </div>
 
-    <h1>POST-EVENT TRANSCRIPT AUTHORIZATION</h1>
-    <p><strong>Service:</strong> Nubart TRANSLATE</p>
-    <p><strong>Document version:</strong> 1.1 &mdash; November 2026</p>
+    <h1>Post-Event Transcript Authorization</h1>
+    <div class="nb-document__meta">
+      <p><strong>Service:</strong> Nubart TRANSLATE</p>
+      <p><strong>Document version:</strong> 1.1 – November 2026</p>
+    </div>
 
-    <div class="alert alert-warning my-4">
+    <div class="nb-document__notice">
       <p><strong>Please read this document carefully before signing.</strong> This Authorization documents a specific instruction from the Customer as data controller to Nubart as data processor, enabling additional processing activities outside the standard scope of the existing Data Processing Addendum (DPA). By signing below, the Customer confirms that it is authorized to accept all conditions set out herein.</p>
-      <p class="mb-0">Customers whose workflows require transcripts on a regular basis, archival, or post-event documentation should consider dedicated transcription platforms designed specifically for persistent content retention and document production.</p>
+      <p>Customers whose workflows require transcripts on a regular basis, archival, or post-event documentation should consider dedicated transcription platforms designed specifically for persistent content retention and document production.</p>
     </div>
 
     <h2>1. BACKGROUND</h2>
@@ -61,18 +49,18 @@
 
     <h2>2. EVENT DETAILS</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--event">
       <p><strong>Customer (data controller):</strong> _________________________________</p>
       <p><strong>Event date(s):</strong> _________________________________</p>
       <p><strong>Source language(s):</strong> _________________________________</p>
-      <p class="mb-0"><strong>Target language(s) for the Post-Event Transcript:</strong> _________________________________</p>
+      <p><strong>Target language(s) for the Post-Event Transcript:</strong> _________________________________</p>
     </div>
 
     <h2>3. CUSTOMER ACKNOWLEDGEMENTS</h2>
 
-    <p>By signing this Authorization, the Customer confirms, as data controller, each of the following:</p>
+    <p class="nb-document__section-lead">By signing this Authorization, the Customer confirms, as data controller, each of the following:</p>
 
-    <div class="bg-light p-4 my-3">
+    <div class="nb-document__panel nb-document__panel--acknowledgements">
       <ol>
         <li>
           <strong>Explicit request and legal basis.</strong> The Customer explicitly requests that Nubart create a Post-Event Transcript for the event identified in Section 2. The Customer confirms that this request is a documented instruction and that it has a valid legal basis for this processing under the data protection law that applies to it.
@@ -99,7 +87,7 @@
         </li>
 
         <li>
-          <strong>Liability.</strong> Nubart's liability in connection with the Post-Event Transcript is governed by <a href="terms-and-conditions.html#section-9">Section 9 of the Terms and Conditions</a>. The Customer is responsible for the purposes for which it uses the Post-Event Transcript.
+          <strong>Liability.</strong> Nubart's liability in connection with the Post-Event Transcript is governed by <a class="nb-link" href="terms-and-conditions.html#section-9">Section 9 of the Terms and Conditions</a>. The Customer is responsible for the purposes for which it uses the Post-Event Transcript.
         </li>
 
         <li>
@@ -123,10 +111,10 @@
 
     <h2>5. SIGNATURE</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--signature">
       <p>By signing below, the Customer confirms that it has read and understood this Authorization in full, that it accepts all acknowledgements in Section 3 as data controller, and that it is authorized to give this instruction to Nubart.</p>
 
-      <div class="my-4">
+      <div class="nb-document__signature-lines">
         <p><strong>On behalf of the Customer (data controller):</strong></p>
         <p>Full name: _________________________________</p>
         <p>Job title: _________________________________</p>
@@ -135,31 +123,26 @@
         <p>Signature: _________________________________</p>
       </div>
 
-      <div class="bg-white p-3 mt-4 rounded">
-        <h3 class="mt-0">Submit completed form to:</h3>
-        <ul class="mb-0">
+      <div class="nb-document__panel nb-document__panel--submission">
+        <h3>Submit completed form to:</h3>
+        <ul>
           <li>Nubart GmbH (customers outside Spain, Italy, Portugal, Brazil, Latin America): <strong>info@nubart.eu</strong></li>
           <li>Digital Tangible SL (customers in Spain, Italy, Portugal, Brazil, Latin America): <strong>info@digitaltangible.com</strong></li>
         </ul>
       </div>
     </div>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart TRANSLATE &mdash; Post-Event Transcript Authorization v1.1<br>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – Post-Event Transcript Authorization v1.1<br>
       Nubart GmbH, Berlin, Germany &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Spain<br>
       This document forms part of the contractual framework between the Customer and Nubart and should be retained by both parties.</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-  <a href="./" style="color: #00a7b5; text-decoration: none;">
-    ← Back to Nubart TRANSLATE
-  </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← Back to Nubart TRANSLATE</a>
 </div>
 
 </body>

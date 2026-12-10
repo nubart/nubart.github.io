@@ -1,0 +1,12 @@
+# English Contact – design notes for the eventual site handoff
+
+Apply to the maintainer’s current `contact.html` only. Reuse the shared solid inner header, compact intro, product icons and footer. Keep current contact details, canonical, hreflang, metadata, consent and analytics. The reference normalizes the existing BreadcrumbList and adds a ContactPage with a `dateModified`; do not change a publication date. Do not deploy from this reference or roll it out to other languages.
+
+- Install `assets/css/nubart-contact.css` and the shared shell updates. Load Bootstrap CSS, `assets/css/zoho-lightbox.css`, `assets/css/nubart.css`, then `assets/css/nubart-chrome.css` and the page CSS. Load `assets/js/zoho-lightbox.js` before `assets/js/nubart-chrome.js`, both deferred. The page no longer needs the legacy template, inline vendor embeds, or Bootstrap JS, AOS, GLightbox, Isotope, Swiper, and lazysizes. Do not delete files still used by other pages.
+- Keep each product name linked to its overview. Preserve the original GUIDE quote and SYNC demo endpoints and the LIVE pricing/trial and GAME trial anchors. GUIDE’s sample link answers visitors looking for a sample without requiring a quote. MOTION links to its existing custom demo form and TRANSLATE uses the existing free-trial form; neither gets a new form or endpoint.
+- Reuse one Zoho dialog for GUIDE, TRANSLATE and SYNC. The real `<a href>` is the fallback; `data-nb-zoho` supplies the accessible dialog name. Keep the explicit form path, deferred loading on click and original UTM handling. Do not copy the old pair of inline vendor widgets back in. Existing single-form product triggers continue to use `init()` and `open()` without arguments.
+- Keep the existing email address, reply-time wording, phone numbers, regions, and `about.html#team` destination. The same numbers are now clickable `tel:` links; no business details changed.
+
+## Verification
+
+Chose the correct existing form for each product, switched between them without stale iframe state, and checked keyboard activation, close and focus return, reduced motion, and mobile/desktop axe in Chromium. Also checked the existing GUIDE quote dialog after the shared adapter change. Third-party forms were mocked, not submitted. In a fresh 390 px Chromium context with third-party traffic blocked, initial local transfer fell from 1,049 KiB to 305 KiB, including HTML. This is not a production speed benchmark.

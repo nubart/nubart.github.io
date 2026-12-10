@@ -1,0 +1,44 @@
+/* The homepage has no secondary product bar, so anchors need only clear the main header. */
+html:has(> .nb-home) { scroll-padding-block-start: 5rem; }
+@media (max-width: 47.99rem) {
+    html:has(> .nb-home) { scroll-padding-block-start: 4.5rem; }
+}
+
+/* Give the homepage's landscape product art more room without changing product-page heroes. */
+@media (min-width: 62rem) {
+    .nb-home .nb-hero__content { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+    .nb-home .nb-hero__product img { inline-size: min(100%, 32rem); }
+}
+
+.nb-home #products .nb-home-product-role { color: var(--nb-ink); margin-block-end: var(--nb-space-2); }
+.nb-home-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block-end: 0; }
+@media (min-width: 48rem) {
+    .nb-home-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.nb-home-metric {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: var(--nb-space-2);
+    padding: var(--nb-space-4) var(--nb-space-2);
+    text-align: center;
+}
+.nb-home-metric dt { color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-home-metric dd { margin: 0; }
+.nb-home-metric__icon { grid-row: 1; }
+.nb-home-metric__value {
+    grid-row: 2;
+    font: 700 clamp(1.25rem, .95rem + 1.45vw, 2rem)/1.15 var(--nb-font);
+    font-variant-numeric: tabular-nums;
+}
+
+.nb-home-code__controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--nb-space-3); }
+.nb-home-code .form-control {
+    min-block-size: var(--nb-hit);
+    border-radius: var(--nb-radius-small);
+    transition: border-color var(--nb-feedback), background-color var(--nb-feedback);
+}
+.nb-home-code .form-control:focus { border-color: var(--nb-accent); box-shadow: none; }
+@media (hover: hover) {
+    .nb-home-code .form-control:hover:not(:focus) { border-color: var(--nb-muted); }
+}

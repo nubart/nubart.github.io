@@ -22,23 +22,25 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../assets/css/demos-trials.css" rel="stylesheet">
+    <link href="../assets/css/nubart.css" rel="stylesheet">
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 
 <main id="main">
 <div class="demo-wrap">
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Print Instructions (A4 portrait)
     </button>
     <!-- Header -->
     <div class="page-header">
-        <img src="../assets/img/logo.png" alt="Nubart" class="nubart-logo">
+        <img src="../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart" class="nubart-logo">
         <h1>How to Test Your Nubart MOTION Demo</h1>
-        <p class="subtitle">GPS-triggered audio guide &mdash; step-by-step instructions</p>
+        <p class="subtitle">GPS-triggered audio guide &ndash; step-by-step instructions</p>
     </div>
 
     <!-- QR Code (generated dynamically from ?demo= parameter) -->
@@ -55,13 +57,13 @@
 
     <!-- What this covers -->
     <div class="situation-box">
-        <strong>Phase 1 of 2 &mdash; GPS &amp; Connectivity Validation</strong>
+        <strong>Phase 1 of 2 &ndash; GPS &amp; Connectivity Validation</strong>
         This demo is the first of two steps towards your final audio guide setup. Its purpose is twofold:
         for you, to experience how tracks trigger automatically as your vehicle passes each point of interest;
         for us, to review the geo-tracking heatmaps generated during your route and assess internet and GPS
         coverage along the way. The results of this phase will give both of us the information we need to
         move forward confidently with Phase 2, where we configure the full remote control system for your
-        passengers. Please note any tracks that trigger too early, too late, or not at all &mdash; everything
+        passengers. Please note any tracks that trigger too early, too late, or not at all &ndash; everything
         can be fine-tuned once we have reviewed the data together.
     </div>
 
@@ -75,14 +77,14 @@
         <div class="step-body">
             <p><strong>Grant geolocation permissions.</strong> Because Nubart is web-based (not a native app),
                 your browser needs location access. You will be prompted automatically when you scan the QR
-                code &mdash; tap <em>Allow</em> for all requests. Do not manually lock your screen during the test.</p>
+                code &ndash; tap <em>Allow</em> for all requests. Do not manually lock your screen during the test.</p>
             <p><strong>Set your volume high enough</strong> before you begin.</p>
             <p>If the demo does not trigger correctly, the issue is usually related to location permissions. These can exist at three levels:</p>
             <ul>
-                <li><strong>System level</strong> &mdash; your phone's operating system settings</li>
-                <li><strong>Browser level</strong> &mdash; find your browser under "Applications" in system
+                <li><strong>System level</strong> &ndash; your phone's operating system settings</li>
+                <li><strong>Browser level</strong> &ndash; find your browser under "Applications" in system
                     settings and enable location access there</li>
-                <li><strong>Domain level</strong> &mdash; our guides run on <code>nub.art</code>. In your
+                <li><strong>Domain level</strong> &ndash; our guides run on <code>nub.art</code>. In your
                     browser's Privacy &amp; Security settings, confirm that <code>nub.art</code> has location
                     access enabled.</li>
             </ul>
@@ -95,7 +97,7 @@
     <div class="step-block">
         <div class="step-header">
             <span class="step-number">2</span>
-            <h3>Check the First Track &mdash; at Your Office</h3>
+            <h3>Check the First Track &ndash; at Your Office</h3>
         </div>
         <div class="step-body">
             <p>We have placed a temporary track at your office location. Scan the QR code above and wait a
@@ -103,7 +105,7 @@
                 are ready to go out on the route.</p>
             <div class="callout tip">
                 <i class="bi bi-lightbulb me-1"></i>
-                If the track plays at your office, everything is working &mdash; head straight to the vehicle.
+                If the track plays at your office, everything is working &ndash; head straight to the vehicle.
             </div>
             <p>If nothing plays, check the Troubleshooting section below before proceeding.</p>
         </div>
@@ -119,9 +121,9 @@
             <p>Take your smartphone on your vehicle and run your route as normal. Tracks will play automatically as you approach each point of interest.</p>
             <ul>
                 <li>Make sure mobile data is enabled during the entire route.</li>
-                <li>Keep the browser open and the screen active &mdash; do not lock it manually.</li>
+                <li>Keep the browser open and the screen active &ndash; do not lock it manually.</li>
                 <li>Hold the phone close to a window if you notice triggering issues.</li>
-                <li>If a track plays slightly early or late, note it &mdash; triggering zones can be adjusted.</li>
+                <li>If a track plays slightly early or late, note it &ndash; triggering zones can be adjusted.</li>
                 <li>To repeat the test, <strong>refresh the page or re-scan the QR code</strong> first so
                     the guide restarts from the beginning.</li>
             </ul>
@@ -167,30 +169,30 @@
         <div class="trouble-item">
             <strong><i class="bi bi-crosshair me-2 text-warning"></i>Location visible but jumps around on the map</strong>
             <p>Make sure you have granted <em>precise location</em> access rather than just a general area.
-                If jumps persist outdoors, your device may have a weak GPS chipset &mdash; try with a
+                If jumps persist outdoors, your device may have a weak GPS chipset &ndash; try with a
                 different smartphone model.</p>
         </div>
 
         <div class="trouble-item">
             <strong><i class="bi bi-reception-0 me-2 text-danger"></i>A few tracks do not trigger at all</strong>
             <p>These points likely fall in areas with limited internet or GPS coverage. Note which ones and
-                let us know &mdash; in rare coverage gaps, we can apply alternative triggering strategies, like timed triggers.</p>
+                let us know &ndash; in rare coverage gaps, we can apply alternative triggering strategies, like timed triggers.</p>
         </div>
 
         <div class="trouble-item">
             <strong><i class="bi bi-x-circle me-2 text-danger"></i>Many tracks are not triggering</strong>
             <p>This usually means there is no reliable internet or GPS signal in your vehicle. Try refreshing
                 and repeating the route with the phone held close to a window. If the problem persists across
-                the whole route, your area may need a satellite antenna &mdash; contact us and we will advise.</p>
+                the whole route, your area may need a satellite antenna &ndash; contact us and we will advise.</p>
         </div>
 
     </div>
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>Questions? Write to us at <a href="mailto:info@nubart.eu">info@nubart.eu</a>
-            &nbsp;&mdash;&nbsp;
-            <a href="https://www.nubart.eu">www.nubart.eu</a>
+        <p>Questions? Write to us at <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>
+            &nbsp;&ndash;&nbsp;
+            <a class="nb-link" href="https://www.nubart.eu">www.nubart.eu</a>
         </p>
     </div>
 

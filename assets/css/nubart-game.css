@@ -1,0 +1,22 @@
+/* English GAME follows GUIDE's product colors and shared component layouts. */
+.nb-game {
+    --nb-product-nav-surface: var(--nb-action);
+    --nb-product-nav-hover: var(--nb-action-hover);
+}
+
+.nb-game .nb-hero {
+    --nb-photo-overlay: radial-gradient(ellipse at 43% 51%, rgb(13 24 29 / 80%), rgb(13 24 29 / 62%) 43%, rgb(13 24 29 / 30%));
+}
+@media (max-width: 35.99rem) {
+    .nb-game .nb-hero {
+        /* Keep the copy below the children's faces in the mobile crop. */
+        align-items: end;
+        --nb-photo-overlay: linear-gradient(180deg, rgb(13 19 25 / 34%), rgb(15 25 30 / 30%) 37%, rgb(13 24 29 / 78%) 55%, rgb(13 24 29 / 83%) 80%, rgb(13 24 29 / 58%));
+    }
+}
+@media (min-width: 36rem) and (max-width: 47.99rem) {
+    .nb-game .nb-hero__image { object-position: 65% 54%; }
+}
+
+.nb-game .nb-about .nb-icon-list .nb-icon { color: var(--nb-accent); }
+.nb-game .nb-about figcaption { color: var(--nb-muted); font-size: var(--nb-text-small); }

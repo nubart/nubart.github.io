@@ -257,7 +257,7 @@ function calcCompute() {
         </li>
         <li class="d-flex justify-content-between border-bottom pb-1 mb-1">
             <span class="text-muted">${ui.extraHours(totalExtraHours)}</span>
-            <strong>${totalExtraHours > 0 ? '€'+(totalExtraHours * CALC_EXTRA).toLocaleString('de-DE') : '—'}</strong>
+            <strong>${totalExtraHours > 0 ? '€'+(totalExtraHours * CALC_EXTRA).toLocaleString('de-DE') : i18n.emptyValue}</strong>
         </li>
         ${lwacRow}
         <li class="d-flex justify-content-between">
@@ -280,6 +280,7 @@ function calcCompute() {
 // Default English strings — override per page via window.CALC_I18N
 const CALC_I18N_DEFAULT = {
     email:        'info@nubart.eu',
+    emptyValue:   '—',
     subject:      (days, total) => `Quote request – Nubart TRANSLATE event (${days} day${days>1?'s':''}, est. ${total})`,
     roomLabel:    (i)           => `Room ${i}`,
     roomSuffix:   (n)           => `${n} simultaneous rooms`,
@@ -322,7 +323,7 @@ function calcRequestQuote() {
     const i18n = Object.assign({}, CALC_I18N_DEFAULT, window.CALC_I18N || {});
 
     const totalEl = document.getElementById('calc-result-total');
-    const total = totalEl ? totalEl.textContent : '—';
+    const total = totalEl ? totalEl.textContent : i18n.emptyValue;
 
     let eventDetails;
     if (!multiroom) {
@@ -368,8 +369,9 @@ function calcRequestQuote() {
     };
 
     // Show the panel
-    document.getElementById('calc-quote-panel').classList.remove('d-none');
-    document.getElementById('calc-quote-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const panel = document.getElementById('calc-quote-panel');
+    panel.classList.remove('d-none');
+    panel.scrollIntoView({ behavior: panel.hasAttribute('data-calc-instant-scroll') ? 'instant' : 'smooth', block: 'nearest' });
 }
 
 function calcCloseQuotePanel() {

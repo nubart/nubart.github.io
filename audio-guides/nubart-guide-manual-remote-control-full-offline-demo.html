@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-    <title>Your Nubart GUIDE with remote control | Demo | Nubart</title>
+    <title>Your Nubart GUIDE with Remote Control | Demo | Nubart</title>
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Vendor CSS Files -->
@@ -21,27 +21,29 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../assets/css/demos-trials.css" rel="stylesheet">
+    <link href="../assets/css/nubart.css" rel="stylesheet">
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
 
 
+    <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
         🖨️ Print Instructions (A4 portrait)
     </button>
 
     <!-- Header -->
     <div class="page-header">
-        <img src="../assets/img/logo.png" alt="Nubart" class="nubart-logo">
-        <h1>Your Nubart GUIDE with remote control | Free Demo</h1>
-        <p class="subtitle">Full offline mode with manual remote control &mdash; the setup we've prepared for your evaluation</p>
+        <img src="../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart" class="nubart-logo">
+        <h1>Your Nubart GUIDE with Remote Control | Free Demo</h1>
+        <p class="subtitle">Full offline mode with manual remote control &ndash; the setup we've prepared for your evaluation</p>
     </div>
 
     <!-- Welcome -->
@@ -50,7 +52,7 @@
         Thank you for your interest in Nubart GUIDE. This page contains everything you need to try
         the demo we've prepared for you: a Nubart GUIDE running in <strong>full offline mode</strong>,
         with <strong>manual remote control</strong> layered on top so a guide can trigger tracks for
-        the whole group in real time &mdash; built with your site's very limited connectivity in mind.
+        the whole group in real time &ndash; built with your site's very limited connectivity in mind.
     </div>
 
     <div class="demo-image-wrap">
@@ -61,7 +63,7 @@
     <div class="situation-box">
         <strong>Why this setup</strong>
         Once a visitor's device has preloaded the guide, it keeps working with zero signal for the
-        rest of the visit &mdash; that's what "full offline mode" covers below. Remote control is a
+        rest of the visit &ndash; that's what "full offline mode" covers below. Remote control is a
         separate mechanic layered on top: it needs only a very small amount of bandwidth to send each
         trigger, so it works even on a poor connection, but it does need <em>some</em> signal to reach
         the guide's device. Step 3 and the box below explain what to do on the rare occasion a spot on
@@ -82,7 +84,7 @@
             <div id="first-time-block">
                 <p class="login-label"><strong>First time only: create your account</strong></p>
                 <div class="login-link-block">
-                    <a id="invite-link" href="#" target="_blank" rel="noopener"></a>
+                    <a class="nb-link" id="invite-link" href="#" target="_blank" rel="noopener"></a>
                 </div>
                 <p style="font-size:0.8rem; color:#000; margin-top:6px;">
                     Use this link to set your password. You only need it once.
@@ -101,7 +103,7 @@
 
             <p class="login-label"><strong>Log in here</strong></p>
             <div class="login-link-block">
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                     www.nub.art/customer/login
                 </a>
             </div>
@@ -145,7 +147,7 @@
                 <span class="role-label role-listener">Visitor device</span>
                 <strong>Preload before you go dark.</strong> Scan the QR code and select a
                 language while you still have connectivity. Wait for the guide to finish loading
-                fully before heading into a low-signal area &mdash; that's the one moment in the
+                fully before heading into a low-signal area &ndash; that's the one moment in the
                 whole visit where a connection is actually required.
             </div>
         </div>
@@ -155,7 +157,7 @@
             <div>
                 <span class="role-label role-speaker">Guide device</span>
                 <strong>Watch the track colour as you trigger.</strong> It tells you whether each
-                track actually got through &mdash; see Step 3 below for what each colour means.
+                track actually got through &ndash; see Step 3 below for what each colour means.
             </div>
         </div>
 
@@ -169,7 +171,7 @@
         </div>
         <div class="step-body">
             <p>On the <span class="role-label role-speaker">Guide device</span>, go to
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                     www.nub.art/customer/login</a> and log in. If this is your first time, use the
                 registration link in the box above to create your account first.</p>
             <ol>
@@ -179,7 +181,7 @@
             <div class="callout">
                 <i class="bi bi-info-circle me-1"></i>
                 The Guide device needs to stay connected for the whole tour to send trigger
-                signals &mdash; but only a very small amount of bandwidth per trigger, so even a
+                signals &ndash; but only a very small amount of bandwidth per trigger, so even a
                 weak signal is normally enough.
             </div>
             <div class="callout tip">
@@ -227,26 +229,26 @@
                 what's happening:</p>
 
             <ul>
-                <li>🟢 <strong>Green</strong> &mdash; not triggered yet.</li>
-                <li>🔴 <strong>Red, with a progress bar</strong> &mdash; sending now. Wait for it
+                <li>🟢 <strong>Green</strong> &ndash; not triggered yet.</li>
+                <li>🔴 <strong>Red, with a progress bar</strong> &ndash; sending now. Wait for it
                     to turn grey before you trigger the next one.</li>
-                <li>🔘 <strong>Grey</strong> &mdash; sent successfully. You can click it again
+                <li>🔘 <strong>Grey</strong> &ndash; sent successfully. You can click it again
                     any time to resend it.</li>
-                <li>🟡 <strong>Yellow</strong> &mdash; couldn't send. Normally means zero
+                <li>🟡 <strong>Yellow</strong> &ndash; couldn't send. Normally means zero
                     connectivity at that spot.</li>
             </ul>
 
             <div class="callout warning">
                 <i class="bi bi-exclamation-triangle me-1"></i>
                 If a track turns yellow, tell your participants its number and ask them to select
-                it manually on their own device &mdash; since the guide is already preloaded,
+                it manually on their own device &ndash; since the guide is already preloaded,
                 visitors can always browse and play any track themselves.
             </div>
 
             <div class="callout tip">
                 <i class="bi bi-arrow-counterclockwise me-1"></i>
                 When the tour is over, click <strong>Restart Tour</strong> at the bottom of the
-                Guide device's screen. It has no effect on the Visitor devices &mdash; it only
+                Guide device's screen. It has no effect on the Visitor devices &ndash; it only
                 resets all tracks back to green on your own screen, ready for the next group. Skip
                 it, and every track will still show grey the next time you open Remote Control.
             </div>
@@ -266,11 +268,11 @@
             <strong>Want more background?</strong><br>
             <span style="font-size:0.88rem; color:#555;">Two articles cover the mechanics behind
             this demo in more depth:</span><br>
-            <a href="https://www.nubart.eu/audio-guides/remote-controlled-guides-solution.html"
+            <a class="nb-link" href="https://www.nubart.eu/audio-guides/remote-controlled-guides-solution.html"
                target="_blank" rel="noopener">
                 nubart.eu &rarr; Remote-controlled audio guides
             </a><br>
-            <a href="https://www.nubart.eu/audio-guides/offline-mode-best-practices.html"
+            <a class="nb-link" href="https://www.nubart.eu/audio-guides/offline-mode-best-practices.html"
                target="_blank" rel="noopener">
                 nubart.eu &rarr; Offline mode for audio guides
             </a>
@@ -296,7 +298,7 @@
             <p class="rep-title">Sales Manager</p>
             <div class="rep-contact">
                 <i class="bi bi-envelope me-1"></i>
-                <a href="mailto:evelyn@nubart.eu">evelyn@nubart.eu</a><br>
+                <a class="nb-link" href="mailto:evelyn@nubart.eu">evelyn@nubart.eu</a><br>
                 <i class="bi bi-telephone me-1"></i>
                 Europe: +49 307 5669416<br>
                 <i class="bi bi-telephone me-1"></i>
@@ -307,9 +309,9 @@
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>Questions? Write to us at <a href="mailto:info@nubart.eu">info@nubart.eu</a>
-            &nbsp;&mdash;&nbsp;
-            <a href="https://www.nubart.eu">www.nubart.eu</a>
+        <p>Questions? Write to us at <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>
+            &nbsp;&ndash;&nbsp;
+            <a class="nb-link" href="https://www.nubart.eu">www.nubart.eu</a>
         </p>
     </div>
 

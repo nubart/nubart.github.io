@@ -1,0 +1,57 @@
+/* English LIVE composition; shared states and motion live in the Nubart foundation. */
+.nb-live .nb-hero {
+    --nb-photo-overlay: linear-gradient(180deg, rgb(12 24 26 / 53%), rgb(10 25 30 / 85%));
+}
+.nb-live .nb-hero__image { object-position: 50% 45%; }
+
+
+.nb-live-eyebrow { margin-block-end: var(--nb-space-2); color: var(--nb-accent); font-size: var(--nb-text-small); font-weight: 700; }
+.nb-live .nb-about__layout .nb-lede { margin-block-end: var(--nb-space-4); }
+.nb-live-compare .text-muted { color: var(--nb-muted) !important; }
+.nb-live-compare .nb-card .nb-icon { flex: none; }
+.nb-live-card--highlight { background: var(--nb-accent-soft); }
+.nb-live-compare .nb-card__title .nb-icon { color: var(--nb-danger); }
+.nb-live-compare .nb-live-card--highlight .nb-card__title .nb-icon { color: var(--nb-accent); }
+.nb-live-media { display: block; max-inline-size: 100%; block-size: auto; border-radius: var(--nb-radius-small); }
+.nb-live-codes .nb-live-media { max-inline-size: min(100%, 18rem); margin-inline: auto; }
+.nb-live-code-list p:last-child, .nb-live-details li:last-child, .nb-live-benefits p:last-child { margin-block-end: 0; }
+.nb-live-code-list .nb-icon, .nb-live-final__action .nb-icon { color: var(--nb-accent); }
+.nb-live-benefits { --nb-grid-min: min(100%, 17rem); }
+.nb-live .nb-client-grid { --nb-logo-columns-wide: 6; }
+.nb-live-feature--featured img { margin-block-start: var(--nb-space-4); }
+@media (min-width: 63rem) {
+    .nb-live-benefits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .nb-live-benefits > :last-child { grid-column: 2; }
+}
+.nb-live-details li { margin-block-end: var(--nb-space-2); }
+.nb-live-crosslink { padding-block-start: var(--nb-section-space); }
+.nb-live-crosslink p, .nb-live-demo .small { color: var(--nb-muted); }
+.nb-live-crosslink__body, .nb-live-final__body { display: grid; align-items: center; gap: var(--nb-space-5); }
+.nb-live-crosslink__media img { display: block; inline-size: 5rem; block-size: auto; }
+.nb-live-demo { padding-block-start: var(--nb-space-7); }
+.nb-live-demo .ratio { overflow: hidden; border: 1px solid var(--nb-line); border-radius: var(--nb-radius); background: var(--nb-dark); }
+.nb-live-demo iframe { border: 0; }
+.nb-live-questions { display: grid; gap: var(--nb-space-5); align-items: center; }
+.nb-live-questions__demos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nb-live-questions__demos figure { min-inline-size: 0; margin-block-end: 0; text-align: center; }
+.nb-live-questions__demos video { display: block; max-inline-size: 100%; block-size: auto; margin-inline: auto; border-radius: var(--nb-radius-small); background: var(--nb-dark); }
+@media (max-width: 35.99rem) {
+    .nb-live-questions__demos { grid-template-columns: minmax(0, 18rem); justify-content: center; }
+}
+@media (min-width: 57rem) {
+    .nb-live-questions { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+    .nb-live-crosslink__body { grid-template-columns: auto minmax(0, 1fr); }
+    .nb-live-final__body { grid-template-columns: minmax(0, 1fr) auto; }
+    .nb-live-final__action { padding-inline-start: var(--nb-space-5); border-inline-start: 1px solid var(--nb-line); }
+}
+.nb-live-final { padding-block-start: 0; }
+.nb-live-final .nb-lede { margin-block-end: 0; }
+.nb-live-final__action li { margin-block-start: var(--nb-space-2); color: var(--nb-muted); font-size: var(--nb-text-small); }
+
+/* Preserve wizard state, calculator JS, and print classes while adapting the screen styles. */
+@media screen {
+    .nb-live #pricing [id^="btn-pkg-"] { inline-size: 100%; }
+    .nb-live #pricing .nb-live-price-badge { background: var(--nb-action); color: var(--nb-action-ink); font-size: .68rem; }
+    .nb-live #pricing .nb-live-price-image { inline-size: clamp(2rem, 6vw, 4.5rem); block-size: auto; flex: none; border-radius: var(--nb-radius-small); }
+    .nb-live #pricing #live-calc-result-total { font-size: clamp(1.75rem, 3vw, 2.6rem) !important; }
+}

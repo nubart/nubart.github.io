@@ -85,8 +85,10 @@
 
 .breakeven-calc .bc-inp input {
     width: 100%;
+    appearance: none;
     font-family: inherit;
     font-size: 15px;
+    line-height: 1.5;
     font-weight: 600;
     color: #0f2e2e;
     padding: 10px 12px;
@@ -160,3 +162,50 @@
     color: rgba(255, 255, 255, .7);
     margin-top: 10px;
 }
+
+/* Preserve the Bootstrap Reboot size for the calculator source note. */
+.nb-article__muted small { font-size: .875em; }
+
+/* The redesigned article opts into the shared flat pricing panels. */
+.nb-theme .breakeven-calc {
+    margin-block: var(--nb-space-5);
+    padding: 0;
+    border-color: var(--nb-line);
+    border-radius: var(--nb-radius-large);
+    background: var(--nb-surface);
+    color: var(--nb-ink);
+    box-shadow: none;
+}
+.nb-theme .breakeven-calc .bc-top { padding: var(--nb-card-padding) var(--nb-card-padding) var(--nb-space-4); }
+.nb-theme .breakeven-calc .bc-top h3 { color: var(--nb-ink); font: 700 var(--nb-text-card)/1.25 var(--nb-font); }
+.nb-theme .breakeven-calc :is(.bc-sub, .bc-foot, .bc-hint, .bc-pre) { color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-theme .breakeven-calc .bc-sub { margin-block-start: var(--nb-space-2); }
+.nb-theme .breakeven-calc .bc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 620px) { .nb-theme .breakeven-calc .bc-grid { grid-template-columns: minmax(0, 1fr); } }
+.nb-theme .breakeven-calc :is(.bc-in, .bc-out) { padding: var(--nb-card-padding); border-block-start: 1px solid var(--nb-line); }
+.nb-theme .breakeven-calc .bc-out { background: var(--nb-tint); color: var(--nb-ink); }
+@media (max-width: 47.99rem) {
+    /* Keep right-aligned results clear of the shared back-to-top button. */
+    .nb-theme .breakeven-calc .bc-out { padding-inline-end: max(var(--nb-card-padding), calc(var(--nb-hit) + 1.25rem - var(--nb-gutter))); }
+}
+.nb-theme .breakeven-calc .bc-field label { font-size: var(--nb-text-small); }
+.nb-theme .breakeven-calc .bc-inp input {
+    min-inline-size: 0;
+    border-color: var(--nb-muted);
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-surface);
+    color: var(--nb-ink);
+}
+@media (hover: hover) {
+    .nb-theme .breakeven-calc .bc-inp input:hover { border-color: var(--nb-accent); background-color: var(--nb-tint); }
+}
+.nb-theme .breakeven-calc .bc-inp input:focus-visible { outline: 2px solid var(--nb-focus); outline-offset: 2px; }
+.nb-theme .breakeven-calc :is(.bc-hero, .bc-row) { border-color: var(--nb-line); }
+.nb-theme .breakeven-calc .bc-hero .bc-l { color: var(--nb-muted); text-transform: none; letter-spacing: normal; font-size: var(--nb-text-small); }
+.nb-theme .breakeven-calc .bc-hero .bc-b { color: var(--nb-accent); font-weight: 700; }
+.nb-theme .breakeven-calc .bc-row { gap: var(--nb-space-2); }
+.nb-theme .breakeven-calc :is(.bc-v, .bc-b) { overflow-wrap: anywhere; }
+.nb-theme .breakeven-calc .bc-v { text-align: end; }
+.nb-theme .breakeven-calc .bc-box { background: var(--nb-accent-soft); font-size: var(--nb-text-small); }
+.nb-theme .breakeven-calc .bc-box b { color: var(--nb-ink); }
+.nb-theme .breakeven-calc .bc-foot { margin-block-end: 0; }

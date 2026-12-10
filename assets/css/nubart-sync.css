@@ -1,0 +1,33 @@
+/* English SYNC composition; controls, cards and calculator surfaces are shared. */
+.nb-sync {
+    --nb-product-nav-surface: var(--nb-action);
+    --nb-product-nav-hover: var(--nb-action-hover);
+}
+
+/* The tightly cropped portrait cutout follows the available hero height. */
+.nb-sync .nb-hero__product img { block-size: min(28rem, 58svh); inline-size: auto; max-inline-size: 100%; }
+
+.nb-sync-demo { --nb-photo-overlay: linear-gradient(180deg, rgb(9 22 28 / 67%), rgb(9 22 28 / 80%)); }
+.nb-sync-how { --nb-photo-overlay: linear-gradient(180deg, rgb(9 22 28 / 60%), rgb(9 22 28 / 75%)); }
+.nb-sync-demo .nb-photo__media { object-position: 72% center; }
+.nb-sync-how .nb-photo__media { object-position: 27% center; }
+.nb-sync-demo__layout { align-items: start; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+.nb-sync-player { overflow: hidden; border: 1px solid var(--nb-line); border-radius: var(--nb-radius-small); background: var(--nb-dark); }
+.nb-sync-player iframe { border: 0; }
+.nb-sync-demo__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--nb-space-2); }
+.nb-sync-demo__steps .nb-card { padding: var(--nb-space-2); }
+.nb-sync-demo__steps figure { display: grid; gap: var(--nb-space-2); justify-items: center; }
+.nb-sync-demo__steps figcaption { font-weight: 600; }
+.nb-sync-demo__steps img { inline-size: min(100%, 7.5rem); block-size: auto; }
+.nb-sync-demo__steps li:first-child img { inline-size: 100%; }
+.nb-sync-demo__steps figcaption, .nb-sync .nb-about__media figcaption { color: var(--nb-muted); font-size: var(--nb-text-small); text-align: center; }
+.nb-sync-audio-compat { margin-block-start: var(--nb-space-7); }
+.nb-sync-clients { --nb-logo-columns-middle: 3; --nb-logo-columns-wide: 3; }
+.nb-sync-clients > li { padding: var(--nb-space-4); text-align: center; }
+.nb-sync-clients img { margin: 0 auto var(--nb-space-2); }
+.nb-sync-clients figcaption span { display: block; color: var(--nb-muted); font-size: var(--nb-text-small); }
+
+/* The existing calculator writes inline chip colors; use theme tokens on this opted-in page. */
+.nb-sync #calc-summary-chips .badge { background: var(--nb-accent-soft) !important; color: var(--nb-accent) !important; }
+.nb-sync #calc-months-warning { color: var(--nb-caution) !important; }
+@media print { .nb-sync #calc-quote-panel { display: none !important; } }

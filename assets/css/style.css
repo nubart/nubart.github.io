@@ -435,6 +435,13 @@ body {
   color: #444444;
 }
 
+/* Legacy equivalent of the adjacent paragraph spacing in nubart.css. */
+@media screen {
+  :where(main, [role="main"]) p + p:where(:not(nav p, footer p, .fixed-sidebar p)) {
+    margin-block-start: 1rem;
+  }
+}
+
 a {
   color: #53D3C5;
   text-decoration: none;

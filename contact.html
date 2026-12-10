@@ -8,30 +8,28 @@
     <!-- Structured data -->
 
     <script type="application/ld+json">
-
-        {
-            "@context": "http://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@id": "https://www.nubart.eu/",
-                        "name": "Nubart"
-                    }
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "item": {
-                        "@id": "https://www.nubart.eu/contact.html",
-                        "name": "Contact"
-                    }
-                }
-            ]
-        }
-
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ContactPage",
+                "@id": "https://www.nubart.eu/contact.html#webpage",
+                "url": "https://www.nubart.eu/contact.html",
+                "name": "Get in Touch with Nubart!",
+                "inLanguage": "en",
+                "dateModified": "2026-12-03",
+                "breadcrumb": {"@id": "https://www.nubart.eu/contact.html#breadcrumb"}
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://www.nubart.eu/contact.html#breadcrumb",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Nubart", "item": "https://www.nubart.eu/"},
+                    {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.nubart.eu/contact.html"}
+                ]
+            }
+        ]
+    }
     </script>
 
     <!-- End Structured data -->
@@ -84,887 +82,194 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="alternate" href="https://www.nubart.eu/pt-br/contato.html" hreflang="pt"/>
 
     <!-- Icons -->
-    <link rel="shortcut icon" href="https://www.nubart.eu/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="https://www.nubart.eu/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="https://www.nubart.eu/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="https://www.nubart.eu/favicon-16x16.png">
-    <link rel="mask-icon" href="https://www.nubart.eu/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="mask-icon" href="safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/custom.css" rel="stylesheet">
-
-
-
-
-    <!-- =======================================================
-    * Template Name: Dewi - v4.6.0
-    * Template URL: https://bootstrapmade.com/dewi-free-multi-purpose-html-template/
-    * Author: BootstrapMade.com
-    * License: https://bootstrapmade.com/license/
-    ======================================================== -->
+    <link href="assets/css/zoho-lightbox.css" rel="stylesheet">
+    <link href="assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="assets/css/nubart-chrome.css?v=20" rel="stylesheet">
+    <link href="assets/css/nubart-contact.css" rel="stylesheet">
 </head>
 
-<body>
-
-
-
-<!-- ======= Header ======= -->
-<header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="./" class="logo">
-            <img src="assets/img/logo.png" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                 <a href="#"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Self-guided QR-based audio tours (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-
-                        <li>
-                            <a href="digital-tour-guide-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Tour guide system with live AI translation</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                         <li>
-                            <a href="audio-commentary-system/">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Triggered commentary system for boats, buses & other vehicles</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="ai-simultaneous-interpretation/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultaneous AI-translation in real-time for your events</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="audio-guides/ar-game-quiz.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interactive AR game and quiz to integrate in your audio guide.</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-
-                        <li>
-                            <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
-                <li><a class="nav-link scrollto" href="x-blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Contact</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="about.html">About us</a></li>
-                        <li><a href="contact.html">Contact Nubart</a></li>
-                    </ul>
+<body class="nb-theme nb-chrome nb-contact" id="top">
+<a class="nb-skip nb-button" href="#main">Skip to Content</a>
+<!-- nubart:header:start -->
+<header class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="./" class="nb-site-header__brand"><img src="./assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart home"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Main menu" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Main navigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Products <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="./audio-guides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Self-guided QR-based audio tours (PWA)</small></span></a></li>
+                            <li><a href="./digital-tour-guide-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Tour guide system with live AI translation</small></span></a></li>
+                            <li><a href="./audio-commentary-system/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Triggered commentary system for boats, buses &amp; other vehicles</small></span></a></li>
+                            <li><a href="./ai-simultaneous-interpretation/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultaneous AI-translation in real-time for your events</small></span></a></li>
+                            <li><a href="./audio-guides/ar-game-quiz.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interactive AR game and quiz to integrate in your audio guide.</small></span></a></li>
+                            <li><a href="./sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>A QR-code to stream the multilingual audio of your on-site videos in perfect sync.</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                <li><a href="./x-blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contact <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="./about.html">About us</a></li>
+                            <li><a href="./contact.html" aria-current="page">Contact Nubart</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="getstarted scrollto" href="contact.html">Quote</a></li>
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="es/">Español</a></li>
-                        <li><a href="de/">Deutsch</a></li>
-                        <li><a href="fr/">Français</a></li>
-                        <li><a href="pt-br/">Português</a></li>
-                        <li><a href="nl/">Nederlands</a></li>
-                        <li><a href="it/">Italiano</a></li>
-                        <li><a href="pl/">Polski</a></li>
-                        <li><a href="bg/">български</a></li>
-                        <li><a href="he/">עִברִית</a></li>
-                        <li><a href="ja/">日本語</a></li>
-                    </ul>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Languages</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="./es/">Español</a></li>
+                            <li><a href="./de/">Deutsch</a></li>
+                            <li><a href="./fr/">Français</a></li>
+                            <li><a href="./pt-br/">Português</a></li>
+                            <li><a href="./nl/">Nederlands</a></li>
+                            <li><a href="./it/">Italiano</a></li>
+                            <li><a href="./pl/">Polski</a></li>
+                            <li><a href="./bg/">български</a></li>
+                            <li><a href="./he/">עִברִית</a></li>
+                            <li><a href="./ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
+                <!-- nubart:mobile-items:start -->
+                <!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
-
-
-<main id="main">
-
-    <!-- ======= Breadcrumbs ======= -->
-    <section class="breadcrumbs">
-        <div class="container">
-
-            <div class="d-flex justify-content-between align-items-center">
-                <h1>Get in touch with Nubart!</h1>
-                <ol>
-                    <li><a href=".">Home</a></li>
-                    <li>Contact</li>
-                </ol>
-            </div>
-
-        </div>
-    </section><!-- End Breadcrumbs -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-        <div class="container" data-aos="fade-up">
-
-            <div class="row">
-                <h2>Request samples, demos and quotes for any Nubart product</h2>
-                <p>You can also call or write to us directly, but
-                    <b>if you need a quote, we recommend that you fill in our forms</b>, as their questions will guide you through the process. </p>
-                <div class="col-lg-3">
-
-                    <div class="info-box">
-
-                        <i class="bi bi-headphones"></i>
-                        <h3>Audio guides<br>(self-guided tours)</h3>
-                        <h4><a href="audio-guides/">NUBART GUIDE</a></h4><br>
-                        <div class="row text-center" style="justify-content: center;">
-                            <style>
-
-                                .zf_lB_Dimmer_368087{
-                                    position: fixed;
-                                    top: 0px;
-                                    left: 0px;
-                                    right: 0px;
-                                    bottom: 0px;
-                                    background: rgb(0, 0, 0);
-                                    opacity: 0.8;
-                                    z-index: 10000000;
-                                }
-
-                                .zf_lB_Container_368087{
-                                    position: fixed;
-                                    background-color: white;
-                                    margin: 0;
-                                    margin-right: 0px;
-                                    padding: 0;
-                                    height: 750px;
-                                    width:  850px;
-                                    top: 50%;
-                                    left: 50%;
-                                    margin-right: -50%;
-                                    transform: translate(-50%, -50%);
-                                    border: 7px solid none;
-                                    max-height: calc(100% - 60px);
-                                    z-index: 999999;
-                                }
-
-                                p{
-                                margin-bottom: 10px;
-                                }
-
-                                .zf_lB_Wrapper_368087{
-                                    position: fixed;
-                                    top: 50%;
-                                    left: 50%;
-                                    margin-left: 0;
-                                    margin-top: -180px;
-                                    z-index: 10000001;
-                                }
-
-                                .zf_main_id_368087{
-                                    height: calc(100% - 0px);
-                                    display: flex;
-                                    overflow-y: auto;
-                                    overflow-x: hidden;
-                                }
-
-                                .zf_lb_closeform_368087 {
-                                    position: absolute;
-                                    right: -20px;
-                                    background: #2f2e2e;
-                                    padding: 0;
-                                    border-radius: 50%;
-                                    width: 34px;
-                                    height: 34px;
-                                    top: -15px;
-                                    cursor: pointer;
-                                    border: 2px solid #d9d9d9;
-                                }
-                                .zf_lb_closeform_368087:before, .zf_lb_closeform_368087:after {
-                                    position: absolute;
-                                    left: 16px;
-                                    content: ' ';
-                                    height: 19px;
-                                    width: 2px;
-                                    top: 7px;
-                                    background-color: #f7f7f7;
-                                }
-
-                                .zf_lb_closeform_368087:before {
-                                  transform: rotate(45deg);
-                                }
-                                .zf_lb_closeform_368087:after {
-                                  transform: rotate(-45deg);
-                                }
-
-
-
-                                @media screen and (min-device-width: 10px) and (max-device-width: 380px) {
-                                   .zf_lB_Container_368087 {
-                                  width: 270px !important;
-                                }
-                                }
-
-                                @media screen and (min-device-width: 360px) and (max-device-width: 480px) {
-                                   .zf_lB_Container_368087 {
-                                  width: 300px !important;
-                                }
-                                }
-
-                                @media screen and (min-device-width: 440px) and (max-device-width: 500px) {
-                                   .zf_lB_Container_368087 {
-                                  width: 380px !important;
-                                }
-                                }
-
-                                @media only screen  and (min-width:500px) and (max-width:600px)  {
-                                     .zf_lB_Container_368087 {
-                                    width: 450px;
-                                 }
-                                }
-
-                                @media only screen  and (min-width:601px) and (max-width:700px)  {
-                                     .zf_lB_Container_368087 {
-                                    width: 540px;
-                                 }
-                                }
-
-                                @media only screen  and (min-width:700px) and (max-width:800px)  {
-                                .zf_lB_Container_368087 {
-                                    width: 650px;
-                                 }
-                                }
-
-                                @media screen and (min-device-width: 801px) and (max-device-width: 1268px) {
-                                   .zf_lB_Container_368087 {
-                                  width: 750px !important;
-                                }
-                                }
-
-                            </style>
-
-                            <button id="zf_button_368087" style="font-size: 20px;  width: auto;" class="btn-lg btn-danger">Fill our form</button>
-
-                            <script type="text/javascript">(function() {
-	try{
-
-			if( document.readyState == "complete" ){
-				onloadActions_368087();
-			}  else {
-			  	window.addEventListener('load', function (){
-			  		onloadActions_368087();
-			  	}, false);
-			}
-
-			function onloadActions_368087(){
-				constructDiv_368087();
-
-			}
-
-			function constructDiv_368087(){
-				var iframeDiv = document.createElement("div");
-				iframeDiv.setAttribute('id','4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087');
-				iframeDiv.setAttribute('class','zf_main_id_368087');
-
-				var closeFormDiv = document.createElement("div");
-				closeFormDiv.setAttribute('id','deleteform_368087');
-				closeFormDiv.setAttribute('class','zf_lb_closeform_368087');
-
-
-				var containerDiv = document.createElement("div");
-				containerDiv.setAttribute('id','containerDiv_368087');
-				containerDiv.setAttribute('class','zf_lB_Container_368087 ');
-				containerDiv.appendChild(iframeDiv);
-				containerDiv.appendChild(closeFormDiv);
-
-				var wrapperDiv = document.createElement("div");
-				wrapperDiv.setAttribute('class','zf_lB_Wrapper_368087');
-				wrapperDiv.appendChild(containerDiv);
-
-
-				var dimmerDiv = document.createElement("div");
-				dimmerDiv.setAttribute('class','zf_lB_Dimmer_368087');
-				dimmerDiv.setAttribute('elname','popup_box');
-
-				var mainDiv = document.createElement("div");
-				mainDiv.setAttribute('id','formsLightBox_368087');
-				mainDiv.style.display = "none";
-				mainDiv.appendChild(wrapperDiv);
-				mainDiv.appendChild(dimmerDiv);
-
-				document.body.appendChild(mainDiv);
-
-			}
-
-			function showZForm_368087(){
-				var iframe = document.getElementById("4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087").getElementsByTagName("iframe")[0];
-				if(iframe == undefined ||iframe.length == 0){
-					loadZForm_368087();
-
-				}
-				document.getElementById("formsLightBox_368087").style.display = "block";
-				document.body.style.overflow = "hidden";
-			}
-
-			function loadZForm_368087() {
-				var iframe = document.getElementById("4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087").getElementsByTagName("iframe")[0];
-				if(iframe == undefined ||iframe.length == 0){
-					var f = document.createElement("iframe");
-					f.src = getsrcurlZForm_368087('https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U');
-					f.style.border="none";
-					f.style.minWidth="100%";
-					f.style.overflow="hidden";
-					var d = document.getElementById("4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087");
-					d.appendChild(f);
-
-					var deleteForm = document.getElementById("deleteform_368087");
-					deleteForm.onclick = function deleteZForm_368087() {
-						var divCont = document.getElementById("formsLightBox_368087");
-						divCont.style.display="none";
-						document.body.style.overflow = "";
-
-						var iframe = document.getElementById("4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087").getElementsByTagName("iframe")[0];
-						iframe.remove();
-					}
-
-
-
-					window.addEventListener('message', function (){
-						var evntData = event.data;
-						if( evntData && evntData.constructor == String ){
-							var zf_ifrm_data = evntData.split("|");
-							if ( zf_ifrm_data.length == 2 ) {
-								var zf_perma = zf_ifrm_data[0];
-								var zf_ifrm_ht_nw = ( parseInt(zf_ifrm_data[1], 10) + 15 ) + "px";
-								var iframe = document.getElementById("4H-CRA3O6LsU3dQVGKmXKdKxgDspTmwgEb2Npghuyx4_368087").getElementsByTagName("iframe")[0];
-								if ( (iframe.src).indexOf('formperma') > 0 && (iframe.src).indexOf(zf_perma) > 0 ) {
-									var prevIframeHeight = iframe.style.height;
-									if ( prevIframeHeight != zf_ifrm_ht_nw ) {
-									iframe.style.minHeight = zf_ifrm_ht_nw;
-										var containerDiv = document.getElementById("containerDiv_368087");
-										containerDiv.style.height=zf_ifrm_ht_nw;
-									}
-								}
-							}
-						}
-
-					}, false);
-				}
-			}
-
-
-
-			function getsrcurlZForm_368087(zf_src) {
-				try {
-					if ( typeof ZFAdvLead !== "undefined" && typeof zfutm_zfAdvLead !== "undefined" ) {
-						for( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {
-				        	var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];
-				        	var utmVal = zfutm_zfAdvLead.zfautm_gC_enc( ZFAdvLead.utmPNameArr[ prmIdx ] );
-					        if ( typeof utmVal !== "undefined" ) {
-					          if ( utmVal != "" ){
-					            if(zf_src.indexOf('?') > 0){
-					              zf_src = zf_src+'&'+utmPm+'='+utmVal;//No I18N
-					            }else{
-					              zf_src = zf_src+'?'+utmPm+'='+utmVal;//No I18N
-					            }
-					          }
-					        }
-				      	}
-					}
-
-					if ( typeof ZFLead !== "undefined" && typeof zfutm_zfLead !== "undefined" ) {
-						for( var prmIdx = 0 ; prmIdx < ZFLead.utmPNameArr.length ; prmIdx ++ ) {
-				        	var utmPm = ZFLead.utmPNameArr[ prmIdx ];
-				        	var utmVal = zfutm_zfLead.zfutm_gC_enc( ZFLead.utmPNameArr[ prmIdx ] );
-					        if ( typeof utmVal !== "undefined" ) {
-					          if ( utmVal != "" ){
-					            if(zf_src.indexOf('?') > 0){
-					              zf_src = zf_src+'&'+utmPm+'='+utmVal;//No I18N
-					            }else{
-					              zf_src = zf_src+'?'+utmPm+'='+utmVal;//No I18N
-					            }
-					          }
-					        }
-				      	}
-					}
-				}catch(e){}
-				return zf_src;
-			}
-			var buttonElem = document.getElementById("zf_button_368087");
-			buttonElem.style.display = "block";
-			buttonElem.addEventListener("click", showZForm_368087);
-
-
-	}catch(e){}
-})();
-
-                            </script>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3">
-                    <div class="info-box">
-                        <i class="bi bi-headset"></i>
-                        <h3>Tour guide system<br>(docent-guided groups)</h3>
-                        <h4><a href="digital-tour-guide-app/">Nubart Live</a></h4><br>
-                        <div class="row text-center">
-                            <a href="digital-tour-guide-app/#pricing">
-                                <button type="button" style="font-size: 20px;  width: auto;" class="btn-lg btn-danger">Pricing + trial</button>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3">
-                    <div class="info-box">
-                        <i class="bi bi-controller"></i>
-                        <h3>AR/quiz game<br>(for audio guides)</h3>
-                        <h4><a href="audio-guides/ar-game-quiz.html">Nubart Game</a></h4><br>
-                        <div class="row text-center">
-                            <a href="audio-guides/ar-game-quiz.html#trial">
-                                <button type="button" style="font-size: 20px;  width: auto;" class="btn-lg btn-danger">Fill our form</button>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3">
-                    <div class="info-box">
-                        <i class="bi bi-person-video3"></i>
-                        <h3>Streamed sound<br>(for on site videos)</h3>
-                        <h4><a href="https://www.nubart.eu/sync/">Nubart SYNC</a></h4><br>
-                        <div class="row text-center" style="justify-content: center;">
-                            <style>
-
-                                .zf_lB_Dimmer_788792{
-                                    position: fixed;
-                                    top: 0px;
-                                    left: 0px;
-                                    right: 0px;
-                                    bottom: 0px;
-                                    background: rgb(0, 0, 0);
-                                    opacity: 0.8;
-                                    z-index: 10000000;
-                                }
-
-                                .zf_lB_Container_788792{
-                                    position: fixed;
-                                    background-color: white;
-                                    margin: 0;
-                                    margin-right: 0px;
-                                    padding: 0;
-                                    height: 750px;
-                                    width:  850px;
-                                    top: 50%;
-                                    left: 50%;
-                                    margin-right: -50%;
-                                    transform: translate(-50%, -50%);
-                                    border: 7px solid none;
-                                    max-height: calc(100% - 60px);
-                                    z-index: 999999;
-                                }
-
-                                p{
-                                margin-bottom: 10px;
-                                }
-
-                                .zf_lB_Wrapper_788792{
-                                    position: fixed;
-                                    top: 50%;
-                                    left: 50%;
-                                    margin-left: 0;
-                                    margin-top: -180px;
-                                    z-index: 10000001;
-                                }
-
-                                .zf_main_id_788792{
-                                    height: calc(100% - 0px);
-                                    display: flex;
-                                    overflow-y: auto;
-                                    overflow-x: hidden;
-                                }
-
-                                .zf_lb_closeform_788792 {
-                                    position: absolute;
-                                    right: -20px;
-                                    background: #2f2e2e;
-                                    padding: 0;
-                                    border-radius: 50%;
-                                    width: 34px;
-                                    height: 34px;
-                                    top: -15px;
-                                    cursor: pointer;
-                                    border: 2px solid #d9d9d9;
-                                }
-                                .zf_lb_closeform_788792:before, .zf_lb_closeform_788792:after {
-                                    position: absolute;
-                                    left: 16px;
-                                    content: ' ';
-                                    height: 19px;
-                                    width: 2px;
-                                    top: 7px;
-                                    background-color: #f7f7f7;
-                                }
-
-                                .zf_lb_closeform_788792:before {
-                                  transform: rotate(45deg);
-                                }
-                                .zf_lb_closeform_788792:after {
-                                  transform: rotate(-45deg);
-                                }
-
-
-
-                                @media screen and (min-device-width: 10px) and (max-device-width: 380px) {
-                                   .zf_lB_Container_788792 {
-                                  width: 270px !important;
-                                }
-                                }
-
-                                @media screen and (min-device-width: 360px) and (max-device-width: 480px) {
-                                   .zf_lB_Container_788792 {
-                                  width: 300px !important;
-                                }
-                                }
-
-                                @media screen and (min-device-width: 440px) and (max-device-width: 500px) {
-                                   .zf_lB_Container_788792 {
-                                  width: 380px !important;
-                                }
-                                }
-
-                                @media only screen  and (min-width:500px) and (max-width:600px)  {
-                                     .zf_lB_Container_788792 {
-                                    width: 450px;
-                                 }
-                                }
-
-                                @media only screen  and (min-width:601px) and (max-width:700px)  {
-                                     .zf_lB_Container_788792 {
-                                    width: 540px;
-                                 }
-                                }
-
-                                @media only screen  and (min-width:700px) and (max-width:800px)  {
-                                .zf_lB_Container_788792 {
-                                    width: 650px;
-                                 }
-                                }
-
-                                @media screen and (min-device-width: 801px) and (max-device-width: 1268px) {
-                                   .zf_lB_Container_788792 {
-                                  width: 750px !important;
-                                }
-                                }
-
-                            </style>
-
-                            <button id="zf_button_788792" style="font-size: 20px; display: none; width: auto;" class="btn-lg btn-danger">Fill our form</button>
-
-                            <script type="text/javascript">(function() {
-	try{
-
-			if( document.readyState == "complete" ){
-				onloadActions_788792();
-			}  else {
-			  	window.addEventListener('load', function (){
-			  		onloadActions_788792();
-			  	}, false);
-			}
-
-			function onloadActions_788792(){
-				constructDiv_788792();
-
-			}
-
-			function constructDiv_788792(){
-				var iframeDiv = document.createElement("div");
-				iframeDiv.setAttribute('id','1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792');
-				iframeDiv.setAttribute('class','zf_main_id_788792');
-
-				var closeFormDiv = document.createElement("div");
-				closeFormDiv.setAttribute('id','deleteform_788792');
-				closeFormDiv.setAttribute('class','zf_lb_closeform_788792');
-
-
-				var containerDiv = document.createElement("div");
-				containerDiv.setAttribute('id','containerDiv_788792');
-				containerDiv.setAttribute('class','zf_lB_Container_788792 ');
-				containerDiv.appendChild(iframeDiv);
-				containerDiv.appendChild(closeFormDiv);
-
-				var wrapperDiv = document.createElement("div");
-				wrapperDiv.setAttribute('class','zf_lB_Wrapper_788792');
-				wrapperDiv.appendChild(containerDiv);
-
-
-				var dimmerDiv = document.createElement("div");
-				dimmerDiv.setAttribute('class','zf_lB_Dimmer_788792');
-				dimmerDiv.setAttribute('elname','popup_box');
-
-				var mainDiv = document.createElement("div");
-				mainDiv.setAttribute('id','formsLightBox_788792');
-				mainDiv.style.display = "none";
-				mainDiv.appendChild(wrapperDiv);
-				mainDiv.appendChild(dimmerDiv);
-
-				document.body.appendChild(mainDiv);
-
-			}
-
-			function showZForm_788792(){
-				var iframe = document.getElementById("1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792").getElementsByTagName("iframe")[0];
-				if(iframe == undefined ||iframe.length == 0){
-					loadZForm_788792();
-
-				}
-				document.getElementById("formsLightBox_788792").style.display = "block";
-				document.body.style.overflow = "hidden";
-			}
-
-			function loadZForm_788792() {
-				var iframe = document.getElementById("1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792").getElementsByTagName("iframe")[0];
-				if(iframe == undefined ||iframe.length == 0){
-					var f = document.createElement("iframe");
-					f.src = getsrcurlZForm_788792('https://forms.zohopublic.eu/rosasala/form/RequestademoNUBARTSYNC/formperma/1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c');
-					f.style.border="none";
-					f.style.minWidth="100%";
-					f.style.overflow="hidden";
-					var d = document.getElementById("1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792");
-					d.appendChild(f);
-
-					var deleteForm = document.getElementById("deleteform_788792");
-					deleteForm.onclick = function deleteZForm_788792() {
-						var divCont = document.getElementById("formsLightBox_788792");
-						divCont.style.display="none";
-						document.body.style.overflow = "";
-
-						var iframe = document.getElementById("1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792").getElementsByTagName("iframe")[0];
-						iframe.remove();
-					}
-
-
-
-					window.addEventListener('message', function (){
-						var evntData = event.data;
-						if( evntData && evntData.constructor == String ){
-							var zf_ifrm_data = evntData.split("|");
-							if ( zf_ifrm_data.length == 2 ) {
-								var zf_perma = zf_ifrm_data[0];
-								var zf_ifrm_ht_nw = ( parseInt(zf_ifrm_data[1], 10) + 15 ) + "px";
-								var iframe = document.getElementById("1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c_788792").getElementsByTagName("iframe")[0];
-								if ( (iframe.src).indexOf('formperma') > 0 && (iframe.src).indexOf(zf_perma) > 0 ) {
-									var prevIframeHeight = iframe.style.height;
-									if ( prevIframeHeight != zf_ifrm_ht_nw ) {
-									iframe.style.minHeight = zf_ifrm_ht_nw;
-										var containerDiv = document.getElementById("containerDiv_788792");
-										containerDiv.style.height=zf_ifrm_ht_nw;
-									}
-								}
-							}
-						}
-
-					}, false);
-				}
-			}
-
-
-
-			function getsrcurlZForm_788792(zf_src) {
-				try {
-					if ( typeof ZFAdvLead !== "undefined" && typeof zfutm_zfAdvLead !== "undefined" ) {
-						for( var prmIdx = 0 ; prmIdx < ZFAdvLead.utmPNameArr.length ; prmIdx ++ ) {
-				        	var utmPm = ZFAdvLead.utmPNameArr[ prmIdx ];
-				        	var utmVal = zfutm_zfAdvLead.zfautm_gC_enc( ZFAdvLead.utmPNameArr[ prmIdx ] );
-					        if ( typeof utmVal !== "undefined" ) {
-					          if ( utmVal != "" ){
-					            if(zf_src.indexOf('?') > 0){
-					              zf_src = zf_src+'&'+utmPm+'='+utmVal;//No I18N
-					            }else{
-					              zf_src = zf_src+'?'+utmPm+'='+utmVal;//No I18N
-					            }
-					          }
-					        }
-				      	}
-					}
-
-					if ( typeof ZFLead !== "undefined" && typeof zfutm_zfLead !== "undefined" ) {
-						for( var prmIdx = 0 ; prmIdx < ZFLead.utmPNameArr.length ; prmIdx ++ ) {
-				        	var utmPm = ZFLead.utmPNameArr[ prmIdx ];
-				        	var utmVal = zfutm_zfLead.zfutm_gC_enc( ZFLead.utmPNameArr[ prmIdx ] );
-					        if ( typeof utmVal !== "undefined" ) {
-					          if ( utmVal != "" ){
-					            if(zf_src.indexOf('?') > 0){
-					              zf_src = zf_src+'&'+utmPm+'='+utmVal;//No I18N
-					            }else{
-					              zf_src = zf_src+'?'+utmPm+'='+utmVal;//No I18N
-					            }
-					          }
-					        }
-				      	}
-					}
-				}catch(e){}
-				return zf_src;
-			}
-			var buttonElem = document.getElementById("zf_button_788792");
-			buttonElem.style.display = "block";
-			buttonElem.addEventListener("click", showZForm_788792);
-
-
-	}catch(e){}
-})();
-
-                            </script>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="info-box  mt-4">
-                        <i class="bi bi-people-fill"></i>
-                        <h3>Reach a staff-member directly</h3>
-                        <a class="btn btn-sm btn-outline-dark" role="button" href="about.html#team" target="_blank">Check out our team</a> <br><br>
-                    </div>
-                </div>
-
-                <div class="col-md-4">
-                    <div class="info-box mt-4">
-                        <i class="bi bi-envelope-fill"></i>
-                        <h3>Email Us</h3>
-
-                        <a href="mailto:info@nubart.eu" target="_blank">&nbsp info@nubart.eu</a>
-                        <p>We usually reply within 24 hours</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="info-box mt-4">
-                        <i class="bi bi-telephone-fill"></i>
-                        <h3>Call Us</h3>
-                        <b>EU, UK and Asia:</b> +49 30 216 02 001<br> <b>US:</b> +1 305-4542085
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </section><!-- End Contact Section -->
-
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Useful Links</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="contact.html">Contact</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="legal-notice.html" rel="nofollow">Legal notice</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="terms-conditions.html" rel="nofollow">Nubart's terms and conditions</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="privacy-policy.html" rel="nofollow">Privacy policy website</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie Preferences</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">Subscribe to our newsletter</a></li>
-                    </ul>
-                </div>
-
+</header>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <section class="nb-section nb-section--tint nb-inner-intro" aria-labelledby="nb-contact-title">
+        <div class="nb-wrap">
+            <nav class="nb-breadcrumb" aria-label="Breadcrumb">
+                <a class="nb-link" href="./">Home</a>
+                <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                <span aria-current="page">Contact</span>
+            </nav>
+            <h1 class="nb-title nb-title--display" id="nb-contact-title">Get in Touch with Nubart!</h1>
+            <p class="nb-lede">You can call or write to us directly. If you need a quote, <strong>we recommend filling in the form for your product</strong>: its questions will guide you through the process.</p>
+            <div class="nb-actions">
+                <a class="nb-button" href="#contact">Choose a Product</a>
+                <a class="nb-button nb-button--outline" href="#contact-direct">Contact Us Directly</a>
             </div>
         </div>
+    </section>
+
+    <section class="nb-section" id="contact" aria-labelledby="nb-contact-requests">
+        <div class="nb-wrap">
+            <h2 class="nb-title" id="nb-contact-requests">Request samples, demos and quotes</h2>
+            <div class="nb-grid nb-grid--three nb-contact__grid">
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#headphones"/></svg></span><span><a class="nb-link" href="audio-guides/">Nubart GUIDE</a></span></h3>
+                    <p>Audio guides for self-guided tours</p>
+                    <div class="nb-actions">
+                        <a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Request a Quote</a>
+                        <a class="nb-link nb-contact__link-emphasis" href="audio-guides/#samples">Free Samples</a>
+                    </div>
+                </article>
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#headset"/></svg></span><span><a class="nb-link" href="digital-tour-guide-app/">Nubart LIVE</a></span></h3>
+                    <p>Tour guide system for docent-guided groups</p>
+                    <div class="nb-actions"><a class="nb-button" href="digital-tour-guide-app/#pricing">Pricing and Trial</a></div>
+                </article>
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg></span><span><a class="nb-link" href="audio-commentary-system/">Nubart MOTION</a></span></h3>
+                    <p>Audio commentary for boats, buses and other vehicles</p>
+                    <div class="nb-actions"><a class="nb-button" href="audio-commentary-system/#samples">Request a Custom Demo</a></div>
+                </article>
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#translate"/></svg></span><span><a class="nb-link" href="ai-simultaneous-interpretation/">Nubart TRANSLATE</a></span></h3>
+                    <p>AI simultaneous interpretation for events</p>
+                    <div class="nb-actions"><a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">Request a Free Trial</a></div>
+                </article>
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#controller"/></svg></span><span><a class="nb-link" href="audio-guides/ar-game-quiz.html">Nubart GAME</a></span></h3>
+                    <p>AR game and quiz for audio guides</p>
+                    <div class="nb-actions"><a class="nb-button" href="audio-guides/ar-game-quiz.html#trial">Request a Trial</a></div>
+                </article>
+                <article class="nb-card nb-contact__card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#person-video3"/></svg></span><span><a class="nb-link" href="sync/">Nubart SYNC</a></span></h3>
+                    <p>Streamed sound for on-site videos</p>
+                    <div class="nb-actions"><a class="nb-button" href="https://forms.zohopublic.eu/rosasala/form/RequestademoNUBARTSYNC/formperma/1hrSbylzXXLIPI066zfkq-7DL1R5GwOFvE14szZTM4c" data-nb-zoho="Nubart SYNC" aria-haspopup="dialog">Request a Demo</a></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="nb-section nb-section--tint" id="contact-direct" aria-labelledby="nb-contact-direct">
+        <div class="nb-wrap">
+            <h2 class="nb-title" id="nb-contact-direct">Contact Nubart directly</h2>
+            <div class="nb-grid nb-grid--three nb-contact__grid">
+                <article class="nb-card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#envelope"/></svg></span><span>Email us</span></h3>
+                    <p><a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a></p>
+                    <p class="nb-contact__note">We usually reply within 24 hours</p>
+                </article>
+                <article class="nb-card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#phone"/></svg></span><span>Call us</span></h3>
+                    <p><strong>EU, UK and Asia:</strong> <a class="nb-link nb-contact__phone" href="tel:+493021602001">+49 30 216 02 001</a><br>
+                       <strong>US:</strong> <a class="nb-link nb-contact__phone" href="tel:+13054542085">+1 305-4542085</a></p>
+                </article>
+                <article class="nb-card">
+                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="assets/img/icons/nubart-icons.svg#people"/></svg></span><span>Reach a staff member directly</span></h3>
+                    <p><a class="nb-link" href="about.html#team" target="_blank" rel="noopener">Meet the Team</a></p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Useful Links</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="./contact.html" aria-current="page">Contact</a></li>
+                    <li><a href="./legal-notice.html" rel="nofollow">Legal notice</a></li>
+                    <li><a href="terms-conditions.html" rel="nofollow">Nubart&#x27;s terms and conditions</a></li>
+                    <li><a href="./privacy-policy.html" rel="nofollow">Privacy policy website</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie Preferences</button></li>
+                    <li><a href="https://share.hsforms.com/1wMbMX3CMSdCDzitqTHmXiA1g33q" rel="nofollow">Subscribe to our newsletter</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. All Rights Reserved</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="Back to top" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="./assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. All Rights Reserved
-        </div>
-
-    </div>
-</footer><!-- End Footer -->
-
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Vendor JS Files -->
-<script src="assets/vendor/aos/aos.js" defer></script>
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-
-<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-<!-- Template Main JS File -->
-<script src="assets/js/main-min.js" defer></script>
+<script src="assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="assets/js/nubart-chrome.js?v=15" defer></script>
 
 <!-- Start of HubSpot Embed Code -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async defer src="//js.hs-scripts.com/2430134.js"></script>
 <!-- End of HubSpot Embed Code -->
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
-
 </html>

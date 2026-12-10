@@ -1,0 +1,12 @@
+# English About – design notes for the eventual site handoff
+
+Apply to the maintainer’s current `about.html` only. Preserve the company narrative, historical milestones, technology and patent claims, team membership and roles, contact details, editorial destinations, canonical, hreflang, metadata, schema, consent and analytics. The reference only refreshes the `AboutPage` schema’s `dateModified`. Do not roll out the design to translations.
+
+- Reuse the solid inner header, compact intro, and shared footer. Add `assets/css/nubart-about.css` after the foundation and shell; keep Bootstrap CSS and defer the shared chrome JS. The page does not need the legacy gallery, scroll-animation, or lazy-load libraries. Keep them installed for other pages.
+- Consolidate the old text product list and duplicate linked logo strip into one compact set of six product cards. Keep the original product descriptions and destinations. Use the existing shared product icons and the title link rather than adding a second link or recreating the homepage’s illustrated product grid.
+- Keep the history chronological with the existing dates, the separate trust statements, and the technology and patent paragraphs. Group the technology paragraphs for scanning and use the existing flat icon cards for company values. Keep all eight legacy section IDs, especially `#team`, which is linked from `contact.html`.
+- Keep the same portraits, roles, names, and destinations in the three staff groups. The compact profile layout puts an existing portrait next to the role and real contact links. It is separate from the illustrated case-study card because staff may have more than one destination and should not have a stretched link. Lazy-load the existing square portraits. Use `assets/img/team/avatar-no-photo-teal.webp` for both Elżbieta Marcinkowska entries (`avatar-no-photo-teal.png` is the reference). It is a decorative, generated no-photo illustration, not her likeness; leave its alt text empty. Do not invent email contacts or remove repeated entries when they represent different roles.
+
+## Verification
+
+Local Chromium checks covered nine viewport widths, existing section links, 15 role entries, portraits, keyboard and pointer feedback, reduced motion, cookie preferences, the team link from Contact, and axe on desktop and mobile. In a fresh 390 px Chromium context with third-party traffic blocked, initial local transfer fell from 1,314 KiB to 318 KiB, including HTML. This is not a production speed benchmark.

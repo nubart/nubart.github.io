@@ -8,13 +8,19 @@
   <title>Nubart SYNC Video Integration &ndash; Technical Reference</title>
 
   <!-- Icons -->
-  <link rel="shortcut icon" href="https://www.nubart.eu/favicon.ico"/>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
 
   <!-- CSS -->
   <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
   <link href="../assets/css/printable-terms.css" rel="stylesheet"/>
+  <link href="../assets/css/nubart.css" rel="stylesheet"/>
+  <link href="../assets/css/nubart-article.css" rel="stylesheet"/>
 
   <style>
+    @media screen and (max-width: 36rem) {
+      .content-area.nb-article__body { overflow-x: clip; }
+    }
+
     /* Page-specific overrides: monospace code blocks and inline code for API reference content.
        printable-terms.css does not define these, so they're scoped locally to this page. */
     .content-area code {
@@ -66,29 +72,29 @@
     }
   </style>
 </head>
-<body>
+<body id="top" class="nb-theme nb-article-page">
 
 <main id="main">
 <div class="terms-container">
   <div class="row justify-content-center">
    <div class="col-lg-8">
-    <div class="content-area">
+    <div class="content-area nb-article nb-article__body">
 
     <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
+      <button onclick="window.print()" class="btn nb-button no-print">
         🖨️ Print this document
       </button>
       <img src="../assets/img/logos/logo-nubart-sync-teal.svg" alt="Nubart SYNC" style="width: 260px;">
     </div>
 
-    <h1>NUBART SYNC VIDEO INTEGRATION</h1>
-    <p><strong>Service:</strong> Nubart SYNC &mdash; Direct Video Position Integration</p>
+    <h1 class="nb-title nb-title--display">Nubart SYNC Video Integration</h1>
+    <p><strong>Service:</strong> Nubart SYNC &ndash; Direct Video Position Integration</p>
     <p><strong>Document version:</strong> 2.0</p>
     <p><strong>Author:</strong> Simon Effing</p>
     <p><strong>Date:</strong> 9 August 2026</p>
 
     <div class="alert alert-warning my-4">
-      <p class="mb-0"><strong>Technical / integration partner reference.</strong> This page is not indexed and not linked from public navigation. It documents direct, code-level integration with Nubart SYNC's video-position sync endpoint, intended for developers and AV integrators building a custom player. If you're deploying to a BrightSign player, use the <a href="nubart-sync-brightsign-instructions.html" target="_blank">standard BrightSign Instructions guide</a> instead — this document is for players that need a lower-level integration.</p>
+      <p class="mb-0"><strong>Technical / integration partner reference.</strong> This page is not indexed and not linked from public navigation. It documents direct, code-level integration with Nubart SYNC's video-position sync endpoint, intended for developers and AV integrators building a custom player. If you're deploying to a BrightSign player, use the <a class="nb-link" href="nubart-sync-brightsign-instructions.html" target="_blank">standard BrightSign Instructions guide</a> instead – this document is for players that need a lower-level integration.</p>
     </div>
 
     <h2>1. OVERVIEW</h2>
@@ -119,17 +125,17 @@
 
     <h3>2.3 Keep the position up to date</h3>
 
-    <p>How you obtain the current position depends on your player &mdash; an event it fires, a polling loop, a timer, or a callback from its playback API. The goal is simply that the sync endpoint never has a position that is more than about 10 seconds stale.</p>
+    <p>How you obtain the current position depends on your player &ndash; an event it fires, a polling loop, a timer, or a callback from its playback API. The goal is simply that the sync endpoint never has a position that is more than about 10 seconds stale.</p>
 
     <p>A straightforward approach that works in most environments:</p>
 
     <ul>
       <li>Poll every 10 seconds during playback and call <code>sendVideoPos()</code> with the current position.</li>
-      <li>Also call it on transport events &mdash; playback start, resume after pause, seek, and loop or restart &mdash; since these change the position discontinuously and shouldn't wait for the next poll.</li>
+      <li>Also call it on transport events &ndash; playback start, resume after pause, seek, and loop or restart &ndash; since these change the position discontinuously and shouldn't wait for the next poll.</li>
     </ul>
 
     <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-      <p class="mb-0"><strong>IMPORTANT:</strong> The exact interval is not critical. As long as the video runs continuously, our server extrapolates the current position from the last one it received, so a longer interval &mdash; or an occasional missed update &mdash; makes no practical difference. What matters is that a new position is sent whenever playback jumps, which is why the transport events above are worth wiring up if your player provides them.</p>
+      <p class="mb-0"><strong>IMPORTANT:</strong> The exact interval is not critical. As long as the video runs continuously, our server extrapolates the current position from the last one it received, so a longer interval &ndash; or an occasional missed update &ndash; makes no practical difference. What matters is that a new position is sent whenever playback jumps, which is why the transport events above are worth wiring up if your player provides them.</p>
     </div>
 
     <p>If your player exposes no transport events at all, the periodic poll alone is sufficient; sync will simply take up to one interval to catch up after a jump.</p>
@@ -147,7 +153,7 @@
 });</code></pre>
 
     <div class="bg-light p-4 my-3 border-start border-4 border-primary">
-      <p class="mb-0"><strong>RELATED:</strong> The customer portal's "Sync status" indicator (on the Nubart SYNC tab) reflects how recently <code>sendVideoPos()</code> was last successfully called for a given video. It updates purely from what your player reports here &mdash; it is not affected by whether any listener's phone is connected or playing audio.</p>
+      <p class="mb-0"><strong>RELATED:</strong> The customer portal's "Sync status" indicator (on the Nubart SYNC tab) reflects how recently <code>sendVideoPos()</code> was last successfully called for a given video. It updates purely from what your player reports here &ndash; it is not affected by whether any listener's phone is connected or playing audio.</p>
     </div>
 
     <h2>3. NOTES</h2>
@@ -158,7 +164,7 @@
     </ul>
 
     <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart SYNC &mdash; Video Integration Reference v2.0<br>
+      <p>Nubart SYNC &ndash; Video Integration Reference v2.0<br>
       Nubart GmbH, Berlin, Germany &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Spain<br>
       Technical / integration partner reference. Not for public distribution.</p>
     </footer>

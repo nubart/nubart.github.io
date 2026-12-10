@@ -1,0 +1,131 @@
+/* Standalone printable document surface, using the Nubart foundation without site chrome. */
+.nb-document-page {
+    min-block-size: 100vh;
+    background: var(--nb-tint);
+}
+
+.nb-document {
+    inline-size: min(100%, 58rem);
+    margin-inline: auto;
+    padding: var(--nb-space-5) var(--nb-gutter) var(--nb-section-space);
+}
+
+.nb-document__sheet {
+    padding: clamp(1.25rem, .8rem + 2.5vw, 3rem);
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-large);
+    background: var(--nb-surface);
+}
+
+.nb-document__masthead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--nb-space-5);
+    margin-block-end: var(--nb-space-6);
+}
+
+.nb-document__logo {
+    display: block;
+    inline-size: min(16.25rem, 58%);
+    block-size: auto;
+}
+
+.nb-document h1,
+.nb-document h2,
+.nb-document h3 {
+    color: var(--nb-ink);
+    font-family: var(--nb-font);
+    font-weight: 700;
+    text-wrap: pretty;
+}
+
+.nb-document h1 {
+    margin: 0 0 var(--nb-space-4);
+    font-size: clamp(1.8rem, 1.35rem + 1.6vw, 2.55rem);
+    line-height: 1.15;
+}
+
+.nb-document h2 {
+    margin: var(--nb-space-6) 0 var(--nb-space-3);
+    padding-block-end: var(--nb-space-2);
+    border-block-end: 1px solid var(--nb-line);
+    font-size: clamp(1.2rem, 1.05rem + .5vw, 1.5rem);
+    line-height: 1.25;
+}
+
+.nb-document h3 {
+    margin: 0 0 var(--nb-space-2);
+    font-size: 1.08rem;
+    line-height: 1.3;
+}
+
+.nb-document p { margin-block: 0 var(--nb-space-4); }
+.nb-document p:last-child { margin-block-end: 0; }
+.nb-document__meta p { margin-block-end: var(--nb-space-1); }
+.nb-document__meta p + p { margin-block-start: var(--nb-space-1); }
+.nb-document__notice,
+.nb-document__panel {
+    margin-block: var(--nb-space-4);
+    padding: clamp(1rem, .8rem + .75vw, 1.5rem);
+    border: 1px solid var(--nb-line);
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-tint);
+}
+.nb-document__notice {
+    border-inline-start: 4px solid var(--nb-caution);
+    background: #fff8e9;
+}
+.nb-document__notice p + p { margin-block-start: var(--nb-space-3); }
+.nb-document__panel > p { margin-block-end: var(--nb-space-2); }
+.nb-document__panel > p + p { margin-block-start: var(--nb-space-1); }
+.nb-document__signature-lines p + p { margin-block-start: var(--nb-space-1); }
+.nb-document__panel--signature { border-inline-start: 4px solid var(--nb-accent); }
+.nb-document__panel--submission { background: var(--nb-surface); }
+.nb-document__panel ol,
+.nb-document__panel ul { margin: 0; padding-inline-start: 1.4em; }
+.nb-document__panel li + li { margin-block-start: var(--nb-space-3); }
+.nb-document__panel li { overflow-wrap: anywhere; }
+.nb-document__signature-lines { margin-block: var(--nb-space-5); }
+.nb-document__signature-lines p { overflow-wrap: anywhere; }
+.nb-document__footer {
+    margin-block-start: var(--nb-space-6);
+    padding-block-start: var(--nb-space-4);
+    border-block-start: 1px solid var(--nb-line);
+    color: var(--nb-muted);
+    font-size: var(--nb-text-small);
+    text-align: center;
+}
+.nb-document__back { margin-block-start: var(--nb-space-5); text-align: center; }
+
+@media (max-width: 35rem) {
+    .nb-document__masthead { align-items: center; flex-wrap: wrap; }
+    .nb-document__logo { inline-size: min(16.25rem, 100%); }
+}
+
+@media print {
+    @page { size: A4 portrait; margin: 2cm; }
+    *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    .nb-document-page { min-block-size: 0; background: #fff; font-size: 9.7pt; line-height: 1.45; }
+    .nb-document { inline-size: auto; max-inline-size: none; margin: 0; padding: 0; }
+    .nb-document__sheet { padding: 0; border: 0; border-radius: 0; }
+    .nb-document__masthead { margin-block-end: 1.1rem; }
+    .nb-document__logo { inline-size: 13rem; }
+    .nb-document h1 { margin-block-end: .65rem; font-size: 21pt; }
+    .nb-document h2 { margin-block: 1.15rem .55rem; padding-block-end: .25rem; font-size: 13.5pt; break-after: avoid; }
+    .nb-document h3 { font-size: 11pt; break-after: avoid; }
+    .nb-document__section-lead { break-after: avoid; }
+    .nb-document p, .nb-document li { orphans: 3; widows: 3; }
+    .nb-document p { break-inside: avoid; }
+    .nb-document__notice, .nb-document__panel { margin-block: .65rem; padding: .7rem; border-radius: 0; break-inside: avoid; }
+    .nb-document__panel--acknowledgements { break-inside: auto; }
+    .nb-document__panel--acknowledgements ol { break-inside: auto; }
+    .nb-document__panel--acknowledgements li { break-inside: avoid; }
+    .nb-document__panel li + li { margin-block-start: .35rem; }
+    .nb-document__signature-lines { margin-block: .8rem; }
+    .nb-document__footer { margin-block-start: 1rem; padding-block-start: .6rem; }
+    .no-print { display: none !important; }
+}

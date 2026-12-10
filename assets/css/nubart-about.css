@@ -1,0 +1,74 @@
+.nb-about-page .nb-inner-intro p { max-inline-size: var(--nb-measure); }
+.nb-about-page .nb-inner-intro .nb-lede + p { margin-block-start: var(--nb-space-3); }
+.nb-about-page .nb-inner-intro .nb-actions,
+.nb-about-page__grid { margin-block-start: var(--nb-space-5); }
+.nb-about-page__grid .nb-card > p { margin-block-start: 0; color: var(--nb-muted); }
+.nb-about-page__grid .nb-card > p:last-child { margin-block-end: 0; }
+.nb-about-page__card-heading {
+    display: flex;
+    align-items: center;
+    gap: var(--nb-space-4);
+    margin-block-end: var(--nb-space-4);
+}
+.nb-about-page__card-heading .nb-card__title { margin: 0; }
+.nb-about-page__team-links { display: flex; flex-wrap: wrap; gap: var(--nb-space-4); }
+
+.nb-about-page__timeline {
+    max-inline-size: 54rem;
+    margin: var(--nb-space-5) 0 0;
+    padding: 0;
+    border-block-start: 1px solid var(--nb-line);
+    list-style: none;
+}
+.nb-about-page__timeline li {
+    display: grid;
+    gap: var(--nb-space-1) var(--nb-space-5);
+    align-items: baseline;
+    padding-block: var(--nb-space-4);
+    border-block-end: 1px solid var(--nb-line);
+}
+.nb-about-page__year {
+    color: var(--nb-accent);
+    font: 700 var(--nb-text-card)/1.25 var(--nb-font);
+    font-variant-numeric: tabular-nums;
+}
+.nb-about-page__timeline p { margin: 0; }
+@media (min-width: 36rem) {
+    .nb-about-page__timeline li { grid-template-columns: 5rem minmax(0, 1fr); }
+}
+
+.nb-about-page__statement { padding-block: clamp(1.25rem, .8rem + 2vw, 2.5rem); }
+.nb-about-page__statement p {
+    display: flex;
+    align-items: baseline;
+    gap: var(--nb-space-3);
+    margin-block: 0;
+    font-size: var(--nb-text-lede);
+}
+.nb-about-page__statement .nb-icon { align-self: flex-start; margin-block-start: .28em; color: var(--nb-accent); }
+
+.nb-about-page__team-intro { max-inline-size: var(--nb-measure); margin-block-start: var(--nb-space-4); }
+.nb-about-page__team-group { margin-block-start: var(--nb-space-7); }
+.nb-about-page__team-group .nb-title { font-size: var(--nb-text-card); }
+.nb-about-page__person {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--nb-space-3);
+    align-items: start;
+}
+.nb-about-page__person img {
+    display: block;
+    inline-size: clamp(3.25rem, 3vw + 2rem, 4.5rem);
+    block-size: auto;
+    border-radius: 50%;
+    background-color: var(--nb-tint);
+}
+.nb-about-page__person h4 { margin: 0; font-size: 1.125rem; overflow-wrap: anywhere; }
+.nb-about-page__person p { margin: var(--nb-space-1) 0 0; color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-about-page__person a {
+    --nb-link-line-position: 77%;
+    display: inline-block;
+    align-content: center;
+    min-block-size: var(--nb-hit);
+    font-size: var(--nb-text-small);
+}

@@ -7,7 +7,7 @@ Run from the repository root after adding, removing or editing a customer card o
     python3 .claude/scripts/generate-portfolio-schema.py de/kunden/index.html  # just one of them
 
 What it reads from each card (<div class="... portfolio-item ...">):
-  - the <h4> text, split into name and place at the last " - " (or else the last ", ")
+  - the <h3> or <h4> text, split into name and place at the last " - " (or else the last ", ")
   - optional overrides on the card div: data-name, data-locality, data-region
     (an empty value, e.g. data-locality="", means "no value")
   - the country, type and product filter classes (filter-spain, filter-castle, filter-sync, ...)
@@ -15,7 +15,8 @@ What it reads from each card (<div class="... portfolio-item ...">):
 What it writes:
   - everything between <!-- COLLECTIONPAGE:START --> and <!-- COLLECTIONPAGE:END -->
   - the number between <!-- PROJECT-COUNT:START --> and <!-- PROJECT-COUNT:END -->
-It also warns about cards whose hover line lacks " · Country" or whose classes match no filter.
+It preserves datePublished/dateModified on the existing CollectionPage, if present.
+It also warns about cards whose caption lacks " · Country" or whose classes match no filter.
 Standard library only.
 """
 import json
@@ -83,23 +84,24 @@ def main(PAGE):
     BASE, LANG, TEMPLATE, AND = PAGES[PAGE]
     s = open(PAGE, encoding="utf-8").read()
     start = s.index("portfolio-container")
-    cards = re.finditer(r'(<div class="[^"]*\bportfolio-item\b[^"]*"[^>]*>)(.*?<h4>(.*?)</h4>\s*<p>(.*?)</p>)',
+    cards = re.finditer(r'(<div class="[^"]*\bportfolio-item\b[^"]*"[^>]*>)(.*?<h(?P<level>[34])\b[^>]*>(?P<title>.*?)</h(?P=level)>\s*<p>(?P<caption>.*?)</p>)',
                         s[start:], re.S)
     items, warnings = [], []
     for pos, m in enumerate(cards, 1):
-        tag, block, h4, hover = m.group(1), m.group(2), text(m.group(3)), text(m.group(4))
+        tag, block = m.group(1, 2)
+        title, caption = text(m['title']), text(m['caption'])
         block = re.sub(r"<!--.*?-->", "", block, flags=re.S)
         f = re.findall(r"\bfilter-([a-z]+)", attr(tag, "class"))
         country = [x for x in f if x in ISO]
         unknown = [x for x in f if x not in ISO and x not in TYPES and x not in PRODUCTS]
         if len(country) != 1:
-            warnings.append(f"card {pos} '{h4}': needs exactly one country class, has {country}")
+            warnings.append(f"card {pos} '{title}': needs exactly one country class, has {country}")
         if unknown:
-            warnings.append(f"card {pos} '{h4}': classes with no filter button: {unknown}")
-        if " · " not in hover:
-            warnings.append(f"card {pos} '{h4}': hover line should read 'Description · Country'")
+            warnings.append(f"card {pos} '{title}': unknown filter classes: {unknown}")
+        if " · " not in caption:
+            warnings.append(f"card {pos} '{title}': caption should read 'Description · Country'")
 
-        name, loc, reg = split_place(h4)
+        name, loc, reg = split_place(title)
         for key, cur in (("data-name", "name"), ("data-locality", "loc"), ("data-region", "reg")):
             v = attr(tag, key)
             if v is not None:
@@ -125,6 +127,11 @@ def main(PAGE):
 
     h1 = text(re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S).group(1))
     desc = attr(re.search(r'<meta\s[^>]*name="description"[^>]*>', s).group(0), "content")
+    existing = re.search(r'<!-- COLLECTIONPAGE:START.*?<script type="application/ld\+json">(.*?)</script>\s*<!-- COLLECTIONPAGE:END -->', s, re.S)
+    if not existing:
+        sys.exit("CollectionPage JSON-LD not found inside the generated block")
+    previous = json.loads(existing[1])
+    dates = {key: previous[key] for key in ("datePublished", "dateModified") if key in previous}
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -133,6 +140,7 @@ def main(PAGE):
         "name": h1,
         "description": desc,
         "inLanguage": LANG,
+        **dates,
         "about": {"@id": GUIDE_ID},
         "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items},
     }

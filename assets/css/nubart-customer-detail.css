@@ -1,0 +1,42 @@
+/* Shared composition for individual Nubart GUIDE customer stories. */
+.nb-customer-detail {
+    --nb-product-nav-surface: var(--nb-action);
+    --nb-product-nav-hover: var(--nb-action-hover);
+}
+.nb-customer-detail__content { padding-block-start: clamp(2rem, 3vw, 3.5rem); }
+.nb-customer-detail__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(16rem, .75fr);
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 4rem);
+}
+.nb-customer-detail__main { min-width: 0; }
+.nb-customer-detail__video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin-block-end: var(--nb-space-5);
+    overflow: hidden;
+    border-radius: var(--nb-radius-large);
+    background: #101a1b;
+}
+.nb-customer-detail__video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.nb-customer-detail__figure { margin: 0 0 var(--nb-space-5); }
+.nb-customer-detail__figure img,
+.nb-customer-detail__gallery img { display: block; width: 100%; height: auto; border-radius: var(--nb-radius-large); }
+.nb-customer-detail__gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--nb-space-4); margin-block-end: var(--nb-space-5); }
+.nb-customer-detail__gallery figure { min-width: 0; margin: 0; }
+.nb-customer-detail__gallery figcaption { margin-block-start: var(--nb-space-2); color: var(--nb-muted); font-size: var(--nb-text-small); }
+.nb-customer-detail__video-action { margin-block-end: var(--nb-space-5); }
+.nb-customer-detail__facts { padding: clamp(1.25rem, 2vw, 2rem); }
+.nb-customer-detail__facts dl { margin: var(--nb-space-4) 0 0; }
+.nb-customer-detail__fact { display: grid; grid-template-columns: minmax(7rem, .8fr) minmax(0, 1fr); gap: var(--nb-space-3); padding-block: var(--nb-space-3); border-block-start: 1px solid var(--nb-line); }
+.nb-customer-detail__fact dt { font-weight: 650; }
+.nb-customer-detail__fact dd { margin: 0; color: var(--nb-muted); }
+.nb-customer-detail .nb-prose { max-width: 68ch; }
+@media (max-width: 54rem) {
+    .nb-customer-detail__grid { grid-template-columns: minmax(0, 1fr); }
+    .nb-customer-detail__facts { grid-row: 1; }
+}
+@media (max-width: 34rem) {
+    .nb-customer-detail__fact { grid-template-columns: 1fr; gap: .25rem; }
+}

@@ -6,6 +6,13 @@ Our website in Bootstrap 5 is multilingual. English is canonical and lives in th
 Some products/languages have a subdirectory for a specific product. Reference links as "personenfuehrungsanlage-app/" not "personenfuehrungsanlage-app/index.html" unless there is a solid technical reason to add index.html.
 
 ## Product Distinctions (Important — do not conflate)
+Write the brand as **Nubart** in all text, including navigation and product names (e.g. **Nubart GUIDE**, not **NUBART GUIDE**). Keep product suffixes uppercase; do not change logo artwork, URLs, or identifiers to enforce casing. Use the en dash in the shared footer’s city line: **Barcelona – Berlin**.
+
+## Page Titles and Punctuation
+Use a spaced en dash (` – `) instead of an em dash in page copy, headings, and metadata. Leave unspaced en dashes in numeric ranges and preserve hyphens in words and identifiers.
+
+Use Title Case for English page titles (`<title>`, the main `<h1>`, and corresponding social and structured-data titles). Capitalize principal words and the first and last words; otherwise lowercase short prepositions, articles and coordinating conjunctions. Preserve the spelling of names and acronyms. In other languages, follow the language’s own capitalization conventions rather than importing English Title Case.
+
 - **Nubart LIVE**: Tour guide system with optional AI translation for GUIDED tours
 - **Nubart TRANSLATE**: AI simultaneous interpretation for EVENTS (conferences, etc.)
 - **Nubart GUIDE**: Digital prerecorded multimedia PWA audio guide for self-guided tours
@@ -28,7 +35,19 @@ Some products/languages have a subdirectory for a specific product. Reference li
 - Always place all new dedicated CSS files in assets/css/
 - **Polish exception — do NOT use the `lead` class on Polish pages.** It renders some Polish diacritics incorrectly (certain characters appear bold/broken). On Polish (`/pl/`) pages use inline `style="font-size: 18px;"` instead. Affects Polish only, and only the `lead` class.
 
+## Interactive UI motion (required)
+- Every interactive element must use shared tokens for animation/transition duration and easing. Use the same timing for the same interaction everywhere: 220 ms for visible hover feedback (including link underlines) on pointer enter and leave, and for panel fades; 260 ms for disclosure chevrons. Do not hardcode timings or use instant hover changes in normal motion mode.
+- Reuse `--nb-feedback`, `--nb-fade`, and `--nb-disclosure` from `assets/css/nubart.css`. Keep keyboard focus outlines immediate and disable nonessential motion through the shared `prefers-reduced-motion` tokens. Leave inaccessible third-party iframes to their providers and report any exceptions.
+- Before shipping, verify real hover-in and hover-out, pressed/open states, keyboard focus, and reduced motion across the changed components and reference pages. A declared transition alone is not proof that it runs.
+
+## Design pilot and handoffs (fork only)
+- Before design work on an opted-in reference page, read `docs/design-system/README.md` and `docs/design-system/SHARED-COMPONENTS.md`. Compare existing reference pages and reuse their components, layouts, and icon styles. Introduce a new pattern only when it serves a different purpose or the existing pattern cannot meet a real requirement. Use opted-in styles instead of changing legacy styles for unrelated pages.
+- Do not add hover styling to static cards or other non-interactive surfaces. Compare matching components side by side before calling a new page ready.
+- For a **page-batch** handoff, fill out `docs/design-system/APPLY.md` and put it at the root of that delivery. The maintainer applies its listed changes to her current pages; reference HTML is not a replacement. Do not transfer this fork's `CLAUDE.md` or preview settings as part of a page batch.
+- For a **whole-repository** transfer, use `docs/design-system/HANDOFF.md`; include the full intended working-tree state, including uncommitted and untracked changes. Keep this repository's project guidance with the repository, but never treat the fork's `_headers` or preview configuration as production settings.
+
 ## Images & Media
+- For Nubart logos and favicons, use the approved SVG-derived artwork documented in `docs/design-system/BRAND-ASSETS.md`. Match the variant to the background: white on dark navigation, black on light surfaces, and mint only where it remains clear. Do not substitute a customer, product, or favicon mark for the Nubart wordmark.
 - Location: `/assets/img/` (with subdirectories)
 - Format priority: WebP first, keep JPG/PNG as reference files
 - Both formats should exist in same directory
