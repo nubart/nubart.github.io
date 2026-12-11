@@ -89,7 +89,7 @@
             "wordCount": 2500,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -298,7 +298,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="description"
           content="Los datos lo confirman: menos del 3 % de los visitantes de museos usan apps. ¿Vale la pena seguir invirtiendo en ellas?">
     <meta name="author" content="Nubart">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:description"
           content="Los datos lo confirman: menos del 3 % de los visitantes de museos usan apps. ¿Vale la pena seguir invirtiendo en ellas?">
@@ -342,137 +341,57 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-
-
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-
-
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Ir al contenido</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <div class="container d-flex align-items-center justify-content-between">
-            <a href="../" class="logo"> <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="logo de Nubart" class="img-fluid">
-            </a>
-            <nav id="navbar" class="navbar">
-                <ul>
-                    <li class="dropdown">
-                        <a href="#"><span>Productos</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li>
-                                <a href="../audioguias.html">
-                                    <i class="bi bi-headphones product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GUIDE</span>
-                                        <span class="product-description">Audioguías multimedia vía código QR (PWA)</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="../sistema-guiado-grupos/">
-                                    <i class="bi bi-headset product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART LIVE</span>
-                                        <span class="product-description">Sistema de guiado de grupos con traducción por IA</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../tours-barcos-buses.html">
-                                    <i class="bi bi-bus-front-fill product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">Nubart MOTION</span>
-                                        <span class="product-description">Audioguía automatizada para vehículos turísticos</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../traduccion-simultanea-ia/">
-                                    <i class="bi bi-translate product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART TRANSLATE</span>
-                                        <span class="product-description">Traducción simultánea por IA para eventos y conferencias</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../gamificacion-juego-audioguia.html">
-                                    <i class="bi bi-controller product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GAME</span>
-                                        <span class="product-description">Juego de realidad aumentada y preguntas para audioguía</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="https://www.nubart.eu/es/sync/">
-                                    <i class="bi bi-person-video3 product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART SYNC</span>
-                                        <span class="product-description">Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</span>
-                                    </div>
-                                </a>
-                            </li>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../es/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – inicio"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menú principal" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navegación principal">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Productos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/audioguias.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguías multimedia vía código QR (PWA)</small></span></a></li>
+                            <li><a href="../../es/sistema-guiado-grupos/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Sistema de guiado de grupos con traducción por IA</small></span></a></li>
+                            <li><a href="../../es/tours-barcos-buses.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguía automatizada para vehículos turísticos</small></span></a></li>
+                            <li><a href="../../es/traduccion-simultanea-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traducción simultánea por IA para eventos y conferencias</small></span></a></li>
+                            <li><a href="../../es/gamificacion-juego-audioguia.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Juego de realidad aumentada y preguntas para audioguía</small></span></a></li>
+                            <li><a href="../../es/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</small></span></a></li>
                         </ul>
-                    </li>
-                    <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                    <li class="dropdown">
-                        <a href="#"><span>Contacto</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-                            <li><a href="../contacto.html">Contacto</a></li>
-
+                    </details>
+                </li>
+                <li><a href="../../es/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contacto <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/quienes-somos.html">Quiénes somos</a></li>
+                            <li><a href="../../es/contacto.html">Contacto</a></li>
                         </ul>
-                    </li>
-                    <li class="d-flex">
-                        <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                           href="https://www.nub.art/customer/login">
-                            <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                    </li>
-
-                    <li class="dropdown d-none d-md-block">
-                        <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i
-                                class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Idiomas</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="../../">English</a></li>
                             <li><a href="../../de/">Deutsch</a></li>
                             <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
                             <li><a href="../../nl/">Nederlands</a></li>
                             <li><a href="../../it/">Italiano</a></li>
                             <li><a href="../../pl/">Polski</a></li>
@@ -480,534 +399,380 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <li><a href="../../he/">עִברִית</a></li>
                             <li><a href="../../ja/">日本語</a></li>
                         </ul>
-                    </li>
-                    <!-- Mobile-only secondary menu items -->
-                    <li class="mobile-secondary-menu-divider d-md-none">
-                        <hr>
-                    </li>
-                    <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i
-                            class="bi bi-headphones product-icon"></i>&nbsp<span>NUBART GUIDE</span></li>
-                    <li class="dropdown d-md-none">
-                        <a href="#"><span>Producción de contenidos</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile">
+                    <details name="nb-site-navigation">
+                        <summary>Producción de contenidos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="../produccion-contenido.html">Nuestro proceso de producción</a></li>
                             <li><a href="../materiales.html">Qué necesitamos para producir tu audioguía</a></li>
                         </ul>
-                    </li>
-
-
-
-                    <li class="d-md-none">
-                        <a href="#" onclick="ZohoLightbox.open(); return false;"
-                           class="scrollto">Solicita una muestra</a>
-                    </li>
-
-
-                </ul>
-                <i class="bi bi-list mobile-nav-toggle"></i>
-            </nav>
-        </div>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #6ec7ba">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <i class="bi bi-headphones"></i>&nbsp;&nbsp;
-                    <b>NUBART GUIDE:</b>
-                </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li class="dropdown secondary-menu" style="margin-right: 30px;">
-                        <a href="#"><span>Casos de uso</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../audioguias.html">Museos</a></li>
-                            <li><a href="../audioguia-zoos.html">Zoos</a></li>
-
-                        </ul>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="../audioguia-multimedia.html">Elementos multimedia</a></li>
-                    <li style="margin-right: 22px;" class="dropdown">
-                        <a href="#"><span>Producción de contenidos</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../produccion-contenido.html">Nuestro proceso de producción</a></li>
-                            <li><a href="../materiales.html">Qué necesitamos para producir tu audioguía</a>
-                            </li>
-                        </ul>
-                    </li>
-
-                    <li><a class="nav-link scrollto" href="../clientes-proyectos.html">Clientes</a></li>
-                    <li style="margin-right: 30px;"><a class="getstarted scrollto"
-                                                       href="#" onclick="ZohoLightbox.open(); return false;">Solicita
-                        un presupuesto</a>
-                    </li>
-
-                </ul>
-            </div>
+                    </details>
+                </li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=es" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Solicita un presupuesto</a></li>
+<!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
+</div>
 </header>
-
-
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-
-        <ol>
-            <li><a href="../">Inicio</a></li>
-
-            <li><a href="../blog/">Blog de Nubart</a></li>
-            <li>Tasa de adopción de las apps de audioguía para museos</li>
-        </ol>
-
-    </div>
-</section>
-<!-- End Breadcrumbs -->
-
-<main id="main">
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Nubart">
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO de Nubart</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>Apps de audioguía en los museos: el público les da la espalda</h1>
-
-                    <p class="lead">
-                        Tras analizar 175 aplicaciones oficiales de audioguías para museos en Europa y Estados Unidos,
-                        descubrimos una realidad preocupante: solo el 2,47% de los visitantes de museos descargan y
-                        utilizan realmente las apps de audioguía. Este hallazgo pone en entredicho la creencia de que
-                        las apps móviles son la solución digital más natural para una buena experiencia del
-                        visitante.</p>
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/adoption-rate-audio-guide-apps.webp"
-                             class="figure-img img-fluid rounded"
-                             alt="QR to access a PWA audio guide in a museum - Nubart"/>
-                        <figcaption class="figure-caption text-center">A los visitantes de museos no les suele hacer
-                            gracia tener que descargarse otra app
-                        </figcaption>
-                    </figure>
-                    <p class="fs-3">Contenido de este artículo</p>
-                    <ul class="list-unstyled">
-                        <li class="fs-5">
-                            <i class="bi bi-1-circle"></i>
-                            <a href="#museum-app-failure">Apps de audioguías para museos: un toque de atención basado en
-                                datos</a>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-2-circle"></i>
-                            <a href="#methodology">Metodología y hallazgos: cómo calculamos una tasa de adopción del
-                                2,47%</a>
-                            <ul class="ms-4">
-                                <li class="fs-6"><a href="#defining-sample">1. Definiendo la muestra</a></li>
-                                <li class="fs-6"><a href="#tracking-android-downloads">2. Seguimiento de descargas en
-                                    Android</a></li>
-                                <li class="fs-6"><a href="#normalizing-by-time-in-market">3. Normalización por tiempo en
-                                    el mercado</a></li>
-                                <li class="fs-6"><a href="#incorporating-visitor-stats">4. Incorporación de estadísticas
-                                    de visitantes</a></li>
-                                <li class="fs-6"><a href="#estimating-ios-downloads">5. Estimación de descargas en
-                                    iOS</a></li>
-                                <li class="fs-6"><a href="#calculating-adoption-rate">6. Cálculo de la tasa de
-                                    adopción</a></li>
-                            </ul>
-                        </li>
-
-                        <li class="fs-5">
-                            <i class="bi bi-3-circle"></i>
-                            <a href="#exception-barberini">La excepción que confirma la regla</a>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-4-circle"></i>
-                            <a href="#conclusion">Conclusión</a>
-                        </li>
-
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense" aria-label="Nubart GUIDE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="../audioguias.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
+            <div class="nb-product-nav__links" id="secondary-menu-items">
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Casos de uso <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../audioguias.html">Museos</a></li>
+                        <li><a href="../audioguia-zoos.html">Zoos</a></li>
+                        <li><a href="../tours-barcos-buses.html">Barcos turísticos</a></li>
                     </ul>
-
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-
-                    <h2 id="museum-app-failure">Apps de audioguía para museos: un toque de atención basado en datos</h2>
-
-                    <p>En Nubart llevamos años recopilando información sobre aplicaciones nativas de audioguías para
-                        museos y sitios patrimoniales. Este año (2025) nos hemos decidido a analizar internamente estos
-                        datos. Los resultados que hemos obtenido y que presentamos en este artículo nos sorprendieron
-                        tanto que al principio pensamos que habíamos cometido un error de cálculo.</p>
-
-                    <p>Mientras muchos museos siguen invirtiendo sumas considerables en el desarrollo y mantenimiento de
-                        apps nativas para iOS y Android, la realidad sobre el terreno muestra un escenario muy poco
-                        acorde a este esfuerzo. Sí, es verdad, la mayoría de los visitantes lleva un smartphone en su
-                        bolsillo —más del 90%, de hecho— pero el caso es que casi nadie descarga o utiliza las apps
-                        específicas de museos. Nos referimos a las apps "nativas" que se pueden descargar en el AppStore
-                        o en Google Play.</p>
-
-                    <p>Este artículo presenta lo que es, según nuestro conocimiento, el primer análisis realmente basado
-                        en datos sobre el rendimiento de las aplicaciones de museos. Combinando largas jornadas
-                        analizando cifras y datos públicamente disponibles de los app-stores con estadísticas oficiales
-                        de cifras de visitantes, hemos construido una imagen —imperfecta pero reveladora— de lo
-                        realmente bajas que son las tasas de adopción.</p>
-
-                    <p>Y las cifras son impactantes. A pesar de los altos costes de desarrollar y mantener estas
-                        aplicaciones, que a veces alcanzan decenas de miles de euros anuales, los museos apenas alcanzan
-                        a un 3% de sus visitantes con sus apps.</p>
-
-                    <p>Es un grave desajuste entre el esfuerzo invertido y los resultados.</p>
-
-                    <p>Mientras tanto, otras soluciones más livianas —como las aplicaciones web progresivas (PWA) a las
-                        que se accede mediante códigos QR— están demostrando ser mucho más amigables para el visitante.
-                        No requieren descargas ni instalaciones, y funcionan al instante en toda clase de
-                        dispositivos. Las implementaciones más avanzadas pueden incluso <a href="audioguia-streaming-versus-offline.html">funcionar en modo offline</a>, resolviendo los problemas de conectividad en espacios con muros de piedra gruesos, galerías subterráneas o mala cobertura móvil, sin obligar al visitante a descargar nada por adelantado.</p>
-
-                    <p>Estos hallazgos deberían provocar una seria reflexión entre profesionales de museos,
-                        instituciones culturales y proveedores de tecnología. ¿Qué sentido tiene desarrollar un recurso
-                        educativo que casi nadie va a utilizar?</p>
-
-                    <br>
-                    <h2 id="methodology">Nuestra metodología: cómo hemos calculado la tasa de adopción del 2,47%</h2>
-                    <br>
-                    <h3 id="defining-sample">1. Definiendo la muestra de datos</h3>
-                    <p>Hemos analizado (por ahora) 175 aplicaciones oficiales de audioguías para museos y monumentos
-                        disponibles en Google Play en Europa y Estados Unidos. Nos hemos centrado únicamente en las apps
-                        oficiales validadas y generalmente financiadas por los museos, excluyendo las aplicaciones no
-                        oficiales de terceros.</p>
-
-                    <p>Nuestro conjunto de datos refleja una presencia mayor de museos de España, Estados Unidos,
-                        Francia, Austria y Alemania, países en los que hemos estado recopilando sistemáticamente estos
-                        datos durante varios años.</p>
-
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/sample-adoption-rate-audio-guide-apps.webp"
-                             class="figure-img img-fluid rounded"
-                             alt="Blog de Nubart - tasa de adopción de apps de audioguías nativas - ejemplo de nuestra muestra de datos"/>
-                        <figcaption class="figure-caption text-center">Pequeña muestra de nuestra hoja de cálculo con
-                            los datos recopilados
-                        </figcaption>
-                    </figure>
-
-                    <p>Hemos excluido las apps integradas en plataformas museísticas más amplias, como por ejemplo la
-                        plataforma promocionada por la Generalitat de Catalunya Visitmuseum, ya que no es posible
-                        atribuir un número individualizado de descargas a cada uno de los museos que contienen. Pero es
-                        de suponer que su tasa de adopción es aún más baja, ya que las apps "de platafoma" suponen un
-                        paso añadido a la fricción de descargar una app: encontrar el museo dentro de la app
-                        descargada.</p>
-                    <p>Solo hemos incluido aplicaciones que actualmente activas, eliminando del análisis cualquiera que
-                        entretanto hubiera desaparecido de los app-stores.</p>
-                    <h2 id="tracking-android-downloads">2. Seguimiento de descargas en Android</h2>
-
-                    <p>Google Play no proporciona números exactos de descargas. En su lugar, muestra rangos amplios como
-                        “1+”, “5+”, “10+”, "50+”, “100+”, “500+”, etc.</p>
-
-                    <p>Para acercarnos a las cifras reales, hemos estimado el promedio de descargas utilizando los
-                        puntos medios de cada rango. Por ejemplo, si una aplicación mostraba "100+" descargas, la
-                        contamos como 300. "500+" se convirtió en 750, y "50.000+" en 75.000.</p>
-
-
-                    <p>Usar puntos medios, por supuesto, introduce un margen de error no desdeñable. Sin embargo, al
-                        probar nuestro método en una muestra aleatoria utilizando tanto los límites superiores como
-                        inferiores, vimos que la variación en las tasas de adopción es mínima — menos de ±0,3 puntos
-                        porcentuales. Con un conjunto considerable de datos de 175 aplicaciones, esta variación se
-                        promedia todavía más.</p>
-
-                    <p>Hemos excluido las aplicaciones con más de 300.000 descargas de nuestro estudio, ya que en
-                        números tan altos el rango se volvía demasiado impredecible. (En cualquier caso, solo hemos
-                        encontrado una app de audioguía que superara esta cifra: la aplicación de la Sagrada Familia en
-                        Barcelona. Se trata de un caso especial, ya que la aplicación sirve de audioguía, pero también
-                        como plataforma de almacenamiento de las entradas al templo).</p>
-
-                    <p>Hay que tener en cuenta que el recuento de descargas incluye a usuarios que instalaron brevemente
-                        la aplicación para eliminarla poco después. <a
-                                href="https://support.google.com/googleplay/android-developer/answer/6135870">Las cifras
-                            públicas de Google Play representan el número total de instalaciones</a>, independientemente
-                        de si el usuario desinstala la aplicación después de su dascarga. Además, el recuento de Google
-                        Play también incluye a los usuarios que han descargado la aplicación pero nunca la han abierto.
-                        Por lo tanto, la tasa de adopción del 2,47% que hemos calculado refleja el porcentaje de
-                        visitantes que en algún momento intentaron probar la aplicación, y no el número de visitantes
-                        que tiene esa aplicación actualmente instalada. <b>Dadas estas circunstancias, es razonable
-                            suponer que la tasa de utlización de la app sea todavía menor.</b></p>
-
-                    <h3 id="normalizing-by-time-in-market">3. Normalización por tiempo en el mercado</h3>
-
-                    <p>Para tener en cuenta desde cuándo está disponible cada aplicación, anotamos su fecha de
-                        publicación —mes y año— tal como aparece en Google Play. A partir de ahí, calculamos cuántos
-                        meses llevaba en el mercado hasta agosto de 2025, fecha en la que recopilamos los datos.</p>
-                    <p>Con esta información, estimamos el promedio de descargas por año de cada app. Así pudimos
-                        comparar en condiciones más equitativas las aplicaciones recién lanzadas con las que llevan
-                        muchos años en las tiendas.</p>
-                    <p>Al ajustar los datos según el tiempo en el mercado y convertir las descargas a una media anual,
-                        logramos mitigar tanto los picos iniciales como las caídas posteriores al lanzamiento. De este
-                        modo obtuvimos una comparación más justa entre aplicaciones muy distintas entre sí.</p>
-
-                    <h3 id="incorporating-visitor-stats">4. Incorporación de las estadísticas de visitantes</h3>
-
-                    <p>Hemos recopilado cifras anuales de visitantes a partir de fuentes públicas fiables, como informes
-                        oficiales de museos y organismos nacionales o regionales de turismo. Lamentablemente, no siempre
-                        fue posible encontrar datos consistentes, lo que nos llevó a excluir aquellas apps cuyos museos
-                        no ofrecían estadísticas verificables.</p>
-                    <p>Cuando había datos disponibles para varios años, calculamos un promedio según el tiempo que la
-                        app llevaba en uso. Esto nos permitió compensar picos o caídas puntuales en la asistencia, como
-                        los provocados por exposiciones temporales muy populares o cierres excepcionales.</p>
-
-                    <h3 id="estimating-ios-downloads">5. Estimación de descargas en iOS</h3>
-
-                    <p>A diferencia de Android, Apple no hace públicos los números de descargas de sus apps. Para poder
-                        incluir a los usuarios de iPhone en nuestro análisis, hemos aplicado factores de corrección
-                        basados en la cuota de penetración de los sistemas operativos móviles.</p>
-
-                    <p>Por ejemplo, en Europa, <a href="https://gs.statcounter.com/os-market-share/mobile/europe">Android
-                        tiene aproximadamente el 70% del mercado, mientras iOS alrededor del 30%</a>. Eso nos da un
-                        factor de corrección de 1,5×. Así que si una aplicación de museo europea presenta 1.000
-                        descargas de Android, estimamos que en total debió de alcanzar alrededor de 1.500 usuarios,
-                        incluyendo los dispositivos móviles de Apple.</p>
-
-                    <p>En Estados Unidos, donde iOS tiene una presencia más fuerte (<a
-                            href="https://gs.statcounter.com/os-market-share/mobile/united-states-of-america">aproximadamente
-                        59% comparado con el 41% de Android</a>) hemos aplicado un factor de corrección ligeramente
-                        menor de 1,4×.</p>
-
-                    <p>Estos multiplicadores se basan en las estadísticas más recientes de sistemas operativos móviles
-                        para 2024-2025, tomadas de fuentes como StatCounter y Backlinko. Al usar datos actualizados y
-                        específicos por región, nuestro objetivo ha sido reflejar las distribuciones de usuarios de la
-                        forma más precisa posible.</p>
-
-                    <h3 id="calculating-adoption-rate">6. Cálculo de la tasa de adopción</h3>
-
-                    <p>Para estimar cuántos visitantes de museos han descargado la aplicación, hemos seguido en cada
-                        caso un proceso sencillo de tres pasos:</p>
-                    <ol>
-                        <li>Multiplicamos las descargas anuales en Android por el factor de corrección para incluir
-                            también a los usuarios de iOS.
-                        </li>
-                        <li>Dividimos luego el número total estimado de descargas entre el número anual de visitantes
-                            del museo.
-                        </li>
-                        <li>Finalmente, convertimos el resultado en un porcentaje.</li>
-                    </ol>
-                    <p>Al aplicar este método a las 175 aplicaciones de nuestro conjunto de datos, obtuvimos una tasa
-                        media de adopción de solo el 2,47%. En otras palabras, <b>de media, poco más del 2% de los
-                            visitantes descargan la app de audioguía de un museo.</b></p>
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/app-adoption-per-country.webp"
-                             class="figure-img img-fluid rounded"
-                             alt="Blog de Nubart - tasa de adopción de apps de audioguías nativas por país"/>
-                        <figcaption class="figure-caption text-center">Adopción de apps de audioguías para museos basada
-                            en los principales países de nuestra muestra
-                        </figcaption>
-                    </figure>
-
-                    <h2 id="exception-barberini">La excepción que confirma la regla</h2>
-
-                    <p>Entre todas las aplicaciones que hemos revisado, destacó un caso atípico: <a
-                            href="https://www.museum-barberini.de/en/">el Museo Barberini en Potsdam</a>, cuya app
-                        alcanzó con nuestro procedimiento una impresionante tasa de adopción del 20,76%, a casi 6 puntos porcentuales de distancia de la segunda más descargada en nuestro análisis, la de <a
-                                href="https://franklloydwright.org/taliesin-west/">Taliesin West en Arizona</a> Pero esta excepción, lejos de poner en
-                        cuestión nuestros hallazgos, en realidad destaca el ingente esfuerzo y dinero que se requiere
-                        para hacer que una aplicación de museo realmente tenga éxito.</p>
-
-                    <p>Apoyada nada menos que por el cofundador de SAP, Hasso Plattner, <a
-                            href="https://play.google.com/store/apps/details?id=com.barberini.museum.barberinidigital&hl=en&gl=US">la
-                        aplicación Barberini</a> difrutó de un acceso a recursos técnicos prácticamente ilimitados. El
-                        resultado es mucho más que una simple aplicación: es todo un ecosistema digital. Su diseño ha
-                        sido galardonado, dispone de integración de ticketing, de navegación interior avanzada via
-                        beacons, de paisajes sonoros generados por IA, y de una robusta infraestructura de doble servidor.
-                    </p>
-
-                    <p>Y aun así, incluso esta aplicación parece haber llegado solamente a un visitante de cada cinco.</p>
-
-                    <p>Para la mayoría de museos que trabajan con presupuestos mucho más modestos y personal técnico
-                        limitado, la tasa de adopción del 20,76% del Barberini no es una meta realista, sino un techo. Y
-                        solo refuerza la conclusión principal: es difícil persuadir a los visitantes de los
-                        museos que descarguen y utilicen una app nativa de audioguía, incluso bajo las mejores condiciones imaginables.</p>
-
-                    <h2 id="conclusion">Conclusión</h2>
-
-                    <p>Aunque posiblemente éste sea el análisis sobre la adopción de aplicaciones de museos más completo
-                        realizado hasta la fecha, no está exento de limitaciones. Nuestra muestra se enfoca
-                        principalmente en instituciones de Europa Occidental y Estados Unidos. También hemos tenido que
-                        excluir las numerosas aplicaciones integradas en las que la atribución por museo no ha sido
-                        posible, y no hemos podido medir el uso real más allá de las descargas iniciales. Aún así, con
-                        una muestra representativa de 175 instituciones, el patrón consistente que hemos observado
-                        probablemente refleje la realidad más amplia de este sector.</p>
-                    <p>Para unas instituciones arraigadas en el acceso público y la educación, una tasa de adopción del
-                        2,47% no es solo decepcionante, sino que apunta a una muy mala asignación de recursos,
-                        generalmente públicos. </p>
-
-                    <p>El camino a seguir posiblement eno consista en desarrollar mejores aplicaciones, sino en entender
-                        mejor el comportamiento de los visitantes. Los museos son expertos en la eliminación de
-                        obstáculos para el acercamiento a las experiencias culturales. Pero en el ámbito digital, muchos
-                        han puesto sin querer un obstáculo importante en el camino a la cultura: requerir una descarga.
-                        Las instituciones con mentalidad digital están dándose cuenta de que a veces, la mejor
-                        aplicación digital es la que no necesita ninguna app.</p>
-
-                    <p>Planeamos actualizar este análisis regularmente a medida que crezca nuestro conjunto de datos, y
-                        damos la bienvenida a profesionales de museos para que contribuyan con sus propios casos o
-                        perspectivas.</p>
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <p>
-                        Esperamos que este artículo te haya resultado útil. <a
-                            href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a
-                        nuestro</a> boletín para no perderte ninguna de nuestras publicaciones.
-                    <div class="container" data-aos=«fade-up»>
-                        <h2 class="mb-4">También te puede interesar</h2>
-                        <div class="row">
-                            <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up"
-                                 data-aos-delay="100">
-                                <div class="card">
-                                    <img src="../../assets/img/blog/cover-pwa-museum.webp" class="card-img-top"
-                                         alt="Nubart - Guía para implementar una audio guía PWA o web app en tu museo">
-
-                                    <div class="card-body">
-                                        <h5 class="card-title">
-                                            <a href="implementacion-pwa-audioguia-museo.html">Guía para implementar una
-                                                PWA como
-                                                Audioguía en un museo</a>
-                                        </h5>
-                                        <p class="card-text">¿Está pensando en implementar una web-app como audioguía
-                                            para su museo?
-                                            Aquí tiene una guía con toda la información necesaria: CMS, modelos de
-                                            negocio, y
-                                            más.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up"
-                                 data-aos-delay="100">
-                                <div class="card">
-                                    <img src="../../assets/img/blog/cover-qr-codes-in-museum.webp" class="card-img-top"
-                                         alt="Cómo mejorar la experiencia de los visitantes con códigos QR en tu museo">
-
-                                    <div class="card-body">
-                                        <h5 class="card-title">
-                                            <a href="../blog/codigos-qr-en-museos-trucos-y-guia.html">Cómo mejorar la
-                                                experiencia de los visitantes con códigos QR en tu museo</a>
-                                        </h5>
-                                        <p class="card-text">Tras la pandemia de Covid, los códigos QR se han vuelto más
-                                            populares
-                                            que nunca. Aprovéchalos al máximo en tu museo.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                </details>
+                <a class="nb-product-nav__extra" href="../audioguia-multimedia.html">Elementos multimedia</a>
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Producción de contenidos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../produccion-contenido.html">Nuestro proceso de producción</a></li>
+                        <li><a href="../materiales.html">Qué necesitamos para producir tu audioguía</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="../blog/audioguia-nubart-accesible.html">Accesibilidad</a>
+                <a class="nb-product-nav__extra" href="../clientes-proyectos.html">Clientes</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=es" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Solicita un presupuesto</a>
+            </div>
+        </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Ruta de navegación">
+                    <a class="nb-link" href="../">Inicio</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="./">Blog de Nubart</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Tasa de adopción de las apps de audioguía para museos</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Apps de audioguía en los museos: el público les da la espalda</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Rosa Sala</strong><br>CEO de Nubart</p>
                 </div>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+    <img src="../../assets/img/blog/adoption-rate-audio-guide-apps.webp" width="1000" height="500" alt="Código QR para acceder a una audioguía PWA en un museo - Nubart" fetchpriority="high">
+    <figcaption>A los visitantes de museos no les suele hacer gracia tener que descargarse otra app</figcaption>
+</figure>
+                <p class="nb-lede nb-article__intro">Tras analizar 175 aplicaciones oficiales de audioguías para museos en Europa y Estados Unidos, descubrimos una realidad preocupante: solo el 2,47% de los visitantes de museos descargan y utilizan realmente las apps de audioguía. Este hallazgo pone en entredicho la creencia de que las apps móviles son la solución digital más natural para una buena experiencia del visitante.</p>
+            </div>
+            <div class="nb-article__rail">
+                <nav class="nb-card nb-article__toc" aria-labelledby="nb-article-toc">
+                    <h2 class="nb-card__title" id="nb-article-toc">Contenido de este artículo</h2>
+<ul role="list">
+<li><a class="nb-link" href="#museum-app-failure">Apps de audioguías para museos: un toque de atención basado en datos</a></li>
+<li><a class="nb-link" href="#methodology">Metodología y hallazgos: cómo calculamos una tasa de adopción del 2,47%</a>
+<ul role="list">
+<li><a class="nb-link" href="#defining-sample">1. Definiendo la muestra</a></li>
+<li><a class="nb-link" href="#tracking-android-downloads">2. Seguimiento de descargas en Android</a></li>
+<li><a class="nb-link" href="#normalizing-by-time-in-market">3. Normalización por tiempo en el mercado</a></li>
+<li><a class="nb-link" href="#incorporating-visitor-stats">4. Incorporación de estadísticas de visitantes</a></li>
+<li><a class="nb-link" href="#estimating-ios-downloads">5. Estimación de descargas en iOS</a></li>
+<li><a class="nb-link" href="#calculating-adoption-rate">6. Cálculo de la tasa de adopción</a></li>
+</ul>
+</li>
+<li><a class="nb-link" href="#exception-barberini">La excepción que confirma la regla</a></li>
+<li><a class="nb-link" href="#conclusion">Conclusión</a></li>
+</ul>
+                </nav>
+            </div>
+            <div class="nb-article__body">
+                <h2 id="museum-app-failure">Apps de audioguía para museos: un toque de atención basado en datos</h2>
+
+                <p>En Nubart llevamos años recopilando información sobre aplicaciones nativas de audioguías para
+                museos y sitios patrimoniales. Este año (2025) nos hemos decidido a analizar internamente estos
+                datos. Los resultados que hemos obtenido y que presentamos en este artículo nos sorprendieron
+                tanto que al principio pensamos que habíamos cometido un error de cálculo.</p>
+
+                <p>Mientras muchos museos siguen invirtiendo sumas considerables en el desarrollo y mantenimiento de
+                apps nativas para iOS y Android, la realidad sobre el terreno muestra un escenario muy poco
+                acorde a este esfuerzo. Sí, es verdad, la mayoría de los visitantes lleva un smartphone en su
+                bolsillo – más del 90%, de hecho – pero el caso es que casi nadie descarga o utiliza las apps
+                específicas de museos. Nos referimos a las apps "nativas" que se pueden descargar en el AppStore
+                o en Google Play.</p>
+
+                <p>Este artículo presenta lo que es, según nuestro conocimiento, el primer análisis realmente basado
+                en datos sobre el rendimiento de las aplicaciones de museos. Combinando largas jornadas
+                analizando cifras y datos públicamente disponibles de los app-stores con estadísticas oficiales
+                de cifras de visitantes, hemos construido una imagen – imperfecta pero reveladora – de lo
+                realmente bajas que son las tasas de adopción.</p>
+
+                <p>Y las cifras son impactantes. A pesar de los altos costes de desarrollar y mantener estas
+                aplicaciones, que a veces alcanzan decenas de miles de euros anuales, los museos apenas alcanzan
+                a un 3% de sus visitantes con sus apps.</p>
+
+                <p>Es un grave desajuste entre el esfuerzo invertido y los resultados.</p>
+
+                <p>Mientras tanto, otras soluciones más livianas – como las aplicaciones web progresivas (PWA) a las
+                que se accede mediante códigos QR – están demostrando ser mucho más amigables para el visitante.
+                No requieren descargas ni instalaciones, y funcionan al instante en toda clase de
+                dispositivos. Las implementaciones más avanzadas pueden incluso <a class="nb-link" href="audioguia-streaming-versus-offline.html">funcionar en modo offline</a>, resolviendo los problemas de conectividad en espacios con muros de piedra gruesos, galerías subterráneas o mala cobertura móvil, sin obligar al visitante a descargar nada por adelantado.</p>
+
+                <p>Estos hallazgos deberían provocar una seria reflexión entre profesionales de museos,
+                instituciones culturales y proveedores de tecnología. ¿Qué sentido tiene desarrollar un recurso
+                educativo que casi nadie va a utilizar?</p>
+
+                <h2 id="methodology">Nuestra metodología: cómo hemos calculado la tasa de adopción del 2,47%</h2>
+
+                <h3 id="defining-sample">1. Definiendo la muestra de datos</h3>
+
+                <p>Hemos analizado (por ahora) 175 aplicaciones oficiales de audioguías para museos y monumentos
+                disponibles en Google Play en Europa y Estados Unidos. Nos hemos centrado únicamente en las apps
+                oficiales validadas y generalmente financiadas por los museos, excluyendo las aplicaciones no
+                oficiales de terceros.</p>
+
+                <p>Nuestro conjunto de datos refleja una presencia mayor de museos de España, Estados Unidos,
+                Francia, Austria y Alemania, países en los que hemos estado recopilando sistemáticamente estos
+                datos durante varios años.</p>
+
+                <figure class="nb-article__figure">
+                <img src="../../assets/img/blog/sample-adoption-rate-audio-guide-apps.webp" width="977" height="239" alt="Blog de Nubart - tasa de adopción de apps de audioguías nativas - ejemplo de nuestra muestra de datos" loading="lazy" decoding="async">
+                <figcaption>Pequeña muestra de nuestra hoja de cálculo con los datos recopilados</figcaption>
+                </figure>
+
+                <p>Hemos excluido las apps integradas en plataformas museísticas más amplias, como por ejemplo la
+                plataforma promocionada por la Generalitat de Catalunya Visitmuseum, ya que no es posible
+                atribuir un número individualizado de descargas a cada uno de los museos que contienen. Pero es
+                de suponer que su tasa de adopción es aún más baja, ya que las apps "de plataforma" suponen un
+                paso añadido a la fricción de descargar una app: encontrar el museo dentro de la app
+                descargada.</p>
+
+                <p>Solo hemos incluido aplicaciones que actualmente activas, eliminando del análisis cualquiera que
+                entretanto hubiera desaparecido de los app-stores.</p>
+
+                <h2 id="tracking-android-downloads">2. Seguimiento de descargas en Android</h2>
+
+                <p>Google Play no proporciona números exactos de descargas. En su lugar, muestra rangos amplios como
+                “1+”, “5+”, “10+”, "50+”, “100+”, “500+”, etc.</p>
+
+                <p>Para acercarnos a las cifras reales, hemos estimado el promedio de descargas utilizando los
+                puntos medios de cada rango. Por ejemplo, si una aplicación mostraba "100+" descargas, la
+                contamos como 300. "500+" se convirtió en 750, y "50.000+" en 75.000.</p>
+
+                <p>Usar puntos medios, por supuesto, introduce un margen de error no desdeñable. Sin embargo, al
+                probar nuestro método en una muestra aleatoria utilizando tanto los límites superiores como
+                inferiores, vimos que la variación en las tasas de adopción es mínima – menos de ±0,3 puntos
+                porcentuales. Con un conjunto considerable de datos de 175 aplicaciones, esta variación se
+                promedia todavía más.</p>
+
+                <p>Hemos excluido las aplicaciones con más de 300.000 descargas de nuestro estudio, ya que en
+                números tan altos el rango se volvía demasiado impredecible. (En cualquier caso, solo hemos
+                encontrado una app de audioguía que superara esta cifra: la aplicación de la Sagrada Familia en
+                Barcelona. Se trata de un caso especial, ya que la aplicación sirve de audioguía, pero también
+                como plataforma de almacenamiento de las entradas al templo).</p>
+
+                <p>Hay que tener en cuenta que el recuento de descargas incluye a usuarios que instalaron brevemente
+                la aplicación para eliminarla poco después. <a class="nb-link"
+                href="https://support.google.com/googleplay/android-developer/answer/6135870">Las cifras
+                públicas de Google Play representan el número total de instalaciones</a>, independientemente
+                de si el usuario desinstala la aplicación después de su descarga. Además, el recuento de Google
+                Play también incluye a los usuarios que han descargado la aplicación pero nunca la han abierto.
+                Por lo tanto, la tasa de adopción del 2,47% que hemos calculado refleja el porcentaje de
+                visitantes que en algún momento intentaron probar la aplicación, y no el número de visitantes
+                que tiene esa aplicación actualmente instalada. <b>Dadas estas circunstancias, es razonable
+                suponer que la tasa de utilización de la app sea todavía menor.</b></p>
+
+                <h3 id="normalizing-by-time-in-market">3. Normalización por tiempo en el mercado</h3>
+
+                <p>Para tener en cuenta desde cuándo está disponible cada aplicación, anotamos su fecha de
+                publicación – mes y año – tal como aparece en Google Play. A partir de ahí, calculamos cuántos
+                meses llevaba en el mercado hasta agosto de 2025, fecha en la que recopilamos los datos.</p>
+
+                <p>Con esta información, estimamos el promedio de descargas por año de cada app. Así pudimos
+                comparar en condiciones más equitativas las aplicaciones recién lanzadas con las que llevan
+                muchos años en las tiendas.</p>
+
+                <p>Al ajustar los datos según el tiempo en el mercado y convertir las descargas a una media anual,
+                logramos mitigar tanto los picos iniciales como las caídas posteriores al lanzamiento. De este
+                modo obtuvimos una comparación más justa entre aplicaciones muy distintas entre sí.</p>
+
+                <h3 id="incorporating-visitor-stats">4. Incorporación de las estadísticas de visitantes</h3>
+
+                <p>Hemos recopilado cifras anuales de visitantes a partir de fuentes públicas fiables, como informes
+                oficiales de museos y organismos nacionales o regionales de turismo. Lamentablemente, no siempre
+                fue posible encontrar datos consistentes, lo que nos llevó a excluir aquellas apps cuyos museos
+                no ofrecían estadísticas verificables.</p>
+
+                <p>Cuando había datos disponibles para varios años, calculamos un promedio según el tiempo que la
+                app llevaba en uso. Esto nos permitió compensar picos o caídas puntuales en la asistencia, como
+                los provocados por exposiciones temporales muy populares o cierres excepcionales.</p>
+
+                <h3 id="estimating-ios-downloads">5. Estimación de descargas en iOS</h3>
+
+                <p>A diferencia de Android, Apple no hace públicos los números de descargas de sus apps. Para poder
+                incluir a los usuarios de iPhone en nuestro análisis, hemos aplicado factores de corrección
+                basados en la cuota de penetración de los sistemas operativos móviles.</p>
+
+                <p>Por ejemplo, en Europa, <a class="nb-link" href="https://gs.statcounter.com/os-market-share/mobile/europe">Android
+                tiene aproximadamente el 70% del mercado, mientras iOS alrededor del 30%</a>. Eso nos da un
+                factor de corrección de 1,5×. Así que si una aplicación de museo europea presenta 1.000
+                descargas de Android, estimamos que en total debió de alcanzar alrededor de 1.500 usuarios,
+                incluyendo los dispositivos móviles de Apple.</p>
+
+                <p>En Estados Unidos, donde iOS tiene una presencia más fuerte (<a class="nb-link"
+                href="https://gs.statcounter.com/os-market-share/mobile/united-states-of-america">aproximadamente
+                59% comparado con el 41% de Android</a>) hemos aplicado un factor de corrección ligeramente
+                menor de 1,4×.</p>
+
+                <p>Estos multiplicadores se basan en las estadísticas más recientes de sistemas operativos móviles
+                para 2024-2025, tomadas de fuentes como StatCounter y Backlinko. Al usar datos actualizados y
+                específicos por región, nuestro objetivo ha sido reflejar las distribuciones de usuarios de la
+                forma más precisa posible.</p>
+
+                <h3 id="calculating-adoption-rate">6. Cálculo de la tasa de adopción</h3>
+
+                <p>Para estimar cuántos visitantes de museos han descargado la aplicación, hemos seguido en cada
+                caso un proceso sencillo de tres pasos:</p>
+
+                <ol>
+                <li>Multiplicamos las descargas anuales en Android por el factor de corrección para incluir
+                también a los usuarios de iOS.
+                </li>
+                <li>Dividimos luego el número total estimado de descargas entre el número anual de visitantes
+                del museo.
+                </li>
+                <li>Finalmente, convertimos el resultado en un porcentaje.</li>
+                </ol>
+
+                <p>Al aplicar este método a las 175 aplicaciones de nuestro conjunto de datos, obtuvimos una tasa
+                media de adopción de solo el 2,47%. En otras palabras, <b>de media, poco más del 2% de los
+                visitantes descargan la app de audioguía de un museo.</b></p>
+
+                <figure class="nb-article__figure">
+                <img src="../../assets/img/blog/app-adoption-per-country.webp" width="1000" height="500" alt="Blog de Nubart - tasa de adopción de apps de audioguías nativas por país" loading="lazy" decoding="async">
+                <figcaption>Adopción de apps de audioguías para museos basada en los principales países de nuestra muestra</figcaption>
+                </figure>
+
+                <h2 id="exception-barberini">La excepción que confirma la regla</h2>
+
+                <p>Entre todas las aplicaciones que hemos revisado, destacó un caso atípico: <a class="nb-link"
+                href="https://www.museum-barberini.de/en/">el Museo Barberini en Potsdam</a>, cuya app
+                alcanzó con nuestro procedimiento una impresionante tasa de adopción del 20,76%, a casi 6 puntos porcentuales de distancia de la segunda más descargada en nuestro análisis, la de <a class="nb-link"
+                href="https://franklloydwright.org/taliesin-west/">Taliesin West en Arizona</a> Pero esta excepción, lejos de poner en
+                cuestión nuestros hallazgos, en realidad destaca el ingente esfuerzo y dinero que se requiere
+                para hacer que una aplicación de museo realmente tenga éxito.</p>
+
+                <p>Apoyada nada menos que por el cofundador de SAP, Hasso Plattner, <a class="nb-link"
+                href="https://play.google.com/store/apps/details?id=com.barberini.museum.barberinidigital&hl=en&gl=US">la
+                aplicación Barberini</a> disfrutó de un acceso a recursos técnicos prácticamente ilimitados. El
+                resultado es mucho más que una simple aplicación: es todo un ecosistema digital. Su diseño ha
+                sido galardonado, dispone de integración de ticketing, de navegación interior avanzada via
+                beacons, de paisajes sonoros generados por IA, y de una robusta infraestructura de doble servidor.
+                </p>
+
+                <p>Y aun así, incluso esta aplicación parece haber llegado solamente a un visitante de cada cinco.</p>
+
+                <p>Para la mayoría de museos que trabajan con presupuestos mucho más modestos y personal técnico
+                limitado, la tasa de adopción del 20,76% del Barberini no es una meta realista, sino un techo. Y
+                solo refuerza la conclusión principal: es difícil persuadir a los visitantes de los
+                museos que descarguen y utilicen una app nativa de audioguía, incluso bajo las mejores condiciones imaginables.</p>
+
+                <h2 id="conclusion">Conclusión</h2>
+
+                <p>Aunque posiblemente éste sea el análisis sobre la adopción de aplicaciones de museos más completo
+                realizado hasta la fecha, no está exento de limitaciones. Nuestra muestra se enfoca
+                principalmente en instituciones de Europa Occidental y Estados Unidos. También hemos tenido que
+                excluir las numerosas aplicaciones integradas en las que la atribución por museo no ha sido
+                posible, y no hemos podido medir el uso real más allá de las descargas iniciales. Aún así, con
+                una muestra representativa de 175 instituciones, el patrón consistente que hemos observado
+                probablemente refleje la realidad más amplia de este sector.</p>
+
+                <p>Para unas instituciones arraigadas en el acceso público y la educación, una tasa de adopción del
+                2,47% no es solo decepcionante, sino que apunta a una muy mala asignación de recursos,
+                generalmente públicos. </p>
+
+                <p>El camino a seguir posiblement eno consista en desarrollar mejores aplicaciones, sino en entender
+                mejor el comportamiento de los visitantes. Los museos son expertos en la eliminación de
+                obstáculos para el acercamiento a las experiencias culturales. Pero en el ámbito digital, muchos
+                han puesto sin querer un obstáculo importante en el camino a la cultura: requerir una descarga.
+                Las instituciones con mentalidad digital están dándose cuenta de que a veces, la mejor
+                aplicación digital es la que no necesita ninguna app.</p>
+
+                <p>Planeamos actualizar este análisis regularmente a medida que crezca nuestro conjunto de datos, y
+                damos la bienvenida a profesionales de museos para que contribuyan con sus propios casos o
+                perspectivas.</p>
+
+                <p>
+                Esperamos que este artículo te haya resultado útil. <a class="nb-link"
+                href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a
+                nuestro</a> boletín para no perderte ninguna de nuestras publicaciones.
+            </div>
+        </div>
+    </article>
+    <section class="nb-section nb-section--tint" aria-labelledby="nb-article-related">
+        <div class="nb-wrap">
+            <h2 class="nb-title" id="nb-article-related">También te puede interesar</h2>
+            <div class="nb-grid nb-grid--two nb-article__related">
+                <article class="nb-card nb-card--media">
+                    <img src="../../assets/img/blog/cover-pwa-museum.webp" width="1000" height="500" alt="Nubart - Guía para implementar una audio guía PWA o web app en tu museo" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="implementacion-pwa-audioguia-museo.html">Guía para implementar una PWA como Audioguía en un museo</a></h3>
+                        <p>¿Está pensando en implementar una web-app como audioguía para su museo? Aquí tiene una guía con toda la información necesaria: CMS, modelos de negocio, y más.</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img src="../../assets/img/blog/cover-qr-codes-in-museum.webp" width="1000" height="500" alt="Cómo mejorar la experiencia de los visitantes con códigos QR en tu museo" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <h3 class="nb-card__title"><a class="nb-link stretched-link" href="../blog/codigos-qr-en-museos-trucos-y-guia.html">Cómo mejorar la experiencia de los visitantes con códigos QR en tu museo</a></h3>
+                        <p>Tras la pandemia de Covid, los códigos QR se han vuelto más populares que nunca. Aprovéchalos al máximo en tu museo.</p>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlín<br>
-
-                            <strong>E-mail:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i
-                                    class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nub_art" class="twitter" target="_blank"><i
-                                    class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i
-                                    class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nub_art" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Enlaces útiles</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contacto.html">Contacto</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../aviso-legal.html" rel="nofollow">Aviso
-                            legal</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="../condiciones-generales-servicio.html" rel="nofollow">Condiciones generales de
-                                servicio</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../politica-privacidad.html" rel="nofollow">Política
-                            de privacidad</a>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencias de
-                            cookies</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a
-                                nuestro boletín de noticias</a>
-                        </li>
-
-                    </ul>
-                </div>
-
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Enlaces útiles</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../es/contacto.html">Contacto</a></li>
+                    <li><a href="../../es/aviso-legal.html" rel="nofollow">Aviso legal</a></li>
+                    <li><a href="../audioguias/condiciones-generales-servicio.html" rel="nofollow">Condiciones generales de Nubart GUIDE</a></li>
+                    <li><a href="../../es/politica-privacidad.html" rel="nofollow">Política de privacidad</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencias de cookies</button></li>
+                    <li><a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a nuestro boletín de noticias</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Todos los derechos reservados</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="Volver arriba" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Todos los derechos reservados
-        </div>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=18" defer></script>
 
-    </div>
-</footer><!-- End Footer -->
-
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
-
-<!-- Hubspot Analytics scripts with proper async loading -->
-<script type="text/plain" data-category="analytics" id="hs-script-loader" async
-        src="//js.hs-scripts.com/2430134.js"></script>
-
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener("DOMContentLoaded", function () {
-        ZohoLightbox.init("https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=es");
-    });
-</script>
+<!-- HubSpot analytics -->
+<script type="text/plain" data-category="analytics" id="hs-script-loader" async src="//js.hs-scripts.com/2430134.js"></script>
 </body>
 </html>
-

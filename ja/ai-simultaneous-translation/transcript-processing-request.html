@@ -10,43 +10,31 @@
   <!-- Icons -->
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
-  <!-- CSS -->
-  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-  <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-
-  <style>
-    /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-    @media print {
-      @page { size: A4 portrait; margin: 2cm; }
-      /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-         while keeping each individual item from being split mid-line. */
-      .content-area ol { page-break-inside: auto; }
-      .content-area ol li { page-break-inside: avoid; }
-    }
-  </style>
+  <link href="../../assets/css/nubart.css?v=17" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
-        🖨️ 文書を印刷
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        文書を印刷
       </button>
-      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
+      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
     </div>
 
     <h1>イベント後テキスト文書作成承認書</h1>
-    <p><strong>サービス：</strong>Nubart TRANSLATE</p>
-    <p><strong>文書バージョン：</strong>1.1 &mdash; 2026年11月</p>
+    <div class="nb-document__meta">
+      <p><strong>サービス：</strong>Nubart TRANSLATE</p>
+      <p><strong>文書バージョン：</strong>1.1 – 2026年11月</p>
+    </div>
 
-    <div class="alert alert-warning my-4">
+    <div class="nb-document__notice">
       <p><strong>署名前に本文書をよくお読みください。</strong>本承認書は、データ管理者としての顧客からデータ受託者としてのNubartへの特定の指示を記録するものであり、既存のデータ処理契約（DPA）の標準範囲外の追加処理活動を可能にします。署名することで、顧客は、本書に定めるすべての条件を承諾する権限を有することを確認します。</p>
-      <p class="mb-0">文字起こしを継続的に必要とする、アーカイブ、またはイベント後の文書化が必要なワークフローをお持ちのお客様は、永続的なコンテンツ保持と文書作成に特化した専用の文字起こしプラットフォームをご検討ください。</p>
+      <p>文字起こしを継続的に必要とする、アーカイブ、またはイベント後の文書化が必要なワークフローをお持ちのお客様は、永続的なコンテンツ保持と文書作成に特化した専用の文字起こしプラットフォームをご検討ください。</p>
     </div>
 
     <h2>1. 背景</h2>
@@ -61,18 +49,18 @@
 
     <h2>2. イベント詳細</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--event">
       <p><strong>顧客（データ管理者）：</strong>_________________________________</p>
       <p><strong>イベント日付：</strong>_________________________________</p>
       <p><strong>ソース言語：</strong>_________________________________</p>
-      <p class="mb-0"><strong>イベント後テキスト文書の対象言語：</strong>_________________________________</p>
+      <p><strong>イベント後テキスト文書の対象言語：</strong>_________________________________</p>
     </div>
 
     <h2>3. 顧客の承認事項</h2>
 
-    <p>本承認書に署名することで、顧客はデータ管理者として、以下の各事項を確認します：</p>
+    <p class="nb-document__section-lead">本承認書に署名することで、顧客はデータ管理者として、以下の各事項を確認します：</p>
 
-    <div class="bg-light p-4 my-3">
+    <div class="nb-document__panel nb-document__panel--acknowledgements">
       <ol>
         <li><strong>明示的な要求と法的根拠。</strong>顧客は、第2条で特定されたイベントについてNubartがイベント後テキスト文書を作成することを明示的に要求します。顧客は、この要求が文書化された指示であること、および顧客に適用されるデータ保護法に基づき、この処理について有効な法的根拠を有することを確認します。</li>
 
@@ -86,7 +74,7 @@
 
         <li><strong>テストセッションのコンテンツ。</strong>顧客は、イベントの生データにはイベントの前後に実施された技術テストセッションのコンテンツが含まれる場合があることを認識します。Nubartは識別可能なテストコンテンツを除外するために合理的な努力を行います。</li>
 
-        <li><strong>責任。</strong>イベント後テキスト文書に関連するNubartの責任は、<a href="terms-and-conditions.html#section-9">利用規約第9条</a>に従います。顧客は、イベント後テキスト文書を利用する目的について責任を負います。</li>
+        <li><strong>責任。</strong>イベント後テキスト文書に関連するNubartの責任は、<a class="nb-link" href="terms-and-conditions.html#section-9">利用規約第9条</a>に従います。顧客は、イベント後テキスト文書を利用する目的について責任を負います。</li>
 
         <li><strong>指示を与える権限。</strong>顧客は、本承認書の枠組みの中でNubartに指示を与える正当な権限を有しています。</li>
 
@@ -105,10 +93,10 @@
 
     <h2>5. 署名</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--signature">
       <p>以下に署名することで、顧客は本承認書を全文読み理解したこと、データ管理者として第3条のすべての承認事項を受諾すること、およびNubartにこの指示を与える権限を有することを確認します。</p>
 
-      <div class="my-4">
+      <div class="nb-document__signature-lines">
         <p><strong>顧客（データ管理者）を代表して：</strong></p>
         <p>氏名：_________________________________</p>
         <p>役職：_________________________________</p>
@@ -117,31 +105,26 @@
         <p>署名：_________________________________</p>
       </div>
 
-      <div class="bg-white p-3 mt-4 rounded">
-        <h3 class="mt-0">記入済みフォームの送付先：</h3>
-        <ul class="mb-0">
+      <div class="nb-document__panel nb-document__panel--submission">
+        <h3>記入済みフォームの送付先：</h3>
+        <ul>
           <li>Nubart GmbH（スペイン、イタリア、ポルトガル、ブラジル、ラテンアメリカ以外の地域のお客様）：<strong>info@nubart.eu</strong></li>
           <li>Digital Tangible SL（スペイン、イタリア、ポルトガル、ブラジル、ラテンアメリカのお客様）：<strong>info@digitaltangible.com</strong></li>
         </ul>
       </div>
     </div>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart TRANSLATE &mdash; イベント後テキスト文書作成承認書 v1.1<br>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – イベント後テキスト文書作成承認書 v1.1<br>
       Nubart GmbH、ベルリン、ドイツ &nbsp;|&nbsp; Digital Tangible SL、バルセロナ、スペイン<br>
       本文書は顧客とNubart間の契約上の枠組みの一部を構成し、両当事者が保管する必要があります。</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-  <a href="./" style="color: #00a7b5; text-decoration: none;">
-    ← Nubart TRANSLATEに戻る
-  </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← Nubart TRANSLATEに戻る</a>
 </div>
 
 </body>

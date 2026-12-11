@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <!-- PL reviewed with ChatGPT on August 2026 -->
 <html lang="pl">
@@ -12,43 +11,31 @@
     <!-- Icons -->
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
-    <!-- CSS -->
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-
-    <style>
-        /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-        @media print {
-          @page { size: A4 portrait; margin: 2cm; }
-          /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-             while keeping each individual item from being split mid-line. */
-          .content-area ol { page-break-inside: auto; }
-          .content-area ol li { page-break-inside: avoid; }
-        }
-    </style>
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet"/>
+    <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-    <div class="row justify-content-center">
-        <div class="col-lg-8">
-            <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-                <div class="d-flex justify-content-between align-items-start mb-4">
-                    <button onclick="window.print()" class="btn btn-primary no-print">
-                        🖨️ Wydrukuj ten dokument
-                    </button>
-                    <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
-                </div>
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        Wydrukuj ten dokument
+      </button>
+      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
+    </div>
 
-                <h1>UPOWAŻNIENIE DO SPORZĄDZENIA DOKUMENTU PO WYDARZENIU</h1>
-                <p><strong>Usługa:</strong> Nubart TRANSLATE</p>
-                <p><strong>Wersja dokumentu:</strong> 1.1 &mdash; listopad 2026</p>
+<h1>UPOWAŻNIENIE DO SPORZĄDZENIA DOKUMENTU PO WYDARZENIU</h1>
+    <div class="nb-document__meta">
+      <p><strong>Usługa:</strong> Nubart TRANSLATE</p>
+      <p><strong>Wersja dokumentu:</strong> 1.1 – listopad 2026</p>
+    </div>
 
-                <div class="alert alert-warning my-4">
+                <div class="nb-document__notice">
                     <p><strong>Prosimy o uważne zapoznanie się z niniejszym dokumentem przed złożeniem podpisu.</strong> Niniejsze Upoważnienie stanowi udokumentowane polecenie wydane przez Klienta jako administratora danych firmie Nubart jako podmiotowi przetwarzającemu i upoważnia do wykonania dodatkowych czynności przetwarzania wykraczających poza standardowy zakres obowiązującej Umowy Powierzenia Przetwarzania Danych (DPA). Podpisując poniżej, Klient potwierdza, że jest upoważniony do zaakceptowania wszystkich warunków określonych w niniejszym dokumencie.</p>
-                    <p class="mb-0">Klienci, których procesy robocze wymagają regularnego tworzenia transkrypcji, archiwizacji lub dokumentacji po wydarzeniu, powinni rozważyć dedykowane platformy transkrypcyjne zaprojektowane specjalnie do trwałego przechowywania treści i tworzenia dokumentów.</p>
+                    <p>Klienci, których procesy robocze wymagają regularnego tworzenia transkrypcji, archiwizacji lub dokumentacji po wydarzeniu, powinni rozważyć dedykowane platformy transkrypcyjne zaprojektowane specjalnie do trwałego przechowywania treści i tworzenia dokumentów.</p>
                 </div>
 
                 <h2>1. TŁO</h2>
@@ -63,7 +50,7 @@
 
                 <h2>2. SZCZEGÓŁY WYDARZENIA</h2>
 
-                <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+                <div class="nb-document__panel nb-document__panel--event">
                     <p><strong>Klient (administrator danych):</strong> _________________________________</p>
                     <p><strong>Data(y) wydarzenia:</strong> _________________________________</p>
                     <p><strong>Język(i) źródłowy(e):</strong> _________________________________</p>
@@ -72,9 +59,9 @@
 
                 <h2>3. OŚWIADCZENIA KLIENTA</h2>
 
-                <p>Podpisując niniejsze Upoważnienie, Klient jako administrator danych potwierdza następujące oświadczenia:</p>
+                <p class="nb-document__section-lead">Podpisując niniejsze Upoważnienie, Klient jako administrator danych potwierdza następujące oświadczenia:</p>
 
-                <div class="bg-light p-4 my-3">
+                <div class="nb-document__panel nb-document__panel--acknowledgements">
                     <ol>
                         <li>
                             <strong>Wyraźny wniosek i podstawa prawna.</strong> Klient wyraźnie zwraca się do Nubart o sporządzenie Dokumentu po Wydarzeniu dla wydarzenia wskazanego w Sekcji 2. Klient potwierdza, że niniejszy wniosek stanowi udokumentowane polecenie oraz że posiada ważną podstawę prawną dla tego przetwarzania na gruncie przepisów o ochronie danych, które go dotyczą.
@@ -101,7 +88,7 @@
                         </li>
 
                         <li>
-                            <strong>Odpowiedzialność.</strong> Odpowiedzialność Nubart w związku z Dokumentem po Wydarzeniu reguluje <a href="regulamin.html#section-9">sekcja 9 Regulaminu</a>. Klient odpowiada za cele, w jakich wykorzystuje Dokument po Wydarzeniu.
+                            <strong>Odpowiedzialność.</strong> Odpowiedzialność Nubart w związku z Dokumentem po Wydarzeniu reguluje <a class="nb-link" href="regulamin.html#section-9">sekcja 9 Regulaminu</a>. Klient odpowiada za cele, w jakich wykorzystuje Dokument po Wydarzeniu.
                         </li>
 
                         <li>
@@ -125,10 +112,10 @@
 
                 <h2>5. PODPIS</h2>
 
-                <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+                <div class="nb-document__panel nb-document__panel--signature">
                     <p>Podpisując poniżej, Klient potwierdza, że przeczytał niniejsze Upoważnienie i w pełni je zrozumiał, że jako administrator danych akceptuje wszystkie oświadczenia zawarte w Sekcji 3 oraz że jest uprawniony do wydania niniejszej instrukcji firmie Nubart.</p>
 
-                    <div class="my-4">
+                    <div class="nb-document__signature-lines">
                         <p><strong>W imieniu Klienta (administratora danych):</strong></p>
                         <p>Imię i nazwisko: _________________________________</p>
                         <p>Stanowisko: _________________________________</p>
@@ -137,33 +124,27 @@
                         <p>Podpis: _________________________________</p>
                     </div>
 
-                    <div class="bg-white p-3 mt-4 rounded">
-                        <h3 class="mt-0">Wypełniony formularz należy przesłać na adres:</h3>
-                        <ul class="mb-0">
+                    <div class="nb-document__panel nb-document__panel--submission">
+                        <h3>Wypełniony formularz należy przesłać na adres:</h3>
+                        <ul>
                             <li>Nubart GmbH (klienci spoza Hiszpanii, Włoch, Portugalii, Brazylii i Ameryki Łacińskiej): <strong>info@nubart.eu</strong></li>
                             <li>Digital Tangible SL (klienci z Hiszpanii, Włoch, Portugalii, Brazylii i Ameryki Łacińskiej): <strong>info@digitaltangible.com</strong></li>
                         </ul>
                     </div>
                 </div>
 
-                <footer class="mt-5 pt-3 border-top text-center text-muted small">
-                    <p>Nubart TRANSLATE &mdash; Upoważnienie do sporządzenia Dokumentu po Wydarzeniu v1.1<br>
-                        Nubart GmbH, Berlin, Niemcy &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Hiszpania<br>
-                        Niniejszy dokument stanowi integralną część uzgodnień umownych pomiędzy Klientem a Nubart i powinien być przechowywany przez obie strony.</p>
-                </footer>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – Upoważnienie do sporządzenia Dokumentu po Wydarzeniu v1.1<br>
+      Nubart GmbH, Berlin, Niemcy &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Hiszpania<br>
+      Niniejszy dokument stanowi integralną część uzgodnień umownych pomiędzy Klientem a Nubart i powinien być przechowywany przez obie strony.</p>
+    </footer>
 
-            </div>
-        </div>
-    </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-    <a href="./" style="color: #00a7b5; text-decoration: none;">
-        ← Powrót do Nubart TRANSLATE
-    </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← Powrót do Nubart TRANSLATE</a>
 </div>
 
 </body>
 </html>
-```

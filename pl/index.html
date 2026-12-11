@@ -37,7 +37,12 @@
                     "de",
                     "es",
                     "fr",
-                    "it"
+                    "it",
+                    "nl",
+                    "pl",
+                    "ja",
+                    "bg",
+                    "pt-br"
                 ]
             },
             "location": [
@@ -310,9 +315,9 @@
     "url": "https://www.nubart.eu/pl/",
     "inLanguage": "pl",
     "publisher": {
-        "@id": "https://www.nubart.eu/#organization"
+        "@id": "https://www.nubart.eu/pl/#organization"
     },
-    "dateModified": "2026-09-24"
+    "dateModified": "2026-12-11"
 }
 </script>
 
@@ -322,7 +327,7 @@
     
     <script type="application/ld+json">
         {
-            "@context": "http://schema.org",
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {
@@ -338,7 +343,7 @@
     <!-- End Structured data -->
 
     <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
+    <script type="text/plain" data-category="analytics">(function (w, d, s, l, i) {
         w[l] = w[l] || [];
         w[l].push({
             'gtm.start':
@@ -406,14 +411,14 @@
 
     <!-- OpenGraph for LinkedIn -->
 
-    <meta property="og:title" content="Nubart | Najbardziej innowacyjny system prowadzenia audio" />
+    <meta property="og:title" content="Nubart – Wielojęzyczne rozwiązania audio z wykorzystaniem kodów QR" />
     <meta property="og:image" content="https://www.nubart.eu/assets/img/tw-card/tw-card-main-page-en.webp" />
     <meta property="og:description" content="Udostępniaj wielojęzyczne treści audio na smartfonach za pomocą kodów QR. Audioprzewodniki, systemy oprowadzania grup, tłumaczenie na żywo i zsynchronizowany dźwięk – bez konieczności instalowania aplikacji." />
 
     <meta property="og:author" content="Nubart International" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.nubart.eu/" />
+    <meta property="og:url" content="https://www.nubart.eu/pl/" />
 
     <!-- Icons -->
     <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
@@ -423,19 +428,13 @@
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet" />
     <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet" />
 
-
-    <!-- Lazy-load JS -->
-    <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
 
     <!-- Template Main CSS File -->
     <link href="../assets/css/style.css" rel="stylesheet" />
 
     <link href="../assets/css/custom.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css" />
 
 
     <!-- =======================================================
@@ -444,338 +443,186 @@
     * Author: BootstrapMade.com
     * License: https://bootstrapmade.com/license/
     ======================================================== -->
+    <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../assets/css/nubart-home.css?v=3" rel="stylesheet">
 </head>
 
-<body>
+<body class="nb-theme nb-chrome nb-home">
 
-
-
-<!-- ======= Header ======= -->
-<header id="header" class="fixed-top header">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo"> <img src="../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid" /> </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>Produkty</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="audioprzewodnik/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Samodzielne wycieczki audio oparte na kodach QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="tour-guide-system/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">System przewodników turystycznych z tłumaczeniem na żywo przez sztuczną inteligencję</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="tlumaczenie-symultaniczne-ai/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Tłumaczenie symultaniczne AI w czasie rzeczywistym podczas wydarzeń</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                    </ul>
+<a class="nb-button nb-skip" href="#main">Przejdź do głównej treści</a>
+<span id="top"></span>
+<span class="nb-scroll-marker" aria-hidden="true"></span>
+<!-- nubart:header:start -->
+<header class="nb-site-header">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../pl/" class="nb-site-header__brand" aria-current="page"><img src="../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – strona główna"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menu główne" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Nawigacja główna">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkty <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../pl/audioprzewodnik/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Samodzielne wycieczki audio oparte na kodach QR (PWA)</small></span></a></li>
+                            <li><a href="../pl/tour-guide-system/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>System przewodników turystycznych z tłumaczeniem na żywo przez sztuczną inteligencję</small></span></a></li>
+                            <li><a href="../pl/tlumaczenie-symultaniczne-ai/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Tłumaczenie symultaniczne AI w czasie rzeczywistym podczas wydarzeń</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="nav-link scrollto" href="blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="o-nas.html">O nas</a></li>
-                        <li><a href="kontakt.html">Kontakt Nubart</a></li>
-                    </ul>
+                <li><a href="../pl/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../pl/o-nas.html">O nas</a></li>
+                            <li><a href="../pl/kontakt.html">Kontakt</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login"> <i class="bi bi-person-circle"></i>&nbsp; Login </a>        </li>
-                
-                <li class="dropdown">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="/">English</a></li>
-                        <li><a href="../es/">Español</a></li>
-                        <li><a href="../de/">Deutsch</a></li>
-                        <li><a href="../fr/">Français</a></li>
-                        <li><a href="../pt-br/">Português</a></li>
-                        <li><a href="../nl/">Nederlands</a></li>
-                        <li><a href="../it/">Italiano</a></li>
-                        <li><a href="../bg/">български</a></li>
-                        <li><a href="../he/">עִברִית</a></li>
-                        <li><a href="../ja/">日本語</a></li>
-                    </ul>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Języki</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../">English</a></li>
+                            <li><a href="../es/">Español</a></li>
+                            <li><a href="../de/">Deutsch</a></li>
+                            <li><a href="../fr/">Français</a></li>
+                            <li><a href="../pt-br/">Português</a></li>
+                            <li><a href="../nl/">Nederlands</a></li>
+                            <li><a href="../it/">Italiano</a></li>
+                            <li><a href="../bg/">български</a></li>
+                            <li><a href="../he/">עִברִית</a></li>
+                            <li><a href="../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
+<!-- nubart:mobile-items:start -->
+<!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
-
-
-
-
-<!-- ======= About Boxes Section ======= -->
-
-<main><!-- #main -->
-<section id="hero" style='background-image: url("../assets/img/bg/bg-mainpage.webp");'>
-    <div class="hero-container" data-aos="fade-up" data-aos-delay="150">
-        <div style="height: 100%; margin-top: 200px;">
-            
-            
-            <!--Insert code (for old cards) -->
-            <div class="well d-lg-none" style="color:#ffffff; background: transparent; margin-bottom:40px;">
-                <form action="https://www.nub.art/external" method="GET" target="_blank" rel="noindex,nofollow">
-                    <p>Kod karty można wprowadzić tutaj:</p>
-                    <input type="text" name="token" autocomplete="off" autocapitalize="off" placeholder=" Code" maxlength="100" style="background: transparent; color: white;" autofocus="autofocus" />
-                    <button class="btn btn-warning btn-sm" type="submit"><strong>OK</strong></button>
-                </form>
-            
-            
+</header>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <section class="nb-hero nb-hero--split nb-photo nb-section--dark" aria-labelledby="nb-home-title">
+        <picture>
+            <img class="nb-photo__media nb-hero__image" src="../assets/img/bg/bg-mainpage.webp" width="2688" height="1536" alt="" fetchpriority="high">
+        </picture>
+        <div class="nb-wrap nb-hero__content">
+            <div class="nb-hero__copy">
+                <h1 class="nb-title nb-title--display" id="nb-home-title">Wielojęzyczne audio za pomocą kodów QR</h1>
+                <h2 class="nb-lede">Dotrzyj do międzynarodowych odbiorców w ich własnym języku – bez aplikacji</h2>
             </div>
-            <!--End of insert code (for old cards) -->
-            
-            
-            <div>
-                <h1 style="color: white">Wielojęzyczne audio za pomocą kodów QR</h1>
-                <h2 style="color: white">Dotrzyj do międzynarodowych odbiorców w ich własnym języku – bez aplikacji</h2>
-
-
-
-                <div class="row">
-                    <div class="col-12 col-lg-6 mx-auto"> <!-- Adjust column width as needed -->
-                        <img src="../assets/img/hero-image-guide.webp" class="img-fluid lazyload" alt="Nubart - Monetizable and Innovative Web-Apps and PWAs for Audio Guiding from the Market Leader" />
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-</section>
-
-
-    <!-- ======= Positioning Statement ======= -->
-    <section class="positioning-band">
-        <div class="container text-center">
-            <p class="mb-0" style="font-size: 18px;">Nubart tworzy wielojęzyczne doświadczenia oparte na przeglądarce dla muzeów, wydarzeń, wycieczek i atrakcji turystycznych. Sześć produktów. Jedna zasada: zeskanuj kod QR, a doświadczenie się rozpoczyna — w dowolnym języku, na dowolnym telefonie, natychmiast.</p>
+            <figure class="nb-hero__product">
+                <img src="../assets/img/hero-image-guide.webp" width="1500" height="1000" loading="lazy" decoding="async"
+                     alt="Nubart – audioprzewodnik w aplikacji webowej PWA otwierany na smartfonie">
+            </figure>
         </div>
     </section>
-    <!-- End Positioning Statement -->
-    <!-- ======= About Boxes Section ======= -->
-    <section id="products" class="about-boxes">
-        <div class="container" data-aos="fade-up">
-            
-            
-            <div class="section-title">
-                <h2>Proszę sprawdzić produkty i usługi firmy Nubart</h2>
-                <p>Produkty i usługi</p>
-            </div>
-            <div class="row">
-                <div class="col-lg-6 align-items-stretch" data-aos="fade-up" data-aos-delay="50">
-                    <div class="card mb-3">
-                        <img data-src="../assets/img/index/index-about-guide-bg.webp" class="card-img-top img-fluid lazyload" alt="..." />
-                        <div class="card-icon">
-                            <a href="audioprzewodnik/"> <i class="bi bi-headphones"></i></a>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="audioprzewodnik/">NUBART GUIDE</a></h5>
-                            <p class="card-text text-center  fs-5"><a href="audioprzewodnik/">Audioprzewodnik dla odwiedzających</a></p>
-                            <p class="card-text text-center">Odkryj naszą innowacyjną aplikację internetową z cyfrowym audioprzewodnikiem, dostępną za pośrednictwem kodów QR. <br>Wartość handlowa. Wysoki wskaźnik wykorzystania. Intuicyjny przewodnik i ankieta zwrotna dla odwiedzających.                </p>
-                        </div>
-                    </div>
-                </div>
 
-
-                <div class="col-lg-6 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="50">
-                    <div class="card mb-3">
-                        <img data-src="../assets/img/translate/index-about-translate.webp" width="417" height="278" class="card-img-top img-fluid lazyload" alt="Nubart TRANSLATE - Tłumaczenie symultaniczne AI dla wydarzeń" />
-                        <div class="card-icon">
-                            <a href="tlumaczenie-symultaniczne-ai/"> <i class="bi bi-translate"></i></a>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="tlumaczenie-symultaniczne-ai/">NUBART TRANSLATE</a></h5>
-                            <p class="card-text text-center fs-5"><a href="tlumaczenie-symultaniczne-ai/">Tłumaczenie symultaniczne AI dla wydarzeń</a></p>
-                            <p class="card-text text-center">Tłumaczenie w czasie rzeczywistym dla wielojęzycznej publiczności na wydarzeniach, wystarczy zeskanować kod QR. Zawsze audio i tekst. Obsługuje do 35+ języków.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            
-            <div class="row">
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card">
-                        <img data-src="../assets/img/index/about-nubart-live.webp" width="417" height="278" class="card-img-top img-fluid lazyload" alt="Nubart Live - System oprowadzania grupowego, bez urządzeń, bez aplikacji" />
-                        <div class="card-icon">
-                            <a href="tour-guide-system/"> <i class="bi bi-headset"></i></a>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="tour-guide-system/">Nubart Live</a></h5>
-                            
-                            
-                            
-                            
-                            <p class="card-text text-center  fs-5"><a href="tour-guide-system/">System przewodników dla grup</a></p>
-                            <p class="card-text text-center">Zamień swój smartfon w niedrogi i intuicyjny system przewodnika turystycznego             </p>
-                        </div>
-                    </div>
-                </div>
-                
-                
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="50">
-                    <div class="card">
-                        <img data-src="../assets/img/index/about-game-sm.webp" width="417" height="278" class="card-img-top img-fluid lazyload" alt="Nubart - Gra z widgetem geolokalizacyjnym i quizem dla twojego audioprzewodnika" />
-                        <div class="card-icon">
-                            <a href="../audio-guides/ar-game-quiz.html"> <i class="bi bi-controller"></i></a>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="../audio-guides/ar-game-quiz.html">Nubart Game</a></h5>
-                            <p class="card-text text-center  fs-5"><a href="../audio-guides/ar-game-quiz.html">Gry w audioprzewodniku</a></p>
-                            <p class="card-text text-center">Mogą Państwo wzbogacić swój przewodnik Nubart o interaktywne widżety geolokalizacyjne lub quizy.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="50">
-                    <div class="card">
-                        <img data-src="../assets/img/index/about-nubart-sync.webp" width="417" height="278" class="card-img-top img-fluid lazyload" alt="Add multilingual synchronized audio to your public videos via a QR code." />
-                        <div class="card-icon">
-                            <a href="https://www.nubart.eu/sync/"> <i class="bi bi-person-video3"></i></a>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title"><a href="https://www.nubart.eu/sync/">Nubart SYNC</a></h5>
-                            <p class="card-text text-center fs-5"><a href="https://www.nubart.eu/sync/">Filmy zsynchronizowane z przesyłanymi strumieniowo dźwiękami</a></p>
-                            <p class="card-text text-center">Dodawanie wielu języków lub opisów audio do filmów z idealną synchronizacją ust za pomocą kodu QR.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        
-        
+    <!-- Positioning statement -->
+    <section class="nb-section nb-section--tint" aria-label="Nubart">
+        <div class="nb-wrap nb-wrap--narrow">
+            <p class="nb-lede mb-0 text-center" style="font-size: 18px;">Nubart tworzy wielojęzyczne doświadczenia oparte na przeglądarce dla muzeów, wydarzeń, wycieczek i atrakcji turystycznych. Sześć produktów. Jedna zasada: zeskanuj kod QR, a doświadczenie się rozpoczyna — w dowolnym języku, na dowolnym telefonie, natychmiast.</p>
         </div>
-    </section><!-- End About Boxes Section -->
+    </section>
 
-
-
-
-</main><!-- End #main -->
-
-
-
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-                
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-                            
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3"><a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-                        
+    <section id="products" class="nb-section" aria-labelledby="nb-home-products-title">
+        <div class="nb-wrap">
+            <div class="nb-section-intro">
+                <h2 class="nb-title" id="nb-home-products-title">Proszę sprawdzić produkty i usługi firmy Nubart</h2>
+                <p class="nb-lede">Produkty i usługi</p>
+            </div>
+            <div class="nb-grid nb-grid--three">
+                <article class="nb-card nb-card--media">
+                    <img src="../assets/img/index/index-about-guide-bg.webp" width="840" height="480" alt="" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headphones"/></svg></span>
+                            <h3 class="nb-card__title mb-0"><a class="nb-link stretched-link" href="audioprzewodnik/">Nubart GUIDE</a></h3>
                         </div>
+                        <p class="nb-home-product-role"><strong>Audioprzewodnik dla odwiedzających</strong></p>
+                        <p>Odkryj naszą innowacyjną aplikację internetową z cyfrowym audioprzewodnikiem, dostępną za pośrednictwem kodów QR. Wartość handlowa. Wysoki wskaźnik wykorzystania. Intuicyjny przewodnik i ankieta zwrotna dla odwiedzających.</p>
                     </div>
-                </div>
-                
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <h4>Przydatne linki</h4>
-                    <ul>
-                        
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/nota-prawna.html" rel="nofollow">Nota prawna
-                        </a></li>
-                        <!-- <li><i class="bi bi-chevron-right"></i> <a href="terms-conditions.html" rel="nofollow">Nubart's terms and conditions</a></li> -->
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/polityka-prywatnosci.html" rel="nofollow">Polityka prywatności</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencje dotyczące plików cookie</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1MTASE5HyTbyJ6hDnkGFg0Q1g33q" rel="nofollow">Zapisz się do naszego newslettera</a></li>
-                    </ul>
-                </div>
-            
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img src="../assets/img/translate/index-about-translate.webp" width="840" height="480" alt="Nubart TRANSLATE – Tłumaczenie symultaniczne AI dla wydarzeń" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg></span>
+                            <h3 class="nb-card__title mb-0"><a class="nb-link stretched-link" href="tlumaczenie-symultaniczne-ai/">Nubart TRANSLATE</a></h3>
+                        </div>
+                        <p class="nb-home-product-role"><strong>Tłumaczenie symultaniczne AI dla wydarzeń</strong></p>
+                        <p>Tłumaczenie w czasie rzeczywistym dla wielojęzycznej publiczności na wydarzeniach, wystarczy zeskanować kod QR. Zawsze audio i tekst. Obsługuje do 35+ języków.</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img src="../assets/img/index/about-nubart-live.webp" width="417" height="278" alt="Nubart LIVE – System oprowadzania grupowego, bez urządzeń, bez aplikacji" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headset"/></svg></span>
+                            <h3 class="nb-card__title mb-0"><a class="nb-link stretched-link" href="tour-guide-system/">Nubart LIVE</a></h3>
+                        </div>
+                        <p class="nb-home-product-role"><strong>System przewodników dla grup</strong></p>
+                        <p>Zamień swój smartfon w niedrogi i intuicyjny system przewodnika turystycznego</p>
+                    </div>
+                </article>
+                <article class="nb-card nb-card--media">
+                    <img src="../assets/img/index/about-game-sm.webp" width="417" height="278" alt="Nubart – Gra z widgetem geolokalizacyjnym i quizem dla twojego audioprzewodnika" loading="lazy" decoding="async">
+                    <div class="nb-card__media-body">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#controller"/></svg></span>
+                            <h3 class="nb-card__title mb-0"><a class="nb-link stretched-link" href="../audio-guides/ar-game-quiz.html">Nubart GAME</a></h3>
+                        </div>
+                        <p class="nb-home-product-role"><strong>Gry w audioprzewodniku</strong></p>
+                        <p>Mogą Państwo wzbogacić swój przewodnik Nubart o interaktywne widżety geolokalizacyjne lub quizy.</p>
+                    </div>
+                </article>
             </div>
         </div>
+    </section>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Przydatne linki</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../pl/kontakt.html">Kontakt</a></li>
+                    <li><a href="../pl/nota-prawna.html" rel="nofollow">Nota prawna</a></li>
+                    <li><a href="../pl/polityka-prywatnosci.html" rel="nofollow">Polityka prywatności</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencje dotyczące plików cookie</button></li>
+                    <li><a href="https://share.hsforms.com/1MTASE5HyTbyJ6hDnkGFg0Q1g33q" rel="nofollow">Zapisz się do naszego newslettera</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Wszelkie prawa zastrzeżone</p>
     </div>
-    
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Wszelkie prawa zastrzeżone
-        </div>
-    
-    </div>
-</footer><!-- End Footer -->
+    <a href="#top" class="nb-back-top" aria-label="Do góry" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-
-
-<!-- ================================================== -->
-<!-- Placed at the end of the document so the pages load faster -->
-
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
-
-<!-- Vendor JS Files -->
-<script src="../assets/vendor/aos/aos.js" defer></script>
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-
-<script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-<!-- MDB (hover image over image overlay)-->
-<script type="text/javascript" src="../assets/js/mdb.min.js"></script>
-
-<!-- Template Main JS File -->
-<script src="../assets/js/main-min.js" defer></script>
+<script src="../assets/js/nubart-chrome.js?v=19" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
 
-<!-- Load CSS files dynamically in the footer -->
-<script>
-    function loadCSS(url) {
-        var link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = url;
-        document.head.appendChild(link);
-    }
-
-    // Load non-critical CSS files asynchronously
-
-    loadCSS('../assets/vendor/bootstrap-icons/bootstrap-icons.min.css');
-    loadCSS('../assets/vendor/glightbox/css/glightbox.min.css');
-    loadCSS('../assets/vendor/swiper/swiper-bundle.min.css');
-</script>
-
-
 <script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
 </html>
-
-

@@ -32,6 +32,7 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
 }
 /* Reference pages share the contents rail without reserving an article opening row. */
 .nb-article__layout--reference { grid-template-areas: 'toc' 'prose'; }
+.nb-article__layout--single { grid-template-areas: 'opening' 'prose'; }
 .nb-article__section-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--nb-space-5); }
 .nb-article__service-title { display: flex; align-items: center; gap: var(--nb-space-4); }
 .nb-article__service-level { color: var(--nb-muted); font-size: .875em; font-weight: 400; }
@@ -54,6 +55,12 @@ html:has(> .nb-article-page) { scroll-behavior: auto; }
         grid-template-columns: minmax(0, 1fr) minmax(15rem, .38fr);
     }
     .nb-article__layout--reference { grid-template-areas: 'prose toc'; }
+    /* Articles without a contents rail keep one reading column instead of an empty right column. */
+    .nb-article__layout--single {
+        max-inline-size: 54rem;
+        grid-template-areas: 'opening' 'prose';
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 @media (min-width: 62rem) and (min-height: 46rem) {
     .nb-article__toc {

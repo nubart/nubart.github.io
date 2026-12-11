@@ -77,7 +77,7 @@
             "wordCount": 950,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -203,340 +203,211 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
     <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
-
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top" data-nb-form-close="Testformular schließen">
+<a class="nb-skip nb-button" href="#main">Zum Inhalt springen</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown primary-menu">
-                    <a href="#"><span>Produkte</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul style="text-align: left;">
-                        <li>
-                            <a href="../audioguides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">QR-basierte Multimedia-Audioguides (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../personenfuehrungsanlage-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Gruppenführungssystem mit KI-Übersetzung in Echtzeit</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audioguides/fuer-bootsfahrten-und-schiffstouren.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../simultan-uebersetzung-ki/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audioguides/ar-quiz-spiel.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interaktives AR-Spiel und Quiz für Audioguides</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="https://www.nubart.eu/de/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../de/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – Startseite"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Hauptmenü" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Hauptnavigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkte <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/audioguides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>QR-basierte Multimedia-Audioguides (PWA)</small></span></a></li>
+                            <li><a href="../../de/personenfuehrungsanlage-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Gruppenführungssystem mit KI-Übersetzung in Echtzeit</small></span></a></li>
+                            <li><a href="../../de/audioguides/fuer-bootsfahrten-und-schiffstouren.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</small></span></a></li>
+                            <li><a href="../../de/simultan-uebersetzung-ki/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</small></span></a></li>
+                            <li><a href="../../de/audioguides/ar-quiz-spiel.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interaktives AR-Spiel und Quiz für Audioguides</small></span></a></li>
+                            <li><a href="../../de/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../ueber-uns.html">Über uns</a></li>
-                        <li><a href="../kontakt.html">Kontakt zu Nubart</a></li>
-                    </ul>
+                <li><a href="../../de/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/ueber-uns.html">Über uns</a></li>
+                            <li><a href="../../de/kontakt.html">Kontakt zu Nubart</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Sprachen</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="/">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../he/">עִברִית</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none"><hr></li>
-                <li class="mobile-secondary-header d-md-none"><span>Nubart TRANSLATE</span></li>
-                <li class="d-md-none"><a target="_blank" href="anleitung-nubart-translate.html">Anleitung</a></li>
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" onclick="ZohoLightbox.open(); return false;">30 Minuten gratis testen</a>
-                </li>
-                <li class="d-flex d-md-none">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="anleitung-nubart-translate.html" target="_blank" rel="noopener">Anleitung</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">30 Minuten gratis testen</a></li>
+<!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
+</div>
 </header>
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="." style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="anleitung-nubart-translate.html" target="_blank" rel="noopener">Anleitung</a>
+                <a href="./#faq">FAQ</a>
+                <a href="./#pricing">Preise</a>
+                <a class="nb-product-nav__extra" href="agb.html">AGB</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">30 Minuten gratis testen</a>
+            </div>
+        </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Brotkrumennavigation">
+                    <a class="nb-link" href="../">Startseite</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">Nubart-Blog</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Die Sicherheitslücke, über die niemand spricht</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Die Sicherheitslücke, über die niemand spricht: Wer hört bei KI-Übersetzungen eigentlich mit?</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Dr. Rosa Sala</strong><br>CEO von Nubart</p>
                 </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li style="margin-right: 22px;"><a target="_blank" href="anleitung-nubart-translate.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Anleitung</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="index.html#faq">FAQ</a></li>
-                    <li style="margin-right: 22px;"><a href="index.html#pricing">Preise</a></li>
-                    <li style="margin-right: 22px;"><a href="agb.html">AGB</a></li>
-                    <li>
-                        <a class="getstarted scrollto"
-                           href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" onclick="ZohoLightbox.open(); return false;">30 Minuten gratis testen</a>
-                    </li>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                    <img src="../../assets/img/blog/cover-qr-code-security-gap-ai-interpretation.webp" width="1000" height="500" alt="Ein QR-Code bei einer Konferenz – Symbol für das Sicherheitsrisiko offener Zuhörerzugänge bei KI-Simultanübersetzungen." fetchpriority="high">
+                </figure>
+                <p class="nb-lede nb-article__intro">Die Geheimhaltungsvereinbarung ist unterzeichnet. Der Auftragsverarbeitungsvertrag wurde sorgfältig geprüft. Aber die Tür zu Ihrer Veranstaltung steht womöglich sperrangelweit offen.</p>
+            </div>
+            <div class="nb-article__body">
+                <p>Stellen Sie sich vor: Ihr Unternehmen hält eine Strategiekonferenz ab. Auf der Tagesordnung stehen die Entwicklungsplanung für das kommende Jahr, eine geplante Übernahme und Preisentscheidungen, die noch nicht an die Öffentlichkeit gelangen sollen. Sie haben alles richtig gemacht – den KI-Übersetzungsanbieter sorgfältig geprüft, den Datenverarbeitungsvertrag gelesen, sichergestellt, dass die Server in der EU stehen, und bestätigt, dass Ihre Inhalte nicht zum Training von KI-Modellen verwendet werden. Ihre Rechtsabteilung ist zufrieden.</p>
+
+                <p>Was Sie nicht bemerkt haben: Eine Teilnehmerin hat den Link zur Übersetzung per Signal an einen Kollegen weitergeschickt, der nicht auf der Gästeliste stand. Jemand, der nie im Saal war, hört jetzt alles mit – in Echtzeit, übersetzt in seine Sprache.</p>
+
+                <p>Kein Hackerangriff. Kein Datenleck. Einfach eine Tür, die niemand abgeschlossen hat.</p>
+
+                <h2 id="due-diligence">Die klassische Due-Diligence-Prüfung greift zu kurz</h2>
+
+                <p>Bei der Auswahl von KI-Übersetzungsplattformen, sieht die Checkliste meist so aus:</p>
+
+                <ul>
+                    <li>Unterzeichnet der Anbieter eine Geheimhaltungsvereinbarung (NDA)?</li>
+                    <li>Gibt es einen Datenverarbeitungsvertrag (DPA/AVV)?</li>
+                    <li>Befinden sich die Server in der EU?</li>
+                    <li>Werden Sprachaufzeichnungen zum Training von KI-Modellen verwendet?</li>
+                    <li>Werden Transkriptionen und Übersetzungen unmittelbar nach der Verarbeitung gelöscht?</li>
+                    <li>Werden Namen und E-Mail-Adressen der Referenten vertraulich behandelt?</li>
                 </ul>
-            </div>
-        </nav>
-    </div>
-</header>
 
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">Startseite</a></li>
-            <li><a href="../blog/">Nubart-Blog</a></li>
-            <li>Die Sicherheitslücke, über die niemand spricht</li>
-        </ol>
-    </div>
-</section>
+                <p>Diese Fragen sind wichtig. Sie betreffen jedoch ausschließlich den Umgang mit den Daten <em>nach</em> ihrer Erfassung passiert – und übersehen dabei ein noch grundlegenderes Risiko: <em>Wer bekommt überhaupt Zugang?</em> IT-Sicherheitsverantwortliche kümmern sich um die Sicherheit der Datenverarbeitung, vergessen dabei aber, dass die Zugangskontrolle eine eigenständige Sicherheitsebene ist.</p>
 
-<main id="main">
+                <h2 id="open-door">Die Schattenseite des bequemen Zugangs</h2>
 
-    <section class="inner-page services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Dr. Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO von Nubart</p>
-                    </div>
-                </div>
+                <p>Was den Zugang für Teilnehmer bequem macht, macht ihn auch für Unbefugte bequem.</p>
 
-                <div class="col-md-7 nubart-blog">
+                <p>Bei vielen KI-Übersetzungsplattformen erfolgt der Zuhörerzugang über einen QR-Code oder einen geteilten Link. In den meisten Fällen steckt hinter dem QR-Code lediglich ein Link. Wer ein Smartphone hat, kann ihn fotografieren. Wer den Link erhält – ob versehentlich oder absichtlich – kann ihn öffnen. Bei einem einfachen QR-Link-System gibt es keine eingebaute Identitätsprüfung: keine Möglichkeit, festzustellen, ob die zuhörende Person eine registrierte Teilnehmerin oder ein Wettbewerber, der die Veranstaltung von zu Hause aus mitverfolgt.</p>
 
-                    <h1>Die Sicherheitslücke, über die niemand spricht: Wer hört bei KI-Übersetzungen eigentlich mit?</h1>
-                    <img src="../../assets/img/blog/cover-qr-code-security-gap-ai-interpretation.webp" class="img-fluid"
-                         alt="Ein QR-Code bei einer Konferenz – Symbol für das Sicherheitsrisiko offener Zuhörerzugänge bei KI-Simultanübersetzungen."><br><br>
+                <p>Man braucht kein Hackerwissen. Ein Smartphone und ein Messenger reichen aus.</p>
 
-                    <p class="lead">Die Geheimhaltungsvereinbarung ist unterzeichnet. Der Auftragsverarbeitungsvertrag wurde sorgfältig geprüft. Aber die Tür zu Ihrer Veranstaltung steht womöglich sperrangelweit offen.</p>
+                <p>Manche Anbieter haben das erkannt und den Zugang durch einen zusätzlichen Passcode abgesichert. Aber ein Passcode, der mit legitimen Teilnehmern geteilt wird, lässt sich genauso leicht weitergeben wie der QR-Code selbst – es ist lediglich eine weitere Zugangsinformation, die sich genauso leicht weitergeben lässt.</p>
 
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
+                <p>Andere setzen auf E-Mail- oder Telefonnummer-Verifizierung: Teilnehmer müssen ihre Kontaktdaten angeben und den Zugang per zugesandtem Code bestätigen. Das klingt robuster, tauscht aber ein Vertraulichkeitsproblem gegen ein Datenschutzproblem ein. Für Veranstaltungen mit Führungskräften, Investoren oder externen Stakeholdern sind viele Unternehmen verständlicherweise nicht bereit, eine Liste sensibler E-Mail-Adressen oder Telefonnummern an eine Drittplattform weiterzugeben.</p>
 
-                    <p>Stellen Sie sich vor: Ihr Unternehmen hält eine Strategiekonferenz ab. Auf der Tagesordnung stehen die Entwicklungsplanung für das kommende Jahr, eine geplante Übernahme und Preisentscheidungen, die noch nicht an die Öffentlichkeit gelangen sollen. Sie haben alles richtig gemacht – den KI-Übersetzungsanbieter sorgfältig geprüft, den Datenverarbeitungsvertrag gelesen, sichergestellt, dass die Server in der EU stehen, und bestätigt, dass Ihre Inhalte nicht zum Training von KI-Modellen verwendet werden. Ihre Rechtsabteilung ist zufrieden.</p>
+                <p>Und vergessen wir nicht die menschliche Unachtsamkeit: Ein Mitarbeiter könnte den Zugangslink ohne böse Absicht in einer WhatsApp-Gruppe teilen oder auf Social Media posten – und damit die KPI-Besprechung einem ungewollt breiten Publikum zugänglich machen.</p>
 
-                    <p>Was Sie nicht bemerkt haben: Eine Teilnehmerin hat den Link zur Übersetzung per Signal an einen Kollegen weitergeschickt, der nicht auf der Gästeliste stand. Jemand, der nie im Saal war, hört jetzt alles mit – in Echtzeit, übersetzt in seine Sprache.</p>
+                <h2 id="locking-the-door">Die richtige Tür schließen</h2>
 
-                    <p>Kein Hackerangriff. Kein Datenleck. Einfach eine Tür, die niemand abgeschlossen hat.</p>
+                <p>Um es klarzustellen: Für öffentliche Konferenzen, Messen oder Bildungsveranstaltungen ist offener Zugang oft völlig angemessen. In solchen Fällen ist ein Standard-QR-Code die einfachste und praktischste Lösung – und genau das bietet Nubart. Die Frage stellt sich erst dort, wo der Zugang selbst schutzbedürftig ist.</p>
 
-                    <h2 id="due-diligence">Die klassische Due-Diligence-Prüfung greift zu kurz</h2>
+                <p>Für solche Veranstaltungen setzt Nubart auf eine Technologie, die seit Jahren erfolgreich bei unserer Audioguide-Plattform <a class="nb-link" href="../audioguides/">Nubart GUIDE</a> im Einsatz ist.</p>
 
-                    <p>Bei der Auswahl von KI-Übersetzungsplattformen, sieht die Checkliste meist so aus:</p>
+                <p>Wir bieten physische Zugangskarten mit QR-Codes an, die durch <strong>LWAC (Lightweight Access Control)</strong> geschützt sind – eine von Nubart entwickelte Technologie mit international erteilten Patenten. Anders als ein herkömmlicher QR-Code wird ein LWAC-Code mit dem Gerät verknüpft, auf dem er erstmals aktiviert wird. Versucht ein Nutzer danach, seinen aktiven Zugangslink an Dritte weiterzugeben, erkennt das System den Gerätewechsel und verweigert den Zugriff. Ein weitergeleiteter Link funktioniert deshalb auf dem Gerät des Empfängers nicht.</p>
 
-                    <ul>
-                        <li>Unterzeichnet der Anbieter eine Geheimhaltungsvereinbarung (NDA)?</li>
-                        <li>Gibt es einen Datenverarbeitungsvertrag (DPA/AVV)?</li>
-                        <li>Befinden sich die Server in der EU?</li>
-                        <li>Werden Sprachaufzeichnungen zum Training von KI-Modellen verwendet?</li>
-                        <li>Werden Transkriptionen und Übersetzungen unmittelbar nach der Verarbeitung gelöscht?</li>
-                        <li>Werden Namen und E-Mail-Adressen der Referenten vertraulich behandelt?</li>
-                    </ul>
+                <p>Entscheidend: LWAC erfordert weder Registrierung noch E-Mail-Adresse noch persönliche Daten von Zuhörern. Der Zugang ist anonym, für berechtigte Teilnehmer unkompliziert und für Unbefugte gesperrt.</p>
 
-                    <p>Diese Fragen sind wichtig. Sie betreffen jedoch ausschließlich den Umgang mit den Daten <em>nach</em> ihrer Erfassung passiert – und übersehen dabei ein noch grundlegenderes Risiko: <em>Wer bekommt überhaupt Zugang?</em> IT-Sicherheitsverantwortliche kümmern sich um die Sicherheit der Datenverarbeitung, vergessen dabei aber, dass die Zugangskontrolle eine eigenständige Sicherheitsebene ist.</p>
+                <p>Kein System ist gegen einen entschlossenen Angreifer mit ausreichenden Ressourcen vollständig immun. Aber LWAC erhöht die Hürde erheblich – und verwandelt eine triviale Fünf-Sekunden-Schwachstelle in einen Aufwand, der echte Absicht und koordinierten Einsatz erfordert.</p>
 
-                    <h2 id="open-door">Die Schattenseite des bequemen Zugangs</h2>
+                <p>Nubart liefert LWAC-Karten als PDF mit Ihrem Logo zum Selbstdrucken, formatiert für handelsübliche vorperforierte Visitenkartenbögen in A4 oder US Letter. Jede Veranstaltung erhält eine eigene neue Code-Serie, daher kann eine Karte bei einer späteren Veranstaltung nicht wiederverwendet werden.</p>
 
-                    <p>Was den Zugang für Teilnehmer bequem macht, macht ihn auch für Unbefugte bequem..</p>
+                <h2 id="takeaway">Fazit</h2>
 
-                    <p>Bei vielen KI-Übersetzungsplattformen erfolgt der Zuhörerzugang über einen QR-Code oder einen geteilten Link. In den meisten Fällen steckt hinter dem QR-Code lediglich ein Link. Wer ein Smartphone hat, kann ihn fotografieren. Wer den Link erhält – ob versehentlich oder absichtlich – kann ihn öffnen. Bei einem einfachen QR-Link-System gibt es keine eingebaute Identitätsprüfung: keine Möglichkeit, festzustellen, ob die zuhörende Person eine registrierte Teilnehmerin oder ein Wettbewerber, der die Veranstaltung von zu Hause aus mitverfolgt.</p>
+                <p>KI-Übersetzungsanbieter – Nubart eingeschlossen – investieren zu Recht in Infrastruktursicherheit, DSGVO-Konformität und Datensparsamkeit. Das alles ist wichtig. Aber eine Kette ist nur so stark wie ihr schwächstes Glied – und bei vielen Plattformen ist es der frei weitergebbare Zugangslink hinter dem QR-Code.</p>
 
-                    <p>Man braucht kein Hackerwissen. Ein Smartphone und ein Messenger reichen aus.</p>
+                <p>Bevor Sie den nächsten NDA unterzeichnen oder die nächste DPA prüfen, lohnt sich eine abschließende Frage: Wenn jetzt jemand den Zugangslink weiterleitet – was genau hindert Außenstehende daran, zuzuhören?</p>
 
-                    <p>Manche Anbieter haben das erkannt und den Zugang durch einen zusätzlichen Passcode abgesichert. Aber ein Passcode, der mit legitimen Teilnehmern geteilt wird, lässt sich genauso leicht weitergeben wie der QR-Code selbst – es ist lediglich eine weitere Zugangsinformation, die sich genauso leicht weitergeben lässt.</p>
-
-                    <p>Andere setzen auf E-Mail- oder Telefonnummer-Verifizierung: Teilnehmer müssen ihre Kontaktdaten angeben und den Zugang per zugesandtem Code bestätigen. Das klingt robuster, tauscht aber ein Vertraulichkeitsproblem gegen ein Datenschutzproblem ein. Für Veranstaltungen mit Führungskräften, Investoren oder externen Stakeholdern sind viele Unternehmen verständlicherweise nicht bereit, eine Liste sensibler E-Mail-Adressen oder Telefonnummern an eine Drittplattform weiterzugeben.</p>
-
-                    <p>Und vergessen wir nicht die menschliche Unachtsamkeit: Ein Mitarbeiter könnte den Zugangslink ohne böse Absicht in einer WhatsApp-Gruppe teilen oder auf Social Media posten – und damit die KPI-Besprechung einem ungewollt breiten Publikum zugänglich machen.</p>
-
-                    <h2 id="locking-the-door">Die richtige Tür schließen</h2>
-
-                    <p>Um es klarzustellen: Für öffentliche Konferenzen, Messen oder Bildungsveranstaltungen ist offener Zugang oft völlig angemessen. In solchen Fällen ist ein Standard-QR-Code die einfachste und praktischste Lösung – und genau das bietet Nubart. Die Frage stellt sich erst dort, wo der Zugang selbst schutzbedürftig ist.</p>
-
-                    <p>Für solche Veranstaltungen setzt Nubart auf eine Technologie, die seit Jahren erfolgreich bei unserer Audioguide-Plattform <a href="../audioguides/">Nubart GUIDE</a> im Einsatz ist.</p>
-
-                    <p>Wir bieten physische Zugangskarten mit QR-Codes an, die durch <strong>LWAC (Lightweight Access Control)</strong> geschützt sind – eine von Nubart entwickelte Technologie mit international erteilten Patenten. Anders als ein herkömmlicher QR-Code wird ein LWAC-Code mit dem Gerät verknüpft, auf dem er erstmals aktiviert wird. Versucht ein Nutzer danach, seinen aktiven Zugangslink an Dritte weiterzugeben, erkennt das System den Gerätewechsel und verweigert den Zugriff. Ein weitergeleiteter Link funktioniert deshalb auf dem Gerät des Empfängers nicht.</p>
-
-                    <p>Entscheidend: LWAC erfordert weder Registrierung noch E-Mail-Adresse noch persönliche Daten von Zuhörern. Der Zugang ist anonym, für berechtigte Teilnehmer unkompliziert und für Unbefugte gesperrt.</p>
-
-                    <p>Kein System ist gegen einen entschlossenen Angreifer mit ausreichenden Ressourcen vollständig immun. Aber LWAC erhöht die Hürde erheblich – und verwandelt eine triviale Fünf-Sekunden-Schwachstelle in einen Aufwand, der echte Absicht und koordinierten Einsatz erfordert.</p>
-
-                    <p>Nubart liefert LWAC-Karten als PDF mit Ihrem Logo zum Selbstdrucken, formatiert für handelsübliche vorperforierte Visitenkartenbögen in A4 oder US Letter. Jede Veranstaltung erhält eine eigene neue Code-Serie, daher kann eine Karte bei einer späteren Veranstaltung nicht wiederverwendet werden.</p>
-
-                    <h2 id="takeaway">Fazit</h2>
-
-                    <p>KI-Übersetzungsanbieter – Nubart eingeschlossen – investieren zu Recht in Infrastruktursicherheit, DSGVO-Konformität und Datensparsamkeit. Das alles ist wichtig. Aber eine Kette ist nur so stark wie ihr schwächstes Glied – und bei vielen Plattformen ist es der frei weitergebbare Zugangslink hinter dem QR-Code.</p>
-
-                    <p>Bevor Sie den nächsten NDA unterzeichnen oder die nächste DPA prüfen, lohnt sich eine abschließende Frage: Wenn jetzt jemand den Zugangslink weiterleitet – was genau hindert Außenstehende daran, zuzuhören?</p>
-
-                    <p><em>Nubart TRANSLATE bietet sowohl Standard- als auch LWAC-geschützten Zuhörerzugang. <a href="../kontakt.html">Kontaktieren Sie uns</a>, um die passende Lösung für Ihre nächste Veranstaltung zu besprechen.</em></p>
-
-                </div>
+                <p><em>Nubart TRANSLATE bietet sowohl Standard- als auch LWAC-geschützten Zuhörerzugang. <a class="nb-link" href="../kontakt.html">Kontaktieren Sie uns</a>, um die passende Lösung für Ihre nächste Veranstaltung zu besprechen.</em></p>
             </div>
         </div>
-    </section>
+    </article>
 </main>
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Nützliche Links</p>
-                    <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../impressum.html" rel="nofollow">Impressum</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen - Nubart TRANSLATE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
-                    </ul>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Nützliche Links</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../de/kontakt.html">Kontakt</a></li>
+                    <li><a href="../../de/impressum.html" rel="nofollow">Impressum</a></li>
+                    <li><a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen – Nubart TRANSLATE</a></li>
+                    <li><a href="../../de/datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie-Einstellungen</button></li>
+                    <li><a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Alle Rechte vorbehalten</p>
     </div>
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Alle Rechte vorbehalten
-        </div>
-    </div>
+    <a href="#top" class="nb-back-top" aria-label="Nach oben" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=19" defer></script>
 
 <!-- Hubspot Analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de');
-    });
-</script>
 </body>
 </html>

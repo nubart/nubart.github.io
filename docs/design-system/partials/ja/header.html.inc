@@ -16,6 +16,7 @@
                     </details>
                 </li>
                 <li><a href="{{root}}ja/blog/"{{current_blog}}>ブログ</a></li>
+                <li><a href="{{root}}ja/audio-guides/faq.html">よくある質問</a></li>
                 <li>
                     <details name="nb-site-navigation">
                         <summary>連絡先 <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>

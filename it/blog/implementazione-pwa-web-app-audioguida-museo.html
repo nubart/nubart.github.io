@@ -212,13 +212,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <title>Audioguide per musei con QR code: 7 verifiche prima di scegliere</title>
     <meta name="description" content="Sette verifiche prima di firmare: tipo di fornitore, solidità finanziaria, CMS, chi cura gli aggiornamenti, tracciamento di terze parti, dati dei visitatori e modello di prezzo. Con tassi di utilizzo di musei reali."/>
     <meta name="author" content="Nubart"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="twitter:card" content="summary_large_image"/>
     <meta name="twitter:title" content="Audioguide per musei con QR code: 7 verifiche prima di scegliere"/>
     <meta name="twitter:description" content="Sette verifiche prima di firmare: tipo di fornitore, solidità finanziaria, CMS, chi cura gli aggiornamenti, tracciamento di terze parti, dati dei visitatori e modello di prezzo. Con tassi di utilizzo di musei reali."/>
     <meta name="twitter:site" content="@nubartEN"/>
     <meta name="twitter:creator" content="@nubartEN"/>
-    <meta name="twitter:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp"/>
+    <meta name="twitter:image" content="https://www.nubart.eu/assets/img/blog/jpg/cover-pwa-museum.png"/>
 
     <!-- hreflang -->
     <link rel="canonical" href="https://www.nubart.eu/it/blog/implementazione-pwa-web-app-audioguida-museo.html"/>
@@ -239,7 +238,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- OpenGraph for LinkedIn -->
 
     <meta property="og:title" content="Audioguide per musei con QR code: 7 verifiche prima di scegliere"/>
-    <meta property="og:image" content="https://www.nubart.eu/assets/img/blog/cover-pwa-museum.webp"/>
+    <meta property="og:image" content="https://www.nubart.eu/assets/img/blog/jpg/cover-pwa-museum.png"/>
     <meta property="og:author" content="Nubart International"/>
     <meta property="og:description" content="Sette verifiche prima di firmare: tipo di fornitore, solidità finanziaria, CMS, chi cura gli aggiornamenti, tracciamento di terze parti, dati dei visitatori e modello di prezzo. Con tassi di utilizzo di musei reali."/>
     <meta property="og:type" content="article"/>
@@ -252,423 +251,280 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet"/>
-
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet"/>
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"/>
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet"/>
-
-
-
-
-    <link href="../../assets/css/custom.css" rel="stylesheet"/>
-
+    <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Vai al contenuto</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="logo de Nubart" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>Prodotti</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="../audioguida.html">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Audioguide multimediali via codice QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-
-                        <li>
-                            <a href="../tour-guide-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Tour guide system con traduzione AI in tempo reale</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../percorsi-navi-autobus.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">Nubart MOTION</span>
-                                    <span class="product-description">Audioguida automatizzata per veicoli turistici</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../traduzione-simultanea-ia/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Traduzione simultanea con IA per eventi e conferenze</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../gamification-gioco-audioguida.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Gioco di realtà aumentata e quiz per audioguida</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-
-                        <li>
-                            <a href="https://www.nubart.eu/it/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Audio multilingue perfettamente sincronizzato via QR per i tuoi schermi video.</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Contatto</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../chi-siamo.html">Chi siamo</a></li>
-                        <li><a href="../contatto.html">Contatto</a></li>
-
-                    </ul>
-                </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../de/">Deutsch</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../he/">עִברִית</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i class="bi bi-headphones product-icon"></i>&nbsp<span>NUBART GUIDE</span></li>
-                <li class="dropdown d-md-none">
-                    <a href="#"><span>Produzione di contenuti</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../produzione-contenuti.html">Il nostro processo di produzione</a></li>
-                        <li><a href="../materialie.html">Ciò di cui abbiamo bisogno per produrre la tua audioguida</a></li>
-                    </ul>
-                </li>
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/Richiestadicampioniopreventivo/formperma/PNwNG-bkNV6LM8-EI8m-VH9ActMW9GNpnhLu3qJXv5I"
-                       class="scrollto">Richiedi un preventivo</a>
-                </li>
-            </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
-        </nav>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #6ec7ba">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <i class="bi bi-headphones"></i>&nbsp;&nbsp;
-                    <b>NUBART GUIDE:</b>
-                </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li class="dropdown secondary-menu" style="margin-right: 30px;">
-                        <a href="#"><span>Casi d'uso</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../audioguida.html">Musei</a></li>
-                            <li><a href="../audioguida-zoo.html">Zoo</a></li>
-                            <li><a href="../percorsi-navi-autobus.html">Battelli turistici</a></li>
-                            <li><a href="../app-tour-autoguidato-campus.html">Tour del campus</a></li>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../it/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – home"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menu principale" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navigazione principale">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Prodotti <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../it/audioguida.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguide multimediali via codice QR (PWA)</small></span></a></li>
+                            <li><a href="../../it/tour-guide-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Sistema per visite guidate con traduzione IA in tempo reale</small></span></a></li>
+                            <li><a href="../../it/percorsi-navi-autobus.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguida automatizzata per veicoli turistici</small></span></a></li>
+                            <li><a href="../../it/traduzione-simultanea-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traduzione simultanea con IA per eventi e conferenze</small></span></a></li>
+                            <li><a href="../../it/gamification-gioco-audioguida.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Gioco di realtà aumentata e quiz per audioguida</small></span></a></li>
+                            <li><a href="../../it/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Audio multilingue perfettamente sincronizzato via QR per i tuoi schermi video.</small></span></a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="../audioguida-multimedia.html">Funzionalità multimediali</a></li>
-                    <li style="margin-right: 22px;" class="dropdown">
-                        <a href="#"><span>Produzione di contenuti</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a href="../../it/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contatto <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../it/chi-siamo.html">Chi siamo</a></li>
+                            <li><a href="../../it/contatto.html">Contatto</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Lingue</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../de/">Deutsch</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile">
+                    <details name="nb-site-navigation">
+                        <summary>Produzione di contenuti <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="../produzione-contenuti.html">Il nostro processo di produzione</a></li>
                             <li><a href="../materialie.html">Ciò di cui abbiamo bisogno per produrre la tua audioguida</a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="audioguide-digitali-accessibili.html">Accessibilità</a></li>
-
-                    <li><a class="nav-link scrollto" href="../nubart-progetti-clienti.html">Clienti</a></li>
-                    <li style="margin-right: 30px;"><a class="getstarted scrollto"
-                                                       href="https://forms.zohopublic.eu/rosasala/form/Richiestadicampioniopreventivo/formperma/PNwNG-bkNV6LM8-EI8m-VH9ActMW9GNpnhLu3qJXv5I">Richiedi un preventivo</a>
-                    </li>
-
-                </ul>
-            </div>
+                    </details>
+                </li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/Richiestadicampioniopreventivo/formperma/PNwNG-bkNV6LM8-EI8m-VH9ActMW9GNpnhLu3qJXv5I" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Richiedi un preventivo</a></li>
+                <!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
+</div>
 </header>
-<!-- ======= Breadcrumbs ======= -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-
-        <ol>
-            <li><a href="../">Home</a></li>
-            <li><a href="../blog">Il blog di Nubart</a></li>
-            <li>Audioguide QR per musei: 7 verifiche prima di firmare un contratto</li>
-        </ol>
-
-    </div>
-</section><!-- End Breadcrumbs -->
-<main id="main">
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-
-                        <img src="../../assets/img/team/nubart-profile.webp" class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;" width="45%" alt="Nubart"/>
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Il team Nubart</h4>
-                        <p class="nubart-blog-author">Sviluppo IT</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>Audioguide QR per musei: 7 verifiche prima di firmare un contratto</h1>
-
-                    <p class="lead">Prima di scegliere il software per l'audioguida del vostro museo, verificate sette cose: chi lo sviluppa (uno specialista o un'agenzia generalista), se il fornitore è abbastanza solido finanziariamente da esserci ancora tra cinque anni, se dispone di un CMS sviluppato specificamente per le audioguide, chi si occupa degli aggiornamenti, se invia i dati dei visitatori a terzi, quali statistiche sui visitatori riceverete e quale modello di prezzo si adatta al vostro budget. Le sezioni seguenti spiegano che cosa chiedere su ciascun punto, a partire dagli errori evitabili che vediamo ripetersi in musei di ogni dimensione.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/cover-pwa-museum.webp" class="figure-img img-fluid rounded" alt="Audioguida con QR code in un museo – Nubart GUIDE"/>
-                        <figcaption class="figure-caption text-center">Molte audioguide con QR code vengono oggi sviluppate come Progressive Web App e si aprono direttamente nel browser dello smartphone del visitatore.</figcaption>
-                    </figure>
-
-                    <p>Sviluppiamo <a href="../audioguida.html">Nubart GUIDE, un'audioguida con QR code per musei</a>, e queste sono le domande che vorremmo che ogni museo ponesse a un fornitore, noi compresi. Molte audioguide con QR code vengono oggi sviluppate come Progressive Web App (PWA): applicazioni che si aprono direttamente nel browser dello smartphone del visitatore, senza alcun download. Per il museo questo significa un'esperienza multimediale completa, statistiche sui visitatori, contenuti aggiornabili in qualsiasi momento e, come opzione, l'uso offline una volta caricati i contenuti con una buona connessione. «Interattivo» significa qui mappe, immagini e video accanto all'audio e, in opzione, un gioco o un quiz in AR; la pagina sulle <a href="../audioguida-multimedia.html">funzionalità multimediali</a> mostra come appare in pratica. Ciò che varia enormemente da un fornitore all'altro è la qualità reale dell'implementazione, e quanto sarà facile, o difficile, convivere con il sistema scelto tra due anni.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <h2 id="kind-of-company">1. Che tipo di azienda dovrebbe sviluppare la vostra audioguida QR?</h2>
-
-                    <p>Il mercato si divide sostanzialmente in tre tipi di fornitori, e la scelta ha conseguenze maggiori di quanto la maggior parte dei musei immagini.</p>
-
-                    <p><b>Le agenzie di sviluppo software generaliste</b> sono tecnicamente in grado di realizzare un'audioguida QR, ma raramente capiscono che cosa debba fare. Non dispongono di un sistema di gestione dei contenuti pensato per le audioguide, il che significa che ogni futura modifica (aggiungere una traccia, correggere una traduzione, ritirare un'opera) diventa un lavoro di sviluppo su misura. Quello che al momento del contratto sembra un costo una tantum si trasforma spesso in una dipendenza operativa permanente.</p>
-
-                    <p><b>Le aziende tradizionali di audioguide</b> conoscono bene il mondo museale e parlano la vostra lingua. Il rischio è opposto: le loro radici sono nell'hardware, e lo sviluppo software potrebbe non essere una competenza centrale. Prima di impegnarvi, chiedete esplicitamente se affideranno lo sviluppo a terzi e richiedete link funzionanti a PWA che hanno realizzato e che mantengono attualmente. Esaminate questi esempi a fondo: non solo il loro aspetto, ma anche il comportamento su dispositivi diversi (compresi i vecchi telefoni Android) e in aree con scarsa connettività.</p>
-
-                    <p><b>Le aziende tecnologiche specializzate in audioguide</b> uniscono spesso la competenza museale a capacità di sviluppo interne, un equilibrio interessante per molte istituzioni tra conoscenza del settore e solide competenze tecniche. L'avvertenza è che molte sono aziende giovani, il che ci porta alla verifica successiva.</p>
-
-                    <h2 id="financial-stability">2. Il fornitore è abbastanza solido finanziariamente da sostenere la vostra audioguida per anni?</h2>
-
-                    <p>Sviluppare audioguide per i musei è un lavoro molto attraente per gli sviluppatori. Si lavora con arte, storia e scienza e si possono provare novità come la realtà aumentata, i giochi e, ora, l'IA. Probabilmente è per questo che nuove start-up tecnologiche continuano a entrare in questo mercato, e il boom dell'IA ne ha portato una nuova ondata. Anche Nubart è stata una di queste start-up.</p>
-
-                    <p>Molte sono finanziate da investitori, spesso persone che amano i musei in prima persona. I soldi degli investitori sono un buon modo per iniziare, ma prima o poi l'attività deve reggersi da sola. Quando ciò non accade nel giro di qualche anno e gli investitori perdono interesse, l'azienda chiude. Il venture capital ha inoltre una scadenza: un fondo di VC ha di solito una durata fissa di circa dieci anni, a volte prorogata, e alla fine i suoi investitori vogliono indietro il proprio denaro. Questo di norma significa vendere l'azienda, fonderla con un'altra o, se nessuna delle due strade funziona, chiuderla.</p>
-
-                    <p>Per un museo questo può significare un'audioguida che smette di funzionare, un nuovo proprietario con altre priorità, oppure un'audioguida da rifare da capo con qualcun altro. Chiedete quindi a ogni fornitore, in modo diretto: che cosa succede alla nostra audioguida, ai nostri contenuti e ai dati dei nostri visitatori se la vostra azienda viene venduta o chiude? E assicuratevi che il contratto vi garantisca una copia completa dei vostri contenuti (testi, audio, immagini) in formati utilizzabili altrove.</p>
-
-                    <p>Un lungo elenco di clienti o partner non dimostra granché: i primi clienti sono spesso progetti pilota che non hanno pagato nulla. Diffidate dei grandi progetti offerti gratuitamente. Ricerca, testi, traduzione, registrazione delle voci e software costano denaro vero: se un fornitore li regala, a pagare è qualcun altro. Chiedete che cosa succederà tra tre anni, quando quel denaro dovrà essere recuperato. Un contratto di revenue sharing è diverso (vedi i <a href="#business-model">modelli di business</a> più avanti): anche in quel caso il fornitore anticipa i costi dell'audioguida, ma il contratto stabilisce esattamente come verrà pagato.</p>
-
-                    <p>Controllare un fornitore è più facile di quanto sembri, perché la maggior parte dei paesi pubblica i bilanci delle società: <a href="https://find-and-update.company-information.service.gov.uk/" target="_blank" rel="nofollow noopener">Companies House</a> nel Regno Unito, l'<a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> in Germania (il <a href="https://www.bundesanzeiger.de/" target="_blank" rel="nofollow noopener">Bundesanzeiger</a> per gli anni precedenti il 2022), il <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a> in Spagna e il <a href="https://www.registroimprese.it/" target="_blank" rel="nofollow noopener">Registro Imprese</a> in Italia. Piattaforme come <a href="https://www.northdata.com/" target="_blank" rel="nofollow noopener">North Data</a> raccolgono queste informazioni in un unico posto, ma alcune cifre sono stime, quindi verificate come ciascuna è indicata. Anche un bilancio breve dice molto. Il patrimonio netto è negativo? Quanta liquidità c'è rispetto ai debiti? L'azienda dipende da investitori, da finanziamenti dei soci o da una società madre? Le note segnalano dubbi sulla continuità aziendale (il cosiddetto "going concern")?</p>
-
-                    <p>Volete controllare anche noi? Fatelo pure. Nubart GmbH si trova nell'<a href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> tedesco, e la nostra società sorella spagnola, Digital Tangible SL, nel <a href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a>.</p>
-
-                    <h2 id="cms">3. Il fornitore dispone di un CMS pensato per le audioguide?</h2>
-
-                    <p>Un CMS, <i>Content Management System</i> o sistema di gestione dei contenuti, è il software con cui si creano e si aggiornano i contenuti della vostra audioguida senza toccare il codice. Che vi accediate di persona o meno, il CMS usato dal vostro fornitore determinerà la rapidità con cui vengono fatte le modifiche, quanto costano e quanto resterete dipendenti da sviluppatori esterni per tutta la vita dell'audioguida.</p>
-
-                    <p>Ci sono tre livelli che vale la pena conoscere.</p>
-
-                    <p>Un'<b>audioguida sviluppata interamente da zero, senza CMS</b>, offre la massima flessibilità all'inizio e, potenzialmente, un pagamento una tantum senza costi ricorrenti. In pratica, significa che ogni modifica futura richiede uno sviluppatore. Se l'agenzia che l'ha realizzata non è più disponibile (cosa non rara), una nuova agenzia dovrà praticamente ricominciare da capo. Questo modello funziona per mostre permanenti molto stabili, che non avranno mai bisogno di aggiornamenti. È poco adatto a quasi tutto il resto.</p>
-
-                    <p>Un <b>CMS generalista</b> come WordPress, o una piattaforma più complessa orientata agli sviluppatori come Craft, può ospitare un'audioguida ma finirà presto per mostrare i propri limiti. Mappe interattive, date di validità per mostre temporanee, elementi di realtà aumentata: non è ciò per cui questi sistemi sono stati progettati. Raggiungerete il limite proprio nel momento in cui vorrete espandervi.</p>
-
-                    <p>Un <b>CMS sviluppato specificamente per le audioguide</b> è la scelta più pratica per la maggior parte dei musei. La navigazione, il lettore audio e la struttura dei contenuti sono progettati attorno al funzionamento reale di un'audioguida. Gli aggiornamenti sono più rapidi, più economici e non richiedono personale tecnico specializzato. Idealmente il CMS è stato sviluppato internamente dal team del vostro fornitore, il che permette di aggiungere nuove funzionalità nel tempo anziché ricorrere a soluzioni di ripiego.</p>
-
-                    <h2 id="access-cms">4. Avrete accesso diretto al CMS e ne avete davvero bisogno?</h2>
-
-                    <p>È una domanda che i musei spesso non pensano di porre, e la risposta dipende dal vostro team e dal vostro calendario espositivo.</p>
-
-                    <p>Alcuni fornitori <b>usano il CMS internamente</b> e gestiscono tutti gli aggiornamenti per voi. Pagate il loro tempo e la loro competenza anziché una licenza. Il vantaggio è che non dovete imparare il sistema, e l'avvio richiede in genere meno coinvolgimento da parte vostra. Il rischio è la dipendenza: chiedete con chiarezza quanto costano le richieste di modifica, in quanto tempo vengono evase e se il contratto prevede una clausola di permanenza che vi vincola anche se la qualità del servizio peggiora.</p>
-
-                    <p>Altri fornitori <b>vi danno accesso diretto al CMS</b> così potete fare le modifiche da soli. Sembra allettante finché non si considera la curva di apprendimento, soprattutto per un sistema in grado di gestire mappe, realtà aumentata e contenuti multilingue. Se la vostra audioguida cambia di rado, quelle competenze svaniscono tra un utilizzo e l'altro. In caso di turnover del personale, la nuova persona riparte da zero. La configurazione realistica di una prima audioguida richiede in genere una o due settimane di lavoro concentrato, anche con un CMS ben progettato.</p>
-
-                    <p>Alcuni fornitori offrono entrambe le possibilità: l'accesso al CMS per i musei che lo desiderano, con aggiornamenti gestiti disponibili come servizio opzionale. È una flessibilità che conviene considerare al momento della scelta.</p>
-
-                    <p>Qualunque sia la formula, chiedete una prova gratuita di almeno una settimana prima di firmare, e testate il CMS voi stessi anziché assistere a una demo. Richiedete una copia del contratto prima di qualsiasi decisione e prestate particolare attenzione alle clausole di uscita.</p>
-
-                    <h2 id="third-party-cookies">5. L'audioguida utilizza tracciamento di terze parti?</h2>
-
-                    <p>È una delle domande più spesso trascurate in fase di acquisto.</p>
-
-                    <p>La questione è se la vostra audioguida incorpora script esterni che inviano i dati dei visitatori ad altre aziende: Google Analytics per le statistiche, Google Maps per le mappe, YouTube per i video o Google Fonts per i caratteri tipografici, ad esempio. Ciascuno di questi servizi aggiunge un'azienda che riceve dati sui vostri visitatori, per i propri scopi e secondo le proprie condizioni. Quando quell'azienda ha sede negli Stati Uniti, il trasferimento si basa attualmente sul quadro UE-USA per la protezione dei dati (EU-US Data Privacy Framework). La Corte di giustizia dell'UE ha annullato i due quadri precedenti, nel 2015 e nel 2020, e quello attuale è di nuovo contestato davanti alla stessa Corte. In base a quelle regole precedenti, le autorità per la protezione dei dati di Austria e Francia si sono pronunciate contro specifiche configurazioni di Google Analytics.</p>
-
-                    <p>C'è anche una conseguenza pratica. La maggior parte di questi strumenti memorizza o legge informazioni sul telefono del visitatore e, in base alle norme UE sui cookie e sulle tecnologie analoghe, ciò richiede di norma il consenso del visitatore. Il risultato è un banner di consenso all'interno dell'audioguida, proprio nel momento in cui qualcuno vuole iniziare ad ascoltare, e ogni visitatore che rifiuta scompare dalle vostre statistiche. I musei finanziati con fondi pubblici, che spesso devono spiegare ai propri organi di riferimento dove finiscono i dati dei visitatori, dovrebbero chiarire questo punto prima di firmare.</p>
-
-                    <p>Il modo più semplice per verificare è chiedere al fornitore potenziale un link funzionante a una delle sue audioguide esistenti e sottoporla a un audit di cookie e script. Potete farlo in Chrome aprendo gli strumenti per sviluppatori, ricaricando la pagina e controllando nella scheda Rete le richieste esterne, oppure usare una delle piattaforme di audit specializzate disponibili online. Chiedete poi al fornitore quali servizi esterni usa l'audioguida, quali dati riceve ciascuno e su quale base giuridica.</p>
-
-                    <p>Nubart GUIDE non utilizza strumenti di terze parti né script di tracciamento. Non memorizza indirizzi IP, imposta solo cookie funzionali, che ai sensi delle norme UE sui cookie non richiedono il consenso, e funziona su server AWS nell'UE.</p>
-
-                    <h2 id="stats">6. Quali dati sui visitatori vi fornirà l'audioguida?</h2>
-
-                    <p>Un'audioguida con QR code è uno dei pochi strumenti che offre ai musei una reale conoscenza dei propri visitatori: in modo anonimo, legittimo e senza tracciamento invasivo. Da quali paesi arrivano i vostri visitatori? Quali lingue utilizzano? Quali opere hanno catturato la loro attenzione e quali sono state saltate? In quali aree del museo hanno trascorso il tempo? Questo tipo di dati è estremamente difficile da ottenere con altri mezzi, e molti musei commissionano un'audioguida senza mai pensare di chiedere se li fornirà.</p>
-
-                    <p>Non tutti i fornitori ne fanno una priorità. Le piattaforme di analisi generaliste possono fornire dati utili, ma i loro report sono spesso meno specifici per il contesto museale rispetto ai sistemi dedicati alle audioguide e, come visto nella sezione precedente, le implementazioni standard possono introdurre requisiti di consenso che riducono notevolmente la copertura dei dati. Un visitatore che rifiuta il consenso al tracciamento è un visitatore di cui non saprete nulla.</p>
-
-                    <p>L'opzione migliore è un dashboard di analisi sviluppato specificamente per i dati delle audioguide. Nubart GUIDE include una <a href="come-ottenere-dati-statistici-visitatori-museo.html">piattaforma statistica che offre ai musei un accesso protetto da password a informazioni dettagliate sui visitatori</a>: lingua, paese di origine, comportamento di ascolto per opera e percorsi di visita, senza dipendere da servizi di tracciamento esterni. Per i musei che prendono sul serio lo sviluppo del pubblico, vale la pena chiederlo esplicitamente in fase di acquisto, invece di scoprirlo dopo aver firmato il contratto.</p>
-
-                    <h2 id="who-pays">7. Chi paga l'audioguida e quale modello di business si adatta al vostro budget?</h2>
-
-                    <p>Quest'ultima verifica ha due parti: se i vostri visitatori pagano l'audioguida e come il vostro museo paga il fornitore.</p>
-
-                    <h3 id="monetize">I visitatori dovrebbero pagare l'audioguida, e come?</h3>
-
-                    <p>Molti musei intendono offrire la propria audioguida gratuitamente, ed è una scelta legittima. Ma il costo di produzione di contenuti audio multilingue è considerevole, e le ragioni per farla pagare (o almeno per scegliere un modello di distribuzione che lo renda possibile) sono più solide di quanto sembri.</p>
-
-                    <p>I numeri sono eloquenti. Le app native dei musei raggiungono in media solo il 2,47% dei visitatori, secondo l'analisi di Nubart su 175 app di musei in Europa e negli Stati Uniti. I dispositivi hardware se la cavano un po' meglio (di solito tra il 5 e il 10% quando vengono noleggiati), ma comportano costi logistici significativi. Le audioguide con QR code distribuite su tessere non trasferibili e incluse nel biglietto d'ingresso mostrano un quadro molto diverso: i progetti con Nubart GUIDE registrano un tasso di utilizzo medio del 48%, con valori che vanno dal 23% al 70% a seconda della sede. Quando vengono vendute come componente aggiuntivo a pagamento anziché incluse nel biglietto, la media scende intorno al 5%, comunque il doppio di quanto ottiene la maggior parte delle app, e senza alcun costo di sviluppo. Questi dati provengono da situazioni diverse e non sono quindi un confronto alla pari: un'audioguida inclusa nel biglietto viene consegnata a ogni visitatore, mentre un'app o un componente aggiuntivo a pagamento dipende dalla decisione di ciascun visitatore. Ciò che mostrano è quanto il modo in cui si distribuisce un'audioguida determini quante persone la usano. Per le istituzioni a finanziamento pubblico, chiedere un contributo modesto evita inoltre di far gravare l'intero costo della produzione multilingue sui contribuenti.</p>
-
-                    <p>Esistono due metodi pratici per monetizzare un'audioguida QR.</p>
-
-                    <p>Il primo utilizza un <b>codice di sblocco numerico</b>. Il visitatore accede all'audioguida tramite un QR code o un link, poi inserisce un codice ricevuto alla biglietteria o durante la prenotazione online. Questo approccio presenta un problema di usabilità non trascurabile: richiede due passaggi distinti, e i visitatori meno a loro agio con le interfacce digitali faranno fatica. Anche piccoli attriti all'ingresso possono ridurre sensibilmente il tasso di utilizzo, e il tempo che il personale dedica ad aiutare i visitatori in difficoltà supera in fretta l'apparente semplicità operativa del sistema. Questi codici sono di solito limitati nel tempo per impedirne il riutilizzo, ma ciò non evita che lo stesso codice venga usato da più visitatori contemporaneamente.</p>
-
-                    <p>Il secondo metodo assegna a ciascun visitatore un <b>QR code unico e non trasferibile</b>, stampato su una tessera o fornito digitalmente tramite API, che, una volta scansionato, apre direttamente l'audioguida senza passaggi intermedi. Nubart GUIDE adotta questo approccio, con un metodo brevettato che rende ogni codice non trasferibile pur consentendo all'utente originario di tornare all'audioguida anche molto tempo dopo la visita. Il valore commerciale del codice viene preservato senza creare disagi al visitatore.</p>
-
-                    <h3 id="business-model">Quale modello di business si adatta al budget del vostro museo?</h3>
-
-                    <p>I fornitori propongono di solito una di queste quattro formule, e quella giusta dipende dal numero di visitatori, dalla stabilità della vostra esposizione e dalle vostre preferenze di budget. Per un confronto diretto di come questi modelli interagiscono con i diversi formati di distribuzione, consultate il nostro <a href="../perche-nubart.html">confronto tra le soluzioni di audioguida digitale</a>.</p>
-
-                    <p>Il <b>Software as a Service (SaaS)</b> prevede un canone mensile, di solito tra 50 € e 500 €, che copre hosting, supporto tecnico e accesso al CMS. Si adatta ai musei che desiderano un costo prevedibile e un servizio continuativo, ma conviene calcolarlo sull'intera vita prevista dell'audioguida. Un canone di 200 € al mese su cinque anni fa 12.000 €, più di molte opzioni di pagamento una tantum. Se il vostro museo ha un numero di visitatori contenuto o una mostra permanente stabile, un canone ricorrente potrebbe non essere la scelta più economica. Informatevi anche sulle clausole di permanenza: alcuni contratti SaaS prevedono periodi minimi di impegno facili da non notare nelle condizioni contrattuali.</p>
-
-                    <p>Il <b>pagamento una tantum</b>, di solito tra 3.000 € e 15.000 €, copre lo sviluppo e la consegna dell'audioguida. La tariffa tende a essere più alta quando l'audioguida è realizzata da zero senza CMS. Prima di firmare, stabilite con chiarezza cosa è incluso per gli aggiornamenti futuri (adeguamenti alla compatibilità dei browser, aggiunte di contenuti, miglioramenti funzionali) e cosa verrà fatturato a parte. Un'audioguida digitale non è mai davvero finita; un certo costo di manutenzione è inevitabile.</p>
-
-                    <p>Il <b>pagamento a gettoni</b> è adatto ai musei che vogliono evitare costi ricorrenti fissi. Il museo acquista un lotto di codici unici e non trasferibili, stampati su tessere o forniti digitalmente, e li distribuisce ai visitatori fino a esaurimento. I codici non scadono, quindi le scorte residue vengono riportate. Questo modello si sposa naturalmente con i cicli di bilancio dei musei: la spesa sale e scende con il numero di visitatori, e un budget residuo a fine anno può essere usato per acquistare in anticipo scorte per la stagione successiva. Da notare che questo modello copre la fornitura del software; il costo di produzione dei contenuti audio (registrazione, traduzione, voce narrante) è una voce separata, indipendentemente dal modello di distribuzione scelto. Nubart GUIDE lavora principalmente con questo modello.</p>
-
-                    <p>Il <b>revenue sharing</b> è raro nel mondo delle audioguide digitali: richiede un fornitore disposto ad assorbire i costi di produzione iniziali a fronte di ricavi futuri. Dove esiste, funziona tramite il modello a gettoni: il museo riceve l'audioguida e la produzione dei contenuti senza costi iniziali, e il fornitore fattura solo i codici effettivamente distribuiti. Questo può abbassare notevolmente la barriera all'ingresso per commissionare un'audioguida multilingue, in particolare per i musei con budget di investimento limitati. Come per ogni contratto di lunga durata, verificate che indichi chiaramente quanto dura e quanto pagate per ogni codice. Nubart offre questa formula a determinate condizioni.</p>
-
-                    <p>Commissionare un'audioguida QR non è un acquisto di grande portata per gli standard di un museo, ma le decisioni prese all'inizio possono avere conseguenze per molti anni. Un'audioguida costruita sul CMS sbagliato, legata a un fornitore dalle finanze fragili, o che invia i dati dei visitatori ad aziende che non avete scelto, è costosa da districare, molto più che porre le domande giuste prima di firmare. La maggior parte dei punti trattati qui non richiede competenze tecniche per essere valutata: richiede di sapere cosa chiedere. Se desiderate discuterne alla luce della vostra situazione specifica, siamo facilmente raggiungibili.</p>
-
-                    <p>Se volete leggere altri articoli come questo, <a href="https://share.hsforms.com/1dE-ol4neQnWACDL3fZvRkA1g33q" rel="nofollow">iscrivetevi alla nostra newsletter</a>.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcellona - Berlino<br>
-
-                            <strong>E-mail:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <h4>Link utili</h4>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contatto.html">Contatti</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../avviso-legale.html" rel="nofollow">Avviso legale</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="../condizioni-generali-di-servizio.html" rel="nofollow">Condizioni generali di servizio</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../privacy-web.html" rel="nofollow">Informativa sulla privacy</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferenze sui cookie</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1dE-ol4neQnWACDL3fZvRkA1g33q" rel="nofollow">Iscriviti alla nostra newsletter</a></li>
-
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense" aria-label="Nubart GUIDE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="../audioguida.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
+            <div class="nb-product-nav__links" id="secondary-menu-items">
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Casi d'uso <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../audioguida.html">Musei</a></li>
+                        <li><a href="../audioguida-zoo.html">Zoo</a></li>
+                        <li><a href="../percorsi-navi-autobus.html">Battelli turistici</a></li>
+                        <li><a href="../app-tour-autoguidato-campus.html">Tour del campus</a></li>
                     </ul>
-                </div>
-
+                </details>
+                <a class="nb-product-nav__extra" href="../audioguida-multimedia.html">Funzionalità multimediali</a>
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Produzione di contenuti <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../produzione-contenuti.html">Il nostro processo di produzione</a></li>
+                        <li><a href="../materialie.html">Ciò di cui abbiamo bisogno per produrre la tua audioguida</a></li>
+                    </ul>
+                </details>
+                <a class="nb-product-nav__extra" href="audioguide-digitali-accessibili.html">Accessibilità</a>
+                <a class="nb-product-nav__extra" href="../nubart-progetti-clienti.html">Clienti</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/Richiestadicampioniopreventivo/formperma/PNwNG-bkNV6LM8-EI8m-VH9ActMW9GNpnhLu3qJXv5I" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Richiedi un preventivo</a>
             </div>
         </div>
-    </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Briciole di pane">
+                    <a class="nb-link" href="../">Home</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../audioguida.html">Nubart GUIDE</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Audioguide QR per musei: 7 verifiche prima di firmare un contratto</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Audioguide QR per musei: 7 verifiche prima di firmare un contratto</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/nubart-profile.webp?v=2" width="325" height="325" alt="">
+                    <p><strong>Il team Nubart</strong><br>Sviluppo IT</p>
+                </div>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                <img src="../../assets/img/blog/cover-pwa-museum.webp" width="1000" height="500" alt="Audioguida con QR code in un museo – Nubart GUIDE" fetchpriority="high">
+                <figcaption>Molte audioguide con QR code vengono oggi sviluppate come Progressive Web App e si aprono direttamente nel browser dello smartphone del visitatore.</figcaption>
+                </figure>
+                <p class="nb-lede nb-article__intro">Prima di scegliere il software per l'audioguida del vostro museo, verificate sette cose: chi lo sviluppa (uno specialista o un'agenzia generalista), se il fornitore è abbastanza solido finanziariamente da esserci ancora tra cinque anni, se dispone di un CMS sviluppato specificamente per le audioguide, chi si occupa degli aggiornamenti, se invia i dati dei visitatori a terzi, quali statistiche sui visitatori riceverete e quale modello di prezzo si adatta al vostro budget. Le sezioni seguenti spiegano che cosa chiedere su ciascun punto, a partire dagli errori evitabili che vediamo ripetersi in musei di ogni dimensione.</p>
+            </div>
+            <div class="nb-article__body">
+                <p>Sviluppiamo <a class="nb-link" href="../audioguida.html">Nubart GUIDE, un'audioguida con QR code per musei</a>, e queste sono le domande che vorremmo che ogni museo ponesse a un fornitore, noi compresi. Molte audioguide con QR code vengono oggi sviluppate come Progressive Web App (PWA): applicazioni che si aprono direttamente nel browser dello smartphone del visitatore, senza alcun download. Per il museo questo significa un'esperienza multimediale completa, statistiche sui visitatori, contenuti aggiornabili in qualsiasi momento e, come opzione, l'uso offline una volta caricati i contenuti con una buona connessione. «Interattivo» significa qui mappe, immagini e video accanto all'audio e, in opzione, un gioco o un quiz in AR; la pagina sulle <a class="nb-link" href="../audioguida-multimedia.html">funzionalità multimediali</a> mostra come appare in pratica. Ciò che varia enormemente da un fornitore all'altro è la qualità reale dell'implementazione, e quanto sarà facile, o difficile, convivere con il sistema scelto tra due anni.</p>
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Tutti i diritti riservati
+                <h2 id="kind-of-company">1. Che tipo di azienda dovrebbe sviluppare la vostra audioguida QR?</h2>
+
+                <p>Il mercato si divide sostanzialmente in tre tipi di fornitori, e la scelta ha conseguenze maggiori di quanto la maggior parte dei musei immagini.</p>
+
+                <p><b>Le agenzie di sviluppo software generaliste</b> sono tecnicamente in grado di realizzare un'audioguida QR, ma raramente capiscono che cosa debba fare. Non dispongono di un sistema di gestione dei contenuti pensato per le audioguide, il che significa che ogni futura modifica (aggiungere una traccia, correggere una traduzione, ritirare un'opera) diventa un lavoro di sviluppo su misura. Quello che al momento del contratto sembra un costo una tantum si trasforma spesso in una dipendenza operativa permanente.</p>
+
+                <p><b>Le aziende tradizionali di audioguide</b> conoscono bene il mondo museale e parlano la vostra lingua. Il rischio è opposto: le loro radici sono nell'hardware, e lo sviluppo software potrebbe non essere una competenza centrale. Prima di impegnarvi, chiedete esplicitamente se affideranno lo sviluppo a terzi e richiedete link funzionanti a PWA che hanno realizzato e che mantengono attualmente. Esaminate questi esempi a fondo: non solo il loro aspetto, ma anche il comportamento su dispositivi diversi (compresi i vecchi telefoni Android) e in aree con scarsa connettività.</p>
+
+                <p><b>Le aziende tecnologiche specializzate in audioguide</b> uniscono spesso la competenza museale a capacità di sviluppo interne, un equilibrio interessante per molte istituzioni tra conoscenza del settore e solide competenze tecniche. L'avvertenza è che molte sono aziende giovani, il che ci porta alla verifica successiva.</p>
+
+                <h2 id="financial-stability">2. Il fornitore è abbastanza solido finanziariamente da sostenere la vostra audioguida per anni?</h2>
+
+                <p>Sviluppare audioguide per i musei è un lavoro molto attraente per gli sviluppatori. Si lavora con arte, storia e scienza e si possono provare novità come la realtà aumentata, i giochi e, ora, l'IA. Probabilmente è per questo che nuove start-up tecnologiche continuano a entrare in questo mercato, e il boom dell'IA ne ha portato una nuova ondata. Anche Nubart è stata una di queste start-up.</p>
+
+                <p>Molte sono finanziate da investitori, spesso persone che amano i musei in prima persona. I soldi degli investitori sono un buon modo per iniziare, ma prima o poi l'attività deve reggersi da sola. Quando ciò non accade nel giro di qualche anno e gli investitori perdono interesse, l'azienda chiude. Il venture capital ha inoltre una scadenza: un fondo di VC ha di solito una durata fissa di circa dieci anni, a volte prorogata, e alla fine i suoi investitori vogliono indietro il proprio denaro. Questo di norma significa vendere l'azienda, fonderla con un'altra o, se nessuna delle due strade funziona, chiuderla.</p>
+
+                <p>Per un museo questo può significare un'audioguida che smette di funzionare, un nuovo proprietario con altre priorità, oppure un'audioguida da rifare da capo con qualcun altro. Chiedete quindi a ogni fornitore, in modo diretto: che cosa succede alla nostra audioguida, ai nostri contenuti e ai dati dei nostri visitatori se la vostra azienda viene venduta o chiude? E assicuratevi che il contratto vi garantisca una copia completa dei vostri contenuti (testi, audio, immagini) in formati utilizzabili altrove.</p>
+
+                <p>Un lungo elenco di clienti o partner non dimostra granché: i primi clienti sono spesso progetti pilota che non hanno pagato nulla. Diffidate dei grandi progetti offerti gratuitamente. Ricerca, testi, traduzione, registrazione delle voci e software costano denaro vero: se un fornitore li regala, a pagare è qualcun altro. Chiedete che cosa succederà tra tre anni, quando quel denaro dovrà essere recuperato. Un contratto di revenue sharing è diverso (vedi i <a class="nb-link" href="#business-model">modelli di business</a> più avanti): anche in quel caso il fornitore anticipa i costi dell'audioguida, ma il contratto stabilisce esattamente come verrà pagato.</p>
+
+                <p>Controllare un fornitore è più facile di quanto sembri, perché la maggior parte dei paesi pubblica i bilanci delle società: <a class="nb-link" href="https://find-and-update.company-information.service.gov.uk/" target="_blank" rel="nofollow noopener">Companies House</a> nel Regno Unito, l'<a class="nb-link" href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> in Germania (il <a class="nb-link" href="https://www.bundesanzeiger.de/" target="_blank" rel="nofollow noopener">Bundesanzeiger</a> per gli anni precedenti il 2022), il <a class="nb-link" href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a> in Spagna e il <a class="nb-link" href="https://www.registroimprese.it/" target="_blank" rel="nofollow noopener">Registro Imprese</a> in Italia. Piattaforme come <a class="nb-link" href="https://www.northdata.com/" target="_blank" rel="nofollow noopener">North Data</a> raccolgono queste informazioni in un unico posto, ma alcune cifre sono stime, quindi verificate come ciascuna è indicata. Anche un bilancio breve dice molto. Il patrimonio netto è negativo? Quanta liquidità c'è rispetto ai debiti? L'azienda dipende da investitori, da finanziamenti dei soci o da una società madre? Le note segnalano dubbi sulla continuità aziendale (il cosiddetto "going concern")?</p>
+
+                <p>Volete controllare anche noi? Fatelo pure. Nubart GmbH si trova nell'<a class="nb-link" href="https://www.unternehmensregister.de/" target="_blank" rel="nofollow noopener">Unternehmensregister</a> tedesco, e la nostra società sorella spagnola, Digital Tangible SL, nel <a class="nb-link" href="https://www.registradores.org/" target="_blank" rel="nofollow noopener">Registro Mercantil</a>.</p>
+
+                <h2 id="cms">3. Il fornitore dispone di un CMS pensato per le audioguide?</h2>
+
+                <p>Un CMS, <i>Content Management System</i> o sistema di gestione dei contenuti, è il software con cui si creano e si aggiornano i contenuti della vostra audioguida senza toccare il codice. Che vi accediate di persona o meno, il CMS usato dal vostro fornitore determinerà la rapidità con cui vengono fatte le modifiche, quanto costano e quanto resterete dipendenti da sviluppatori esterni per tutta la vita dell'audioguida.</p>
+
+                <p>Ci sono tre livelli che vale la pena conoscere.</p>
+
+                <p>Un'<b>audioguida sviluppata interamente da zero, senza CMS</b>, offre la massima flessibilità all'inizio e, potenzialmente, un pagamento una tantum senza costi ricorrenti. In pratica, significa che ogni modifica futura richiede uno sviluppatore. Se l'agenzia che l'ha realizzata non è più disponibile (cosa non rara), una nuova agenzia dovrà praticamente ricominciare da capo. Questo modello funziona per mostre permanenti molto stabili, che non avranno mai bisogno di aggiornamenti. È poco adatto a quasi tutto il resto.</p>
+
+                <p>Un <b>CMS generalista</b> come WordPress, o una piattaforma più complessa orientata agli sviluppatori come Craft, può ospitare un'audioguida ma finirà presto per mostrare i propri limiti. Mappe interattive, date di validità per mostre temporanee, elementi di realtà aumentata: non è ciò per cui questi sistemi sono stati progettati. Raggiungerete il limite proprio nel momento in cui vorrete espandervi.</p>
+
+                <p>Un <b>CMS sviluppato specificamente per le audioguide</b> è la scelta più pratica per la maggior parte dei musei. La navigazione, il lettore audio e la struttura dei contenuti sono progettati attorno al funzionamento reale di un'audioguida. Gli aggiornamenti sono più rapidi, più economici e non richiedono personale tecnico specializzato. Idealmente il CMS è stato sviluppato internamente dal team del vostro fornitore, il che permette di aggiungere nuove funzionalità nel tempo anziché ricorrere a soluzioni di ripiego.</p>
+
+                <h2 id="access-cms">4. Avrete accesso diretto al CMS e ne avete davvero bisogno?</h2>
+
+                <p>È una domanda che i musei spesso non pensano di porre, e la risposta dipende dal vostro team e dal vostro calendario espositivo.</p>
+
+                <p>Alcuni fornitori <b>usano il CMS internamente</b> e gestiscono tutti gli aggiornamenti per voi. Pagate il loro tempo e la loro competenza anziché una licenza. Il vantaggio è che non dovete imparare il sistema, e l'avvio richiede in genere meno coinvolgimento da parte vostra. Il rischio è la dipendenza: chiedete con chiarezza quanto costano le richieste di modifica, in quanto tempo vengono evase e se il contratto prevede una clausola di permanenza che vi vincola anche se la qualità del servizio peggiora.</p>
+
+                <p>Altri fornitori <b>vi danno accesso diretto al CMS</b> così potete fare le modifiche da soli. Sembra allettante finché non si considera la curva di apprendimento, soprattutto per un sistema in grado di gestire mappe, realtà aumentata e contenuti multilingue. Se la vostra audioguida cambia di rado, quelle competenze svaniscono tra un utilizzo e l'altro. In caso di turnover del personale, la nuova persona riparte da zero. La configurazione realistica di una prima audioguida richiede in genere una o due settimane di lavoro concentrato, anche con un CMS ben progettato.</p>
+
+                <p>Alcuni fornitori offrono entrambe le possibilità: l'accesso al CMS per i musei che lo desiderano, con aggiornamenti gestiti disponibili come servizio opzionale. È una flessibilità che conviene considerare al momento della scelta.</p>
+
+                <p>Qualunque sia la formula, chiedete una prova gratuita di almeno una settimana prima di firmare, e testate il CMS voi stessi anziché assistere a una demo. Richiedete una copia del contratto prima di qualsiasi decisione e prestate particolare attenzione alle clausole di uscita.</p>
+
+                <h2 id="third-party-cookies">5. L'audioguida utilizza tracciamento di terze parti?</h2>
+
+                <p>È una delle domande più spesso trascurate in fase di acquisto.</p>
+
+                <p>La questione è se la vostra audioguida incorpora script esterni che inviano i dati dei visitatori ad altre aziende: Google Analytics per le statistiche, Google Maps per le mappe, YouTube per i video o Google Fonts per i caratteri tipografici, ad esempio. Ciascuno di questi servizi aggiunge un'azienda che riceve dati sui vostri visitatori, per i propri scopi e secondo le proprie condizioni. Quando quell'azienda ha sede negli Stati Uniti, il trasferimento si basa attualmente sul quadro UE-USA per la protezione dei dati (EU-US Data Privacy Framework). La Corte di giustizia dell'UE ha annullato i due quadri precedenti, nel 2015 e nel 2020, e quello attuale è di nuovo contestato davanti alla stessa Corte. In base a quelle regole precedenti, le autorità per la protezione dei dati di Austria e Francia si sono pronunciate contro specifiche configurazioni di Google Analytics.</p>
+
+                <p>C'è anche una conseguenza pratica. La maggior parte di questi strumenti memorizza o legge informazioni sul telefono del visitatore e, in base alle norme UE sui cookie e sulle tecnologie analoghe, ciò richiede di norma il consenso del visitatore. Il risultato è un banner di consenso all'interno dell'audioguida, proprio nel momento in cui qualcuno vuole iniziare ad ascoltare, e ogni visitatore che rifiuta scompare dalle vostre statistiche. I musei finanziati con fondi pubblici, che spesso devono spiegare ai propri organi di riferimento dove finiscono i dati dei visitatori, dovrebbero chiarire questo punto prima di firmare.</p>
+
+                <p>Il modo più semplice per verificare è chiedere al fornitore potenziale un link funzionante a una delle sue audioguide esistenti e sottoporla a un audit di cookie e script. Potete farlo in Chrome aprendo gli strumenti per sviluppatori, ricaricando la pagina e controllando nella scheda Rete le richieste esterne, oppure usare una delle piattaforme di audit specializzate disponibili online. Chiedete poi al fornitore quali servizi esterni usa l'audioguida, quali dati riceve ciascuno e su quale base giuridica.</p>
+
+                <p>Nubart GUIDE non utilizza strumenti di terze parti né script di tracciamento. Non memorizza indirizzi IP, imposta solo cookie funzionali, che ai sensi delle norme UE sui cookie non richiedono il consenso, e funziona su server AWS nell'UE.</p>
+
+                <h2 id="stats">6. Quali dati sui visitatori vi fornirà l'audioguida?</h2>
+
+                <p>Un'audioguida con QR code è uno dei pochi strumenti che offre ai musei una reale conoscenza dei propri visitatori: in modo anonimo, legittimo e senza tracciamento invasivo. Da quali paesi arrivano i vostri visitatori? Quali lingue utilizzano? Quali opere hanno catturato la loro attenzione e quali sono state saltate? In quali aree del museo hanno trascorso il tempo? Questo tipo di dati è estremamente difficile da ottenere con altri mezzi, e molti musei commissionano un'audioguida senza mai pensare di chiedere se li fornirà.</p>
+
+                <p>Non tutti i fornitori ne fanno una priorità. Le piattaforme di analisi generaliste possono fornire dati utili, ma i loro report sono spesso meno specifici per il contesto museale rispetto ai sistemi dedicati alle audioguide e, come visto nella sezione precedente, le implementazioni standard possono introdurre requisiti di consenso che riducono notevolmente la copertura dei dati. Un visitatore che rifiuta il consenso al tracciamento è un visitatore di cui non saprete nulla.</p>
+
+                <p>L'opzione migliore è un dashboard di analisi sviluppato specificamente per i dati delle audioguide. Nubart GUIDE include una <a class="nb-link" href="come-ottenere-dati-statistici-visitatori-museo.html">piattaforma statistica che offre ai musei un accesso protetto da password a informazioni dettagliate sui visitatori</a>: lingua, paese di origine, comportamento di ascolto per opera e percorsi di visita, senza dipendere da servizi di tracciamento esterni. Per i musei che prendono sul serio lo sviluppo del pubblico, vale la pena chiederlo esplicitamente in fase di acquisto, invece di scoprirlo dopo aver firmato il contratto.</p>
+
+                <h2 id="who-pays">7. Chi paga l'audioguida e quale modello di business si adatta al vostro budget?</h2>
+
+                <p>Quest'ultima verifica ha due parti: se i vostri visitatori pagano l'audioguida e come il vostro museo paga il fornitore.</p>
+
+                <h3 id="monetize">I visitatori dovrebbero pagare l'audioguida, e come?</h3>
+
+                <p>Molti musei intendono offrire la propria audioguida gratuitamente, ed è una scelta legittima. Ma il costo di produzione di contenuti audio multilingue è considerevole, e le ragioni per farla pagare (o almeno per scegliere un modello di distribuzione che lo renda possibile) sono più solide di quanto sembri.</p>
+
+                <p>I numeri sono eloquenti. Le app native dei musei raggiungono in media solo il 2,47% dei visitatori, secondo l'analisi di Nubart su 175 app di musei in Europa e negli Stati Uniti. I dispositivi hardware se la cavano un po' meglio (di solito tra il 5 e il 10% quando vengono noleggiati), ma comportano costi logistici significativi. Le audioguide con QR code distribuite su tessere non trasferibili e incluse nel biglietto d'ingresso mostrano un quadro molto diverso: i progetti con Nubart GUIDE registrano un tasso di utilizzo medio del 48%, con valori che vanno dal 23% al 70% a seconda della sede. Quando vengono vendute come componente aggiuntivo a pagamento anziché incluse nel biglietto, la media scende intorno al 5%, comunque il doppio di quanto ottiene la maggior parte delle app, e senza alcun costo di sviluppo. Questi dati provengono da situazioni diverse e non sono quindi un confronto alla pari: un'audioguida inclusa nel biglietto viene consegnata a ogni visitatore, mentre un'app o un componente aggiuntivo a pagamento dipende dalla decisione di ciascun visitatore. Ciò che mostrano è quanto il modo in cui si distribuisce un'audioguida determini quante persone la usano. Per le istituzioni a finanziamento pubblico, chiedere un contributo modesto evita inoltre di far gravare l'intero costo della produzione multilingue sui contribuenti.</p>
+
+                <p>Esistono due metodi pratici per monetizzare un'audioguida QR.</p>
+
+                <p>Il primo utilizza un <b>codice di sblocco numerico</b>. Il visitatore accede all'audioguida tramite un QR code o un link, poi inserisce un codice ricevuto alla biglietteria o durante la prenotazione online. Questo approccio presenta un problema di usabilità non trascurabile: richiede due passaggi distinti, e i visitatori meno a loro agio con le interfacce digitali faranno fatica. Anche piccoli attriti all'ingresso possono ridurre sensibilmente il tasso di utilizzo, e il tempo che il personale dedica ad aiutare i visitatori in difficoltà supera in fretta l'apparente semplicità operativa del sistema. Questi codici sono di solito limitati nel tempo per impedirne il riutilizzo, ma ciò non evita che lo stesso codice venga usato da più visitatori contemporaneamente.</p>
+
+                <p>Il secondo metodo assegna a ciascun visitatore un <b>QR code unico e non trasferibile</b>, stampato su una tessera o fornito digitalmente tramite API, che, una volta scansionato, apre direttamente l'audioguida senza passaggi intermedi. Nubart GUIDE adotta questo approccio, con un metodo brevettato che rende ogni codice non trasferibile pur consentendo all'utente originario di tornare all'audioguida anche molto tempo dopo la visita. Il valore commerciale del codice viene preservato senza creare disagi al visitatore.</p>
+
+                <h3 id="business-model">Quale modello di business si adatta al budget del vostro museo?</h3>
+
+                <p>I fornitori propongono di solito una di queste quattro formule, e quella giusta dipende dal numero di visitatori, dalla stabilità della vostra esposizione e dalle vostre preferenze di budget. Per un confronto diretto di come questi modelli interagiscono con i diversi formati di distribuzione, consultate il nostro <a class="nb-link" href="../perche-nubart.html">confronto tra le soluzioni di audioguida digitale</a>.</p>
+
+                <p>Il <b>Software as a Service (SaaS)</b> prevede un canone mensile, di solito tra 50 € e 500 €, che copre hosting, supporto tecnico e accesso al CMS. Si adatta ai musei che desiderano un costo prevedibile e un servizio continuativo, ma conviene calcolarlo sull'intera vita prevista dell'audioguida. Un canone di 200 € al mese su cinque anni fa 12.000 €, più di molte opzioni di pagamento una tantum. Se il vostro museo ha un numero di visitatori contenuto o una mostra permanente stabile, un canone ricorrente potrebbe non essere la scelta più economica. Informatevi anche sulle clausole di permanenza: alcuni contratti SaaS prevedono periodi minimi di impegno facili da non notare nelle condizioni contrattuali.</p>
+
+                <p>Il <b>pagamento una tantum</b>, di solito tra 3.000 € e 15.000 €, copre lo sviluppo e la consegna dell'audioguida. La tariffa tende a essere più alta quando l'audioguida è realizzata da zero senza CMS. Prima di firmare, stabilite con chiarezza cosa è incluso per gli aggiornamenti futuri (adeguamenti alla compatibilità dei browser, aggiunte di contenuti, miglioramenti funzionali) e cosa verrà fatturato a parte. Un'audioguida digitale non è mai davvero finita; un certo costo di manutenzione è inevitabile.</p>
+
+                <p>Il <b>pagamento a gettoni</b> è adatto ai musei che vogliono evitare costi ricorrenti fissi. Il museo acquista un lotto di codici unici e non trasferibili, stampati su tessere o forniti digitalmente, e li distribuisce ai visitatori fino a esaurimento. I codici non scadono, quindi le scorte residue vengono riportate. Questo modello si sposa naturalmente con i cicli di bilancio dei musei: la spesa sale e scende con il numero di visitatori, e un budget residuo a fine anno può essere usato per acquistare in anticipo scorte per la stagione successiva. Da notare che questo modello copre la fornitura del software; il costo di produzione dei contenuti audio (registrazione, traduzione, voce narrante) è una voce separata, indipendentemente dal modello di distribuzione scelto. Nubart GUIDE lavora principalmente con questo modello.</p>
+
+                <p>Il <b>revenue sharing</b> è raro nel mondo delle audioguide digitali: richiede un fornitore disposto ad assorbire i costi di produzione iniziali a fronte di ricavi futuri. Dove esiste, funziona tramite il modello a gettoni: il museo riceve l'audioguida e la produzione dei contenuti senza costi iniziali, e il fornitore fattura solo i codici effettivamente distribuiti. Questo può abbassare notevolmente la barriera all'ingresso per commissionare un'audioguida multilingue, in particolare per i musei con budget di investimento limitati. Come per ogni contratto di lunga durata, verificate che indichi chiaramente quanto dura e quanto pagate per ogni codice. Nubart offre questa formula a determinate condizioni.</p>
+
+                <p>Commissionare un'audioguida QR non è un acquisto di grande portata per gli standard di un museo, ma le decisioni prese all'inizio possono avere conseguenze per molti anni. Un'audioguida costruita sul CMS sbagliato, legata a un fornitore dalle finanze fragili, o che invia i dati dei visitatori ad aziende che non avete scelto, è costosa da districare, molto più che porre le domande giuste prima di firmare. La maggior parte dei punti trattati qui non richiede competenze tecniche per essere valutata: richiede di sapere cosa chiedere. Se desiderate discuterne alla luce della vostra situazione specifica, siamo facilmente raggiungibili.</p>
+
+                <p>Se volete leggere altri articoli come questo, <a class="nb-link" href="https://share.hsforms.com/1dE-ol4neQnWACDL3fZvRkA1g33q" rel="nofollow">iscrivetevi alla nostra newsletter</a>.</p>
+            </div>
         </div>
-
+    </article>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Link utili</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../it/contatto.html">Contatti</a></li>
+                    <li><a href="../../it/avviso-legale.html" rel="nofollow">Avviso legale</a></li>
+                    <li><a href="../audioguida/condizioni-generali-di-servizio.html" rel="nofollow">Condizioni generali di Nubart GUIDE</a></li>
+                    <li><a href="../../it/privacy-web.html" rel="nofollow">Politica sulla privacy</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferenze sui cookie</button></li>
+                    <li><a href="https://share.hsforms.com/1dE-ol4neQnWACDL3fZvRkA1g33q" rel="nofollow">Iscriviti alla nostra newsletter</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Tutti i diritti riservati</p>
     </div>
-</footer><!-- End Footer -->
+    <a href="#top" class="nb-back-top" aria-label="Torna su" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Vendor JS Files -->
-<script src="../../assets/vendor/aos/aos.js"></script>
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer=""></script>
-
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-<!-- Template Main JS File -->
-<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=16" defer></script>
 
 <!-- Start of HubSpot Embed Code -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async defer src="//js.hs-scripts.com/2430134.js"></script>
 <!-- End of HubSpot Embed Code -->
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
-
 </html>

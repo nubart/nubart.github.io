@@ -88,7 +88,7 @@
             "wordCount": 1600,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -193,7 +193,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="description"
           content="Los intérpretes son difíciles de encontrar, fáciles de perder por imprevistos de viaje y casi imposibles de sustituir a última hora. Así puede la interpretación por IA convertirse en tu plan B — y por qué la mayoría de soluciones no están preparadas para serlo.">
     <meta name="author" content="Rosa Sala">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:description"
           content="¿Intérpretes bloqueados por una huelga? ¿Enfermos la víspera? Así funciona la interpretación por IA como respaldo práctico para eventos, y por qué la mayoría de soluciones no están diseñadas para ello.">
@@ -246,138 +245,56 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-
-
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-
-
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=30" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Ir al contenido</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <div class="container d-flex align-items-center justify-content-between">
-            <a href="../" class="logo"> <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="logo de Nubart" class="img-fluid">
-            </a>
-            <nav id="navbar" class="navbar">
-                <ul>
-                    <li class="dropdown">
-                        <a href="#"><span>Productos</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li>
-                                <a href="../audioguias.html">
-                                    <i class="bi bi-headphones product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GUIDE</span>
-                                        <span class="product-description">Audioguías multimedia vía código QR (PWA)</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="../sistema-guiado-grupos/">
-                                    <i class="bi bi-headset product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART LIVE</span>
-                                        <span class="product-description">Sistema de guiado de grupos con traducción por IA</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../tours-barcos-buses.html">
-                                    <i class="bi bi-bus-front-fill product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">Nubart MOTION</span>
-                                        <span class="product-description">Audioguía automatizada para vehículos turísticos</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../traduccion-simultanea-ia/">
-                                    <i class="bi bi-translate product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART TRANSLATE</span>
-                                        <span class="product-description">Traducción simultánea por IA para eventos y conferencias</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../gamificacion-juego-audioguia.html">
-                                    <i class="bi bi-controller product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GAME</span>
-                                        <span class="product-description">Juego de realidad aumentada y preguntas para audioguía</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="https://www.nubart.eu/es/sync/">
-                                    <i class="bi bi-person-video3 product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART SYNC</span>
-                                        <span class="product-description">Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</span>
-                                    </div>
-                                </a>
-                            </li>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../es/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – inicio"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menú principal" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navegación principal">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Productos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/audioguias.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguías multimedia vía código QR (PWA)</small></span></a></li>
+                            <li><a href="../../es/sistema-guiado-grupos/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Sistema de guiado de grupos con traducción por IA</small></span></a></li>
+                            <li><a href="../../es/tours-barcos-buses.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguía automatizada para vehículos turísticos</small></span></a></li>
+                            <li><a href="../../es/traduccion-simultanea-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traducción simultánea por IA para eventos y conferencias</small></span></a></li>
+                            <li><a href="../../es/gamificacion-juego-audioguia.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Juego de realidad aumentada y preguntas para audioguía</small></span></a></li>
+                            <li><a href="../../es/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</small></span></a></li>
                         </ul>
-                    </li>
-                    <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                    <li class="dropdown">
-                        <a href="#"><span>Contacto</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-                            <li><a href="../contacto.html">Contacto</a></li>
-
+                    </details>
+                </li>
+                <li><a href="../../es/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contacto <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/quienes-somos.html">Quiénes somos</a></li>
+                            <li><a href="../../es/contacto.html">Contacto</a></li>
                         </ul>
-                    </li>
-                    <li class="d-flex">
-                        <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                           href="https://www.nub.art/customer/login">
-                            <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                    </li>
-
-                    <li class="dropdown d-none d-md-block">
-                        <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i
-                                class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Idiomas</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="../../">English</a></li>
                             <li><a href="../../de/">Deutsch</a></li>
                             <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
                             <li><a href="../../nl/">Nederlands</a></li>
                             <li><a href="../../it/">Italiano</a></li>
                             <li><a href="../../pl/">Polski</a></li>
@@ -385,259 +302,127 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <li><a href="../../he/">עִברִית</a></li>
                             <li><a href="../../ja/">日本語</a></li>
                         </ul>
-                    </li>
-                    <!-- Mobile-only secondary menu items -->
-                    <li class="mobile-secondary-menu-divider d-md-none">
-                        <hr>
-                    </li>
-                    <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i
-                            class="bi bi-translate product-icon"></i>&nbsp<span>NUBART TRANSLATE</span></li>
-                    <li class="d-md-none">
-                        <a href="../traduccion-simultanea-ia/">Interpretación simultánea por IA</a>
-                    </li>
-
-
-                </ul>
-                <i class="bi bi-list mobile-nav-toggle"></i>
-            </nav>
-        </div>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between" style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="." style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>        </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list" style="margin-left: 10px; display: flex; align-items: center;">
-
-                    <li style="margin-right: 22px;"><a target="_blank"
-                                                       href="instrucciones-nubart-translate.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Instrucciones</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="index.html#faq">Preguntas frecuentes</a></li>
-                    <li style="margin-right: 22px;"><a href="index.html#pricing">Precios</a></li>
-                    <li style="margin-right: 22px;"><a href="terminos-y-condiciones.html">Términos</a></li>
-                    <li>
-                        <a class="getstarted scrollto" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" onclick="ZohoLightbox.open(); return false;">Comienza tu prueba gratuita</a>       </li>
-                </ul>
-            </div>
+                    </details>
+                </li>
+                <!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="instrucciones-nubart-translate.html" target="_blank" rel="noopener">Instrucciones</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">Comienza tu prueba gratuita</a></li>
+                <!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
+</div>
 </header>
-
-
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-
-        <ol>
-            <li><a href="../">Inicio</a></li>
-
-            <li><a href="../blog/">Blog de Nubart</a></li>
-            <li>Plan de contingencia para la interpretación simultánea</li>
-        </ol>
-
-    </div>
-</section>
-<!-- End Breadcrumbs -->
-
-<main id="main">
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO de Nubart</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-                    <h1>Qué hacer cuando los intérpretes no llegan a tu evento</h1>
-                    <img src="../../assets/img/blog/cover-interpreter-shortage-backup.webp" class="img-fluid"
-                         alt="Sala de conferencias vacía con equipos de interpretación simultánea, representando el riesgo de que los intérpretes no lleguen al evento."><br><br>
-
-                    <p class="lead">Encontrar un intérprete simultáneo es difícil. Encontrarlo para combinaciones lingüísticas poco habituales es todo un reto. Encontrarlo con poca antelación es casi imposible. Y luego está el riesgo de que, por enfermedad, huelgas o problemas de tráfico, no llegue a tiempo al evento. Esto es lo que la traducción en tiempo real impulsada por IA puede hacer por ti cuando falla la interpretación humana, y por qué no todos los sistemas de IA son igual de adecuados como solución de respaldo.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-
-                    <h2 id="shortage">La escasez de intérpretes no es un caso aislado</h2>
-
-                    <p>Cualquiera que haya organizado una conferencia multilingüe sabe que encontrar intérpretes simultáneos no es una tarea sencilla, especialmente para combinaciones lingüísticas menos comunes. Son profesionales altamente especializados que suelen tener la agenda completa. Para pares de idiomas poco habituales, como japonés-finés o árabe-polaco, el número de intérpretes cualificados y disponibles es realmente reducido.</p>
-
-                    <p>La demanda de eventos multilingües sigue creciendo, impulsada por la globalización y por los formatos híbridos, que facilitan la participación de ponentes y audiencias internacionales. Muchos organizadores de eventos informan de crecientes dificultades para asegurar intérpretes, especialmente para combinaciones lingüísticas poco comunes, y en algunos mercados la oferta apenas logra seguir el ritmo de la demanda. El resultado es que organizar la interpretación para este tipo de eventos se ha convertido en un ejercicio logístico que comienza meses antes de la fecha del evento y que, aun así, sigue implicando riesgos.</p>
-
-                    <p>Las combinaciones lingüísticas raras casi siempre se gestionan mediante una técnica llamada <em>interpretación por relé</em> (o <em>relais</em>): una cabina interpreta del finés al inglés y una segunda cabina toma esa señal para traducirla al idioma de destino. Dado que los intérpretes simultáneos siempre trabajan en parejas y se turnan cada 15 o 30 minutos para gestionar la carga cognitiva, un sistema relé implica coordinar no solo a dos personas, sino a dos equipos completos. Es una práctica profesional estándar, pero multiplica considerablemente el riesgo: una sola cancelación en cualquiera de las dos cabinas puede romper toda la cadena.</p>
-
-                    <p>El riesgo relacionado con los desplazamientos también ha cambiado en los últimos años. Muchos intérpretes simultáneos trabajan ahora en remoto, desde sus casas o estudios, enviando su interpretación directamente al sistema de audio del evento. Este modelo de <em>Remote Simultaneous Interpretation</em> (RSI) elimina vuelos y logística hotelera. Pero introduce otro tipo de fragilidad: un corte de internet en la ubicación del intérprete, un fallo del router o un apagón pueden interrumpir la señal con la misma eficacia que antes lo hacía perder un vuelo de conexión.</p>
-
-
-                    <h2 id="when-things-go-wrong">Cuando las cosas salen mal: el verdadero riesgo para tu evento</h2>
-
-                    <p>Una huelga en un aeropuerto. Un monzón. Un accidente. Una enfermedad repentina la noche anterior… O simplemente <a href="https://untoday.org/lost-in-interpretation-2/" rel="nofollow">un intérprete que se pierde en los pasillos de la ONU</a>. No son escenarios exóticos. Ocurren. Y cuando ocurren, el organizador del evento se enfrenta a una situación para la que ninguna planificación prepara del todo: un evento que empieza en pocas horas, una audiencia que espera acceso multilingüe y ningún intérprete disponible.</p>
-
-                    <p>Un caso reciente en Japón ilustra bien el problema. Un organizador ya había contratado intérpretes humanos para una gran conferencia, pero le preocupaba qué ocurriría si algún problema interrumpía su viaje. Empezó entonces a estudiar el uso de un sistema de traducción por IA como solución de respaldo, algo que solo tendría que activar si los intérpretes no conseguían llegar. Cuando pidió presupuesto a un proveedor de interpretación con IA, le dijeron que el servicio requería enviar personal al lugar para la configuración. Solo el coste y la complejidad de eso ya hacían que la solución resultara poco práctica como salvaguarda. En esencia, habría tenido que pagar el precio completo de un servicio principal simplemente para disponer de una red de seguridad que esperaba no tener que usar nunca.</p>
-
-                    <p>La póliza de seguro no puede costar lo mismo que aquello que asegura.</p>
-
-
-                    <h2 id="ai-backup">¿Puede realmente la interpretación con IA servir como sistema de salvaguarda?</h2>
-
-                    <p>Sí. La interpretación simultánea mediante IA ha madurado enormemente en los últimos años. <a href="expectativas-interpretacion-ia-vs-humana.html">La calidad no es idéntica a la de un intérprete humano experimentado</a> trabajando en su área de especialización, pero sí es profesional, en tiempo real y, en muchos casos, más que suficiente para garantizar que una audiencia multilingüe pueda seguir el evento en lugar de quedarse en silencio sin entender nada. Eso es exactamente lo que debe hacer un sistema de respaldo.</p>
-
-                    <p>Es importante tener esto en cuenta desde el principio: no todos los idiomas están todavía disponibles para la interpretación simultánea con IA. <a href="../traduccion-simultanea-ia/">Nubart TRANSLATE</a> cubre actualmente más de 35 idiomas, y la lista sigue creciendo a medida que madura la tecnología subyacente. Si tu evento incluye una lengua minoritaria, merece la pena confirmar la disponibilidad antes de confiar en la traducción simultánea por IA como plan de contingencia.</p>
-
-                    <p>Si tienes tiempo para compartir documentos contextuales antes del evento —agenda, notas de los ponentes, materiales técnicos—, la IA podrá adaptarse mejor al vocabulario específico de tu evento. Pero esa es la diferencia entre un resultado bueno y uno muy bueno, no entre que funcione o no funcione. Si se trata únicamente de tener un plan B, puedes activarlo tal cual y tenerlo operativo de inmediato.</p>
-                    <h2 id="onboarding-problem">El problema del onboarding: por qué la mayoría de las herramientas de IA no están pensadas para esto</h2>
-
-                    <p>Muchos productos en este sector muestran una limitación importante para utilizarlos como simple sistema de contingencia.</p>
-
-                    <p>Varios de los actores consolidados de este mercado han construido sus productos alrededor de un modelo de servicios gestionados. Asignan un encargado de proyecto a cada evento. Ya sea de forma presencial o remota, asignan técnicos para configurar y supervisar la sesión. Ofrecen programas de onboarding con demostraciones de la plataforma, pruebas técnicas y llamadas de seguimiento. Para congresos de varios días con configuraciones audiovisuales complejas, este enfoque de servicio integral es exactamente lo que muchos organizadores necesitan y esperan.</p>
-
-                    <p>Pero eso hace que el uso de la traducción en vivo por IA como sistema de respaldo sea muy difícil de justificar económicamente.</p>
-
-                    <p>Si contratar un sistema de interpretación con IA implica programar una sesión de onboarding, esperar a que te asignen un project manager, pagar una tarifa de configuración y coordinar que un técnico remoto se conecte una hora antes del inicio del evento, entonces ese sistema ya ha dejado de ser una solución de contingencia realista. No estás contratando una salvaguarda: estás comprometiéndote con una duplicación del servicio principal, con su propio plazo de preparación, personal y costes.</p>
-
-                    <p>Algunos proveedores añaden tarifas de implementación u onboarding además del coste básico del servicio, y otros exigen suscripciones anuales como requisito de entrada, lo que hace que acceder a la plataforma para un único evento no sea sencillo. Quizá esto tenga sentido para el mercado al que se dirigen, pero es incompatible con la idea de un sistema en espera que solo se activará si realmente hiciera falta.</p>
-
-
-                    <h2 id="nubart-approach">Un enfoque diferente: pruébalo hoy, úsalo esta misma noche</h2>
-
-                    <p><a href="../traduccion-simultanea-ia/">Nubart TRANSLATE</a> aborda el problema de otra manera. Sin hardware. Sin técnico presencial. Sin project manager asignado a tu evento. El ponente utiliza un navegador desde cualquier dispositivo e inicia sesión con sus credenciales. El público escanea un código QR con su móvil. Ese es todo el proceso de configuración.</p>
-
-                    <p>La prueba gratuita te da acceso al sistema real, no a un entorno de demostración. El código QR y el acceso del ponente que utilizas durante la prueba son los mismos que vas a emplear una vez hagas el pedido. Puedes imprimir el código con antelación. No hay que reconfigurar ni reinstalar nada, ni tampoco crear una nueva sesión. En la práctica, esto significa que la configuración que pruebas en tu acceso gratuito es exactamente la misma que utilizarás el día del evento: no hay nada nuevo que tengas que aprender.</p>
-
-                    <p>El modelo de precios es pay-as-you-go, por día de evento. No se requiere suscripción anual ni tarifa de configuración. Una vez superado el plazo de cancelación de 7 días, el importe se aplica independientemente de si el sistema se utilizó durante el evento o no. Eso se debe a que el servicio ya ha sido configurado y reservado para ti, y te permite presupuestar tu salvaguarda sin sorpresas.</p>
-
-                    <p>En la práctica, la configuración más resiliente combina ambos enfoques: intérpretes humanos como canal principal y la interpretación con IA como respaldo, ya sea para combinaciones lingüísticas adicionales o para el caso de que falle el canal principal. Ese era exactamente el escenario que tenía en mente el organizador japonés: solicitar una prueba, comprobar la combinación de idiomas, realizar el pedido y dejarlo preparado. Si los intérpretes llegan sin problemas, el evento sigue según lo previsto. Si no llegan, el plan B está listo para activarse sin depender de nadie más.</p>
-
-
-                    <h2 id="how-to-plan">Cómo prepararlo correctamente</h2>
-
-                    <p>Si estás organizando un evento que depende de intérpretes humanos —especialmente para combinaciones lingüísticas poco habituales o cuando los intérpretes deben viajar internacionalmente—, hay una forma sensata de protegerte.</p>
-
-                    <p>Solicita la prueba de Nubart TRANSLATE con suficiente antelación. Utiliza los 30 minutos gratuitos para probar exactamente la combinación lingüística que necesitas. Comprueba que la configuración de audio funciona en tu recinto o con tu sistema de micrófonos. Si el resultado cumple tus expectativas, encontrarás el botón de pedido directamente en el enlace que recibes para la prueba. Haz el pedido enseguida y, si ya los tienes disponibles, comparte también los materiales del evento: agenda, biografías de los ponentes, resúmenes temáticos. Esto proporciona a la IA el contexto necesario para que esté bien preparada. Si todavía no dispones de esos materiales, puedes subirlos más adelante desde tu área de cliente, en la sección “Assets”: nuestro equipo recibirá una notificación y los preparará para tu evento. Envíalos lo antes posible. No podemos garantizar que se incluya el material recibido menos de 12 horas antes del inicio del evento. Para eventos que empiezan en fin de semana o festivo, o la mañana siguiente a uno, el plazo es de 36 horas (hora local del evento).</p>
-
-                    <p>Después, simplemente déjalo todo preparado. Probablemente no lo necesitarás. Pero si finalmente hace falta, el sistema ya estará configurado, el código QR ya estará impreso o listo para compartir y los ponentes ya sabrán cómo iniciar sesión. Activarlo el día del evento llevará solo unos minutos.</p>
-
-                    <p>La escasez de intérpretes es una limitación real. Las interrupciones en los viajes son impredecibles. Incorporar un plan de contingencia a la organización de tu evento no es una precaución excesiva: es una muestra de profesionalidad para con tu audiencia internacional. En IT y en la gestión profesional de eventos, este tipo de planificación suele describirse en términos como redundancia o failover: garantizar que un servicio crítico siga disponible cuando uno de sus componentes falla. Exactamente la misma lógica puede aplicarse a la interpretación.</p>
-
-
-                </div>
-
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="instrucciones-nubart-translate.html" target="_blank" rel="noopener">Instrucciones</a>
+                <a href="./#faq">Preguntas frecuentes</a>
+                <a href="./#pricing">Precios</a>
+                <a class="nb-product-nav__extra" href="terminos-y-condiciones.html">Términos</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">Comienza tu prueba gratuita</a>
             </div>
         </div>
-    </section>
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlín<br>
-
-                            <strong>E-mail:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i
-                                    class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nub_art" class="twitter" target="_blank"><i
-                                    class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i
-                                    class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Ruta de navegación">
+                    <a class="nb-link" href="../">Inicio</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">Blog de Nubart</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Plan de contingencia para la interpretación simultánea</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Qué hacer cuando los intérpretes no llegan a tu evento</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Rosa Sala</strong><br>CEO de Nubart</p>
                 </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Enlaces útiles</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contacto.html">Contacto</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../aviso-legal.html" rel="nofollow">Aviso
-                            legal</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="terminos-y-condiciones.html" rel="nofollow">Términos y Condiciones - Nubart TRANSLATE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../politica-privacidad.html" rel="nofollow">Política
-                            de privacidad</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencias de
-                            cookies</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a
-                                nuestro boletín de noticias</a>
-                        </li>
-
-                    </ul>
-                </div>
-
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+<figure class="nb-article__figure nb-article__cover">
+<img src="../../assets/img/blog/cover-interpreter-shortage-backup.webp" width="1000" height="500" alt="Sala de conferencias vacía con equipos de interpretación simultánea, representando el riesgo de que los intérpretes no lleguen al evento." fetchpriority="high">
+</figure>
+<p class="nb-lede nb-article__intro">Encontrar un intérprete simultáneo es difícil. Encontrarlo para combinaciones lingüísticas poco habituales es todo un reto. Encontrarlo con poca antelación es casi imposible. Y luego está el riesgo de que, por enfermedad, huelgas o problemas de tráfico, no llegue a tiempo al evento. Esto es lo que la traducción en tiempo real impulsada por IA puede hacer por ti cuando falla la interpretación humana, y por qué no todos los sistemas de IA son igual de adecuados como solución de respaldo.</p>
+            </div>
+            <div class="nb-article__body">
+<h2 id="shortage">La escasez de intérpretes no es un caso aislado</h2>
+<p>Cualquiera que haya organizado una conferencia multilingüe sabe que encontrar intérpretes simultáneos no es una tarea sencilla, especialmente para combinaciones lingüísticas menos comunes. Son profesionales altamente especializados que suelen tener la agenda completa. Para pares de idiomas poco habituales, como japonés-finés o árabe-polaco, el número de intérpretes cualificados y disponibles es realmente reducido.</p>
+<p>La demanda de eventos multilingües sigue creciendo, impulsada por la globalización y por los formatos híbridos, que facilitan la participación de ponentes y audiencias internacionales. Muchos organizadores de eventos informan de crecientes dificultades para asegurar intérpretes, especialmente para combinaciones lingüísticas poco comunes, y en algunos mercados la oferta apenas logra seguir el ritmo de la demanda. El resultado es que organizar la interpretación para este tipo de eventos se ha convertido en un ejercicio logístico que comienza meses antes de la fecha del evento y que, aun así, sigue implicando riesgos.</p>
+<p>Las combinaciones lingüísticas raras casi siempre se gestionan mediante una técnica llamada <em>interpretación por relé</em> (o <em>relais</em>): una cabina interpreta del finés al inglés y una segunda cabina toma esa señal para traducirla al idioma de destino. Dado que los intérpretes simultáneos siempre trabajan en parejas y se turnan cada 15 o 30 minutos para gestionar la carga cognitiva, un sistema relé implica coordinar no solo a dos personas, sino a dos equipos completos. Es una práctica profesional estándar, pero multiplica considerablemente el riesgo: una sola cancelación en cualquiera de las dos cabinas puede romper toda la cadena.</p>
+<p>El riesgo relacionado con los desplazamientos también ha cambiado en los últimos años. Muchos intérpretes simultáneos trabajan ahora en remoto, desde sus casas o estudios, enviando su interpretación directamente al sistema de audio del evento. Este modelo de <em>Remote Simultaneous Interpretation</em> (RSI) elimina vuelos y logística hotelera. Pero introduce otro tipo de fragilidad: un corte de internet en la ubicación del intérprete, un fallo del router o un apagón pueden interrumpir la señal con la misma eficacia que antes lo hacía perder un vuelo de conexión.</p>
+<h2 id="when-things-go-wrong">Cuando las cosas salen mal: el verdadero riesgo para tu evento</h2>
+<p>Una huelga en un aeropuerto. Un monzón. Un accidente. Una enfermedad repentina la noche anterior… O simplemente <a class="nb-link" href="https://untoday.org/lost-in-interpretation-2/" rel="nofollow">un intérprete que se pierde en los pasillos de la ONU</a>. No son escenarios exóticos. Ocurren. Y cuando ocurren, el organizador del evento se enfrenta a una situación para la que ninguna planificación prepara del todo: un evento que empieza en pocas horas, una audiencia que espera acceso multilingüe y ningún intérprete disponible.</p>
+<p>Un caso reciente en Japón ilustra bien el problema. Un organizador ya había contratado intérpretes humanos para una gran conferencia, pero le preocupaba qué ocurriría si algún problema interrumpía su viaje. Empezó entonces a estudiar el uso de un sistema de traducción por IA como solución de respaldo, algo que solo tendría que activar si los intérpretes no conseguían llegar. Cuando pidió presupuesto a un proveedor de interpretación con IA, le dijeron que el servicio requería enviar personal al lugar para la configuración. Solo el coste y la complejidad de eso ya hacían que la solución resultara poco práctica como salvaguarda. En esencia, habría tenido que pagar el precio completo de un servicio principal simplemente para disponer de una red de seguridad que esperaba no tener que usar nunca.</p>
+<p>La póliza de seguro no puede costar lo mismo que aquello que asegura.</p>
+<h2 id="ai-backup">¿Puede realmente la interpretación con IA servir como sistema de salvaguarda?</h2>
+<p>Sí. La interpretación simultánea mediante IA ha madurado enormemente en los últimos años. <a class="nb-link" href="expectativas-interpretacion-ia-vs-humana.html">La calidad no es idéntica a la de un intérprete humano experimentado</a> trabajando en su área de especialización, pero sí es profesional, en tiempo real y, en muchos casos, más que suficiente para garantizar que una audiencia multilingüe pueda seguir el evento en lugar de quedarse en silencio sin entender nada. Eso es exactamente lo que debe hacer un sistema de respaldo.</p>
+<p>Es importante tener esto en cuenta desde el principio: no todos los idiomas están todavía disponibles para la interpretación simultánea con IA. <a class="nb-link" href="../traduccion-simultanea-ia/">Nubart TRANSLATE</a> cubre actualmente más de 35 idiomas, y la lista sigue creciendo a medida que madura la tecnología subyacente. Si tu evento incluye una lengua minoritaria, merece la pena confirmar la disponibilidad antes de confiar en la traducción simultánea por IA como plan de contingencia.</p>
+<p>Si tienes tiempo para compartir documentos contextuales antes del evento – agenda, notas de los ponentes, materiales técnicos –, la IA podrá adaptarse mejor al vocabulario específico de tu evento. Pero esa es la diferencia entre un resultado bueno y uno muy bueno, no entre que funcione o no funcione. Si se trata únicamente de tener un plan B, puedes activarlo tal cual y tenerlo operativo de inmediato.</p>
+<h2 id="onboarding-problem">El problema del onboarding: por qué la mayoría de las herramientas de IA no están pensadas para esto</h2>
+<p>Muchos productos en este sector muestran una limitación importante para utilizarlos como simple sistema de contingencia.</p>
+<p>Varios de los actores consolidados de este mercado han construido sus productos alrededor de un modelo de servicios gestionados. Asignan un encargado de proyecto a cada evento. Ya sea de forma presencial o remota, asignan técnicos para configurar y supervisar la sesión. Ofrecen programas de onboarding con demostraciones de la plataforma, pruebas técnicas y llamadas de seguimiento. Para congresos de varios días con configuraciones audiovisuales complejas, este enfoque de servicio integral es exactamente lo que muchos organizadores necesitan y esperan.</p>
+<p>Pero eso hace que el uso de la traducción en vivo por IA como sistema de respaldo sea muy difícil de justificar económicamente.</p>
+<p>Si contratar un sistema de interpretación con IA implica programar una sesión de onboarding, esperar a que te asignen un project manager, pagar una tarifa de configuración y coordinar que un técnico remoto se conecte una hora antes del inicio del evento, entonces ese sistema ya ha dejado de ser una solución de contingencia realista. No estás contratando una salvaguarda: estás comprometiéndote con una duplicación del servicio principal, con su propio plazo de preparación, personal y costes.</p>
+<p>Algunos proveedores añaden tarifas de implementación u onboarding además del coste básico del servicio, y otros exigen suscripciones anuales como requisito de entrada, lo que hace que acceder a la plataforma para un único evento no sea sencillo. Quizá esto tenga sentido para el mercado al que se dirigen, pero es incompatible con la idea de un sistema en espera que solo se activará si realmente hiciera falta.</p>
+<h2 id="nubart-approach">Un enfoque diferente: pruébalo hoy, úsalo esta misma noche</h2>
+<p><a class="nb-link" href="../traduccion-simultanea-ia/">Nubart TRANSLATE</a> aborda el problema de otra manera. Sin hardware. Sin técnico presencial. Sin project manager asignado a tu evento. El ponente utiliza un navegador desde cualquier dispositivo e inicia sesión con sus credenciales. El público escanea un código QR con su móvil. Ese es todo el proceso de configuración.</p>
+<p>La prueba gratuita te da acceso al sistema real, no a un entorno de demostración. El código QR y el acceso del ponente que utilizas durante la prueba son los mismos que vas a emplear una vez hagas el pedido. Puedes imprimir el código con antelación. No hay que reconfigurar ni reinstalar nada, ni tampoco crear una nueva sesión. En la práctica, esto significa que la configuración que pruebas en tu acceso gratuito es exactamente la misma que utilizarás el día del evento: no hay nada nuevo que tengas que aprender.</p>
+<p>El modelo de precios es pay-as-you-go, por día de evento. No se requiere suscripción anual ni tarifa de configuración. Una vez superado el plazo de cancelación de 7 días, el importe se aplica independientemente de si el sistema se utilizó durante el evento o no. Eso se debe a que el servicio ya ha sido configurado y reservado para ti, y te permite presupuestar tu salvaguarda sin sorpresas.</p>
+<p>En la práctica, la configuración más resiliente combina ambos enfoques: intérpretes humanos como canal principal y la interpretación con IA como respaldo, ya sea para combinaciones lingüísticas adicionales o para el caso de que falle el canal principal. Ese era exactamente el escenario que tenía en mente el organizador japonés: solicitar una prueba, comprobar la combinación de idiomas, realizar el pedido y dejarlo preparado. Si los intérpretes llegan sin problemas, el evento sigue según lo previsto. Si no llegan, el plan B está listo para activarse sin depender de nadie más.</p>
+<h2 id="how-to-plan">Cómo prepararlo correctamente</h2>
+<p>Si estás organizando un evento que depende de intérpretes humanos – especialmente para combinaciones lingüísticas poco habituales o cuando los intérpretes deben viajar internacionalmente –, hay una forma sensata de protegerte.</p>
+<p>Solicita la prueba de Nubart TRANSLATE con suficiente antelación. Utiliza los 30 minutos gratuitos para probar exactamente la combinación lingüística que necesitas. Comprueba que la configuración de audio funciona en tu recinto o con tu sistema de micrófonos. Si el resultado cumple tus expectativas, encontrarás el botón de pedido directamente en el enlace que recibes para la prueba. Haz el pedido enseguida y, si ya los tienes disponibles, comparte también los materiales del evento: agenda, biografías de los ponentes, resúmenes temáticos. Esto proporciona a la IA el contexto necesario para que esté bien preparada. Si todavía no dispones de esos materiales, puedes subirlos más adelante desde tu área de cliente, en la sección “Assets”: nuestro equipo recibirá una notificación y los preparará para tu evento. Envíalos lo antes posible. No podemos garantizar que se incluya el material recibido menos de 12 horas antes del inicio del evento. Para eventos que empiezan en fin de semana o festivo, o la mañana siguiente a uno, el plazo es de 36 horas (hora local del evento).</p>
+<p>Después, simplemente déjalo todo preparado. Probablemente no lo necesitarás. Pero si finalmente hace falta, el sistema ya estará configurado, el código QR ya estará impreso o listo para compartir y los ponentes ya sabrán cómo iniciar sesión. Activarlo el día del evento llevará solo unos minutos.</p>
+<p>La escasez de intérpretes es una limitación real. Las interrupciones en los viajes son impredecibles. Incorporar un plan de contingencia a la organización de tu evento no es una precaución excesiva: es una muestra de profesionalidad para con tu audiencia internacional. En IT y en la gestión profesional de eventos, este tipo de planificación suele describirse en términos como redundancia o failover: garantizar que un servicio crítico siga disponible cuando uno de sus componentes falla. Exactamente la misma lógica puede aplicarse a la interpretación.</p>
             </div>
         </div>
-    </div>
-
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Todos los derechos reservados
+    </article>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nub_art" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Enlaces útiles</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../es/contacto.html">Contacto</a></li>
+                    <li><a href="../../es/aviso-legal.html" rel="nofollow">Aviso legal</a></li>
+                    <li><a href="terminos-y-condiciones.html" rel="nofollow">Términos y Condiciones - Nubart TRANSLATE</a></li>
+                    <li><a href="../../es/politica-privacidad.html" rel="nofollow">Política de privacidad</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencias de cookies</button></li>
+                    <li><a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a nuestro boletín de noticias</a></li>
+                </ul>
+            </nav>
         </div>
-
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Todos los derechos reservados</p>
     </div>
-</footer><!-- End Footer -->
+    <a href="#top" class="nb-back-top" aria-label="Volver arriba" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=16" defer></script>
 
 <!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es');
-    });
-</script>
 </body>
 </html>

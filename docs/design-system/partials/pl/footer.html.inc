@@ -16,8 +16,10 @@
                 <ul class="nb-footer__links" role="list">
                     <li><a href="{{root}}pl/kontakt.html"{{current_contact}}>Kontakt</a></li>
                     <li><a href="{{root}}pl/nota-prawna.html" rel="nofollow">Nota prawna</a></li>
-                    <li><a href="{{root}}pl/polityka-prywatnosci.html" rel="nofollow">Strona internetowa z polityką prywatności</a></li>
+                    <li><a href="{{terms_path}}" rel="nofollow">{{terms_label}}</a></li>
+                    <li><a href="{{root}}pl/polityka-prywatnosci.html" rel="nofollow">Polityka prywatności</a></li>
                     <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencje dotyczące plików cookie</button></li>
+                    <li><a href="https://share.hsforms.com/1MTASE5HyTbyJ6hDnkGFg0Q1g33q" rel="nofollow">Zapisz się do naszego newslettera</a></li>
                 </ul>
             </nav>
         </div>

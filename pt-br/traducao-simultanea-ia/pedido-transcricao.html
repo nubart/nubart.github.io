@@ -10,43 +10,31 @@
   <!-- Icons -->
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
-  <!-- CSS -->
-  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-  <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-
-  <style>
-    /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-    @media print {
-      @page { size: A4 portrait; margin: 2cm; }
-      /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-         while keeping each individual item from being split mid-line. */
-      .content-area ol { page-break-inside: auto; }
-      .content-area ol li { page-break-inside: avoid; }
-    }
-  </style>
+  <link href="../../assets/css/nubart.css?v=17" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
-        🖨️ Imprimir documento
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        Imprimir documento
       </button>
-      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
+      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
     </div>
 
     <h1>AUTORIZAÇÃO PARA O DOCUMENTO PÓS-EVENTO</h1>
-    <p><strong>Serviço:</strong> Nubart TRANSLATE</p>
-    <p><strong>Versão do documento:</strong> 1.1 &mdash; Novembro de 2026</p>
+    <div class="nb-document__meta">
+      <p><strong>Serviço:</strong> Nubart TRANSLATE</p>
+      <p><strong>Versão do documento:</strong> 1.1 – Novembro de 2026</p>
+    </div>
 
-    <div class="alert alert-warning my-4">
+    <div class="nb-document__notice">
       <p><strong>Leia este documento com atenção antes de assiná-lo.</strong> Esta Autorização documenta uma instrução específica do Cliente enquanto responsável pelo tratamento à Nubart enquanto operadora de dados, habilitando atividades de processamento adicionais fora do escopo padrão do Acordo de Tratamento de Dados existente. Ao assinar, o Cliente confirma que está autorizado a aceitar todas as condições aqui estabelecidas.</p>
-      <p class="mb-0">Clientes cujos fluxos de trabalho exijam transcrições de forma recorrente, arquivamento ou documentação pós-evento devem considerar plataformas de transcrição dedicadas, projetadas especificamente para retenção persistente de conteúdo e produção de documentos.</p>
+      <p>Clientes cujos fluxos de trabalho exijam transcrições de forma recorrente, arquivamento ou documentação pós-evento devem considerar plataformas de transcrição dedicadas, projetadas especificamente para retenção persistente de conteúdo e produção de documentos.</p>
     </div>
 
     <h2>1. CONTEXTO</h2>
@@ -61,18 +49,18 @@
 
     <h2>2. DETALHES DO EVENTO</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--event">
       <p><strong>Cliente (responsável pelo tratamento):</strong> _________________________________</p>
       <p><strong>Data(s) do evento:</strong> _________________________________</p>
       <p><strong>Idioma(s) de origem:</strong> _________________________________</p>
-      <p class="mb-0"><strong>Idioma(s) de destino para o Documento Pós-Evento:</strong> _________________________________</p>
+      <p><strong>Idioma(s) de destino para o Documento Pós-Evento:</strong> _________________________________</p>
     </div>
 
     <h2>3. RECONHECIMENTOS DO CLIENTE</h2>
 
-    <p>Ao assinar esta Autorização, o Cliente confirma, enquanto responsável pelo tratamento, cada um dos seguintes pontos:</p>
+    <p class="nb-document__section-lead">Ao assinar esta Autorização, o Cliente confirma, enquanto responsável pelo tratamento, cada um dos seguintes pontos:</p>
 
-    <div class="bg-light p-4 my-3">
+    <div class="nb-document__panel nb-document__panel--acknowledgements">
       <ol>
         <li><strong>Solicitação explícita e base jurídica.</strong> O Cliente solicita expressamente que a Nubart elabore um Documento Pós-Evento para o evento identificado na Seção 2. O Cliente confirma que essa solicitação é uma instrução documentada e que possui uma base jurídica válida para este processamento nos termos da legislação de proteção de dados que lhe é aplicável.</li>
 
@@ -86,7 +74,7 @@
 
         <li><strong>Conteúdo de sessões de teste.</strong> O Cliente reconhece que os dados brutos do evento podem conter conteúdo de sessões de teste técnico realizadas antes ou depois do evento. A Nubart fará esforços razoáveis para excluir conteúdo de teste identificável.</li>
 
-        <li><strong>Responsabilidade.</strong> A responsabilidade da Nubart em relação ao Documento Pós-Evento é regida pela <a href="termos-e-condicoes.html#section-9">Seção 9 dos Termos e Condições</a>. O Cliente é responsável pelas finalidades para as quais utilizar o Documento Pós-Evento.</li>
+        <li><strong>Responsabilidade.</strong> A responsabilidade da Nubart em relação ao Documento Pós-Evento é regida pela <a class="nb-link" href="termos-e-condicoes.html#section-9">Seção 9 dos Termos e Condições</a>. O Cliente é responsável pelas finalidades para as quais utilizar o Documento Pós-Evento.</li>
 
         <li><strong>Poder para dar instruções.</strong> O Cliente está devidamente autorizado a dar instruções à Nubart no âmbito desta Autorização.</li>
 
@@ -105,10 +93,10 @@
 
     <h2>5. ASSINATURA</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--signature">
       <p>Ao assinar abaixo, o Cliente confirma que leu e compreendeu esta Autorização na íntegra, que aceita todos os reconhecimentos da Seção 3 enquanto responsável pelo tratamento, e que está autorizado a dar esta instrução à Nubart.</p>
 
-      <div class="my-4">
+      <div class="nb-document__signature-lines">
         <p><strong>Em nome do Cliente (responsável pelo tratamento):</strong></p>
         <p>Nome completo: _________________________________</p>
         <p>Função: _________________________________</p>
@@ -117,31 +105,26 @@
         <p>Assinatura: _________________________________</p>
       </div>
 
-      <div class="bg-white p-3 mt-4 rounded">
-        <h3 class="mt-0">Enviar o formulário preenchido para:</h3>
-        <ul class="mb-0">
+      <div class="nb-document__panel nb-document__panel--submission">
+        <h3>Enviar o formulário preenchido para:</h3>
+        <ul>
           <li>Nubart GmbH (clientes fora da Espanha, Itália, Portugal, Brasil, América Latina): <strong>info@nubart.eu</strong></li>
           <li>Digital Tangible SL (clientes na Espanha, Itália, Portugal, Brasil, América Latina): <strong>info@digitaltangible.com</strong></li>
         </ul>
       </div>
     </div>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart TRANSLATE &mdash; Autorização para o Documento Pós-Evento v1.1<br>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – Autorização para o Documento Pós-Evento v1.1<br>
       Nubart GmbH, Berlim, Alemanha &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Espanha<br>
       Este documento faz parte do quadro contratual entre o Cliente e a Nubart e deve ser mantido por ambas as partes.</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-  <a href="./" style="color: #00a7b5; text-decoration: none;">
-    ← Voltar para Nubart TRANSLATE
-  </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← Voltar para Nubart TRANSLATE</a>
 </div>
 
 </body>

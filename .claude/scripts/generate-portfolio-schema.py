@@ -7,7 +7,7 @@ Run from the repository root after adding, removing or editing a customer card o
     python3 .claude/scripts/generate-portfolio-schema.py de/kunden/index.html  # just one of them
 
 What it reads from each card (<div class="... portfolio-item ...">):
-  - the <h3> or <h4> text, split into name and place at the last " - " (or else the last ", ")
+  - the <h2>, <h3> or <h4> text, split into name and place at the last " - " (or else the last ", ")
   - optional overrides on the card div: data-name, data-locality, data-region
     (an empty value, e.g. data-locality="", means "no value")
   - the country, type and product filter classes (filter-spain, filter-castle, filter-sync, ...)
@@ -84,7 +84,7 @@ def main(PAGE):
     BASE, LANG, TEMPLATE, AND = PAGES[PAGE]
     s = open(PAGE, encoding="utf-8").read()
     start = s.index("portfolio-container")
-    cards = re.finditer(r'(<div class="[^"]*\bportfolio-item\b[^"]*"[^>]*>)(.*?<h(?P<level>[34])\b[^>]*>(?P<title>.*?)</h(?P=level)>\s*<p>(?P<caption>.*?)</p>)',
+    cards = re.finditer(r'(<div class="[^"]*\bportfolio-item\b[^"]*"[^>]*>)(.*?<h(?P<level>[234])\b[^>]*>(?P<title>.*?)</h(?P=level)>\s*<p>(?P<caption>.*?)</p>)',
                         s[start:], re.S)
     items, warnings = [], []
     for pos, m in enumerate(cards, 1):

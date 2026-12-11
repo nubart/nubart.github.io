@@ -18,9 +18,15 @@
       card.hidden = !!filter && !card.classList.contains(`filter-${value}`);
       if (!card.hidden) count++;
     }
-    status.textContent = filter
-      ? `${filter.label}: ${count} ${count === 1 ? 'project' : 'projects'}`
-      : `Showing all ${count} projects`;
+    // Localised pages set data-status-all / -one / -few / -many on #customer-filter-status; {n} and {label} are placeholders.
+    // The plural form follows the page language (Intl.PluralRules); 'few' falls back to 'many', and 'one' to the English default.
+    const category = new Intl.PluralRules(document.documentElement.lang || 'en').select(count);
+    const text = filter
+      ? (category === 'one' ? status.dataset.statusOne || '{label}: {n} project'
+        : category === 'few' ? status.dataset.statusFew || status.dataset.statusMany || '{label}: {n} projects'
+        : status.dataset.statusMany || '{label}: {n} projects')
+      : status.dataset.statusAll || 'Showing all {n} projects';
+    status.textContent = text.replace('{label}', filter ? filter.label : '').replace('{n}', count);
   }
 
   function showHash() {

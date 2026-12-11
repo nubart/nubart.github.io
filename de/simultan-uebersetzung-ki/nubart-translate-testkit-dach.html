@@ -21,6 +21,7 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css" rel="stylesheet">
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
@@ -29,20 +30,20 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
-        🖨️ Anleitung drucken (A4 Hochformat)
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> Anleitung drucken (A4 Hochformat)
     </button>
 
     <!-- Header -->
     <div class="page-header">
         <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart" class="nubart-logo">
         <h1>Ihr Zugang zum Nubart TRANSLATE Test</h1>
-        <p class="subtitle">KI-gestützte Simultanübersetzung &mdash; bis zu 30 Minuten, kostenlos</p>
+        <p class="subtitle">KI-gestützte Simultanübersetzung &ndash; bis zu 30 Minuten, kostenlos</p>
     </div>
 
     <!-- Welcome -->
@@ -66,7 +67,7 @@
                 Melden Sie sich hier an, um die Übersetzung zu aktivieren und zu sprechen.
             </p>
 
-            <p class="login-label"><strong>Schritt 1 &mdash; Nur beim ersten Mal: Konto erstellen</strong></p>
+            <p class="login-label"><strong>Schritt 1 &ndash; Nur beim ersten Mal: Konto erstellen</strong></p>
             <div class="login-link-block">
                 <a id="invite-link" href="#" target="_blank" rel="noopener"></a>
             </div>
@@ -84,9 +85,9 @@
 
             <hr style="border-color:#ddd; margin: 12px 0;">
 
-            <p class="login-label"><strong>Schritt 2 &mdash; Jedes Mal: hier anmelden</strong></p>
+            <p class="login-label"><strong>Schritt 2 &ndash; Jedes Mal: hier anmelden</strong></p>
             <div class="login-link-block">
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                     www.nub.art/customer/login
                 </a>
             </div>
@@ -111,7 +112,7 @@
             <p id="demo-url-display"></p>
             <p style="font-size:0.78rem; color:#028a8c; margin-top:10px; font-style:italic;">
                 <i class="bi bi-info-circle me-1"></i>
-                Dies ist Ihr dauerhaft gültiger QR-Code. Wenn Sie eine Bestellung aufgeben, verwenden Ihre Zuhörer genau diesen Code. Wir ändern QR-Codes unserer Kunden nicht — Sie können ihn also bedenkenlos auf langlebigen Materialien abdrucken.
+                Dies ist Ihr dauerhaft gültiger QR-Code. Wenn Sie eine Bestellung aufgeben, verwenden Ihre Zuhörer genau diesen Code. Wir ändern QR-Codes unserer Kunden nicht – Sie können ihn also bedenkenlos auf langlebigen Materialien abdrucken.
             </p>
         </div>
 
@@ -144,7 +145,7 @@
         <div class="trial-tip">
             <i class="bi bi-soundwave tip-icon"></i>
             <div>
-                <strong>Halten Sie die beiden Geräte voneinander entfernt &mdash; oder verwenden Sie Kopfhörer.</strong>
+                <strong>Halten Sie die beiden Geräte voneinander entfernt &ndash; oder verwenden Sie Kopfhörer.</strong>
                 Die KI erfasst alle Geräusche, die sie hört, einschließlich der übersetzten Audiowiedergabe
                 des Zuhörer-Geräts. Befinden sich beide Geräte ohne Kopfhörer nebeneinander, nimmt
                 das Mikrofon des Sprecher-Geräts die Übersetzung auf und beginnt, die bereits übersetzte Audioausgabe erneut zu übersetzen, was zu einer Endlosschleife immer ungenauerer Ergebnisse führt.
@@ -170,8 +171,8 @@
             <i class="bi bi-translate tip-icon"></i>
             <div>
                 <strong>Das Zuhörer-Gerät verwendet standardmäßig die Sprache Ihres Browsers.</strong> Wenn
-                Sprecher und Zuhörer Browser in derselben Sprache verwenden &mdash; was beim Testen sehr
-                häufig vorkommt! &mdash; wiederholt das Zuhörer-Gerät die Worte des Sprechers einfach
+                Sprecher und Zuhörer Browser in derselben Sprache verwenden &ndash; was beim Testen sehr
+                häufig vorkommt! &ndash; wiederholt das Zuhörer-Gerät die Worte des Sprechers einfach
                 in einer KI-Stimme, statt sie zu übersetzen. Bitten Sie den Zuhörer, auf die Sprachauswahl-Schaltfläche <i class="bi bi-translate"></i> zu klicken, um manuell eine andere Sprache
                 auszuwählen. In einem echten Einsatzszenario mit ausländischen Zuhörern tritt
                 dieses Problem nicht auf, da deren Browser bereits auf ihre jeweilige Muttersprache
@@ -187,7 +188,7 @@
                 Eigennamen, Markennamen oder hochspezifischer Fachterminologie ins Stocken geraten.
                 Sollten Ihnen während des Tests solche Fälle auffallen, notieren Sie sie bitte.
                 Wenn Sie eine Bestellung aufgeben, nutzen wir Ihre Liste, um die KI gezielt auf
-                Ihre Inhalte abzustimmen &mdash; damit Ihre Zuhörer von Anfang an die bestmögliche
+                Ihre Inhalte abzustimmen &ndash; damit Ihre Zuhörer von Anfang an die bestmögliche
                 Erfahrung machen.
             </div>
         </div>
@@ -202,7 +203,7 @@
         </div>
         <div class="step-body">
             <p>Öffnen Sie auf dem <span class="role-label role-speaker">Sprecher-Gerät</span>
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                     www.nub.art/customer/login</a> und melden Sie sich an. Beim ersten Login erstellen Sie Ihr Konto über den Registrierungslink oben.</p>
             <ol>
                 <li>Klicken Sie auf <strong>Nubart TRANSLATE</strong>.</li>
@@ -271,7 +272,7 @@
         <div>
             <strong>Vollständige Bedienungsanleitung</strong><br>
             <span style="font-size:0.88rem; color:#555;">Detaillierte Hinweise zu Audio-Setup, Mikrofonoptionen und Best Practices finden Sie hier:</span><br>
-            <a href="https://www.nubart.eu/de/simultan-uebersetzung-ki/anleitung-nubart-translate.html"
+            <a class="nb-link" href="https://www.nubart.eu/de/simultan-uebersetzung-ki/anleitung-nubart-translate.html"
                target="_blank" rel="noopener">
                 nubart.eu &rarr; Nubart TRANSLATE Anleitung
             </a>
@@ -295,7 +296,7 @@
             <p class="rep-title">Business Development (DE und CH)</p>
             <div class="rep-contact">
                 <i class="bi bi-envelope me-1"></i>
-                <a href="mailto:ulrike.kroll@nubart.eu">ulrike.kroll@nubart.eu</a><br>
+                <a class="nb-link" href="mailto:ulrike.kroll@nubart.eu">ulrike.kroll@nubart.eu</a><br>
                 <i class="bi bi-telephone me-1"></i>
                 +49 (0)176 999 823 21
             </div>
@@ -310,9 +311,9 @@
 
     <!-- Footer -->
     <div class="instructions-footer">
-        <p>Fragen? Schreiben Sie uns an <a href="mailto:info@nubart.eu">info@nubart.eu</a>
-            &nbsp;&mdash;&nbsp;
-            <a href="https://www.nubart.eu">www.nubart.eu</a>
+        <p>Fragen? Schreiben Sie uns an <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>
+            &nbsp;&ndash;&nbsp;
+            <a class="nb-link" href="https://www.nubart.eu">www.nubart.eu</a>
         </p>
     </div>
 

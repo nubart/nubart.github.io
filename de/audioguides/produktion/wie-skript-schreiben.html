@@ -171,7 +171,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <title>Audioguide erstellen: So schreiben Sie das Skript für Ihr Museum?</title>
     <meta name="description" content="Einen Audioguide für Ihr Museum erstellen? Das Nubart-Team erklärt, wie Sie ein gutes Skript aufbauen: von der Stationsauswahl über die optimale Länge bis zu O-Tönen von Kuratoren.">
     <meta name="author" content="Nubart">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:description" content="Audioguide erstellen: So schreiben Sie das Skript für Ihr Museum?">
     <meta name="twitter:site" content="@NubartEN">
@@ -207,415 +206,239 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="mask-icon" href="../../../safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
-
-    <!-- Vendor CSS Files -->
-    <link href="../../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-        <link href="../../../assets/css/style.css" rel="stylesheet">
-
-
-
-    <link href="../../../assets/css/custom.css" rel="stylesheet">
-
-
     <link href="../../../assets/css/zoho-lightbox.css" rel="stylesheet">
+    <link href="../../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top" data-nb-form-close="Angebotsformular schließen">
+<a class="nb-skip nb-button" href="#main">Zum Hauptinhalt springen</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../../" class="logo">
-            <img src="../../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown primary-menu">
-                    <a href="#"><span>Produkte</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul style="text-align: left;">
-                        <li>
-                            <a href="../../audioguides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">QR-basierte Multimedia-Audioguides (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="../../personenfuehrungsanlage-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Gruppenführungssystem mit KI-Übersetzung in Echtzeit</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="../../audioguides/fuer-bootsfahrten-und-schiffstouren.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="../../simultan-uebersetzung-ki/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../../audioguides/ar-quiz-spiel.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interaktives AR-Spiel und Quiz für Audioguides</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="https://www.nubart.eu/de/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                <li><a class="nav-link scrollto" href="../../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../ueber-uns.html">Über uns</a></li>
-                        <li><a href="../../kontakt.html">Kontakt zu Nubart</a></li>
-                    </ul>
-                </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
-
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../../">English</a></li>
-                        <li><a href="../../../es/">Español</a></li>
-                        <li><a href="../../../fr/">Français</a></li>
-                        <li><a href="../../../pt-br/">Português</a></li>
-                        <li><a href="../../../nl/">Nederlands</a></li>
-                        <li><a href="../../../it/">Italiano</a></li>
-                        <li><a href="../../../pl/">Polski</a></li>
-                        <li><a href="../../../bg/">български</a></li>
-                        <li><a href="../../../he/">עִברִית</a></li>
-                        <li><a href="../../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i
-                        class="bi bi-headphones product-icon"></i>&nbsp<span>NUBART GUIDE</span></li>
-                <li class="dropdown d-md-none">
-                    <a href="#"><span>Inhaltsproduktion</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="./">Unser Prozess für die Inhaltsproduktion</a></li>
-                        <li><a href="was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
-                    </ul>
-                </li>
-
-                <li class="d-md-none"><a
-                        href="#" onclick="ZohoLightbox.open(); return false;">Angebot
-                    anfordern</a></li>
-
-            </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
-        </nav>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #6ec7ba">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="../../audioguides/" style="font-size: 20px;">
-                        <i class="bi bi-headphones" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>NUBART GUIDE:</b>
-                    </a>
-                </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li class="dropdown secondary-menu" style="margin-right: 22px;">
-                        <a href="#"><span>Anwendungsfälle</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../../audioguides/">Museen</a></li>
-                            <li><a href="../../audioguides/fuer-zoos.html">Zoos & Tiergärten</a></li>
-                            <li><a href="../../audioguides/fuer-bootsfahrten-und-schiffstouren.html">Bootsfahrten
-                                und Schiffstouren</a></li>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../../de/" class="nb-site-header__brand"><img src="../../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – Startseite"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Hauptmenü" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Hauptnavigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkte <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../../de/audioguides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>QR-basierte Multimedia-Audioguides (PWA)</small></span></a></li>
+                            <li><a href="../../../de/personenfuehrungsanlage-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Gruppenführungssystem mit KI-Übersetzung in Echtzeit</small></span></a></li>
+                            <li><a href="../../../de/audioguides/fuer-bootsfahrten-und-schiffstouren.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</small></span></a></li>
+                            <li><a href="../../../de/simultan-uebersetzung-ki/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</small></span></a></li>
+                            <li><a href="../../../de/audioguides/ar-quiz-spiel.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interaktives AR-Spiel und Quiz für Audioguides</small></span></a></li>
+                            <li><a href="../../../de/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</small></span></a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;">
-                        <a href="../../audioguides/multimedia.html">Multimedia-Elemente</a>
-                    </li>
-                    <li class="dropdown" style="margin-right: 22px;">
-                        <a href="#"><span>Content-Produktion</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a href="../../../de/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../../de/ueber-uns.html">Über uns</a></li>
+                            <li><a href="../../../de/kontakt.html">Kontakt zu Nubart</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Sprachen</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../../">English</a></li>
+                            <li><a href="../../../es/">Español</a></li>
+                            <li><a href="../../../fr/">Français</a></li>
+                            <li><a href="../../../pt-br/">Português</a></li>
+                            <li><a href="../../../nl/">Nederlands</a></li>
+                            <li><a href="../../../it/">Italiano</a></li>
+                            <li><a href="../../../pl/">Polski</a></li>
+                            <li><a href="../../../bg/">български</a></li>
+                            <li><a href="../../../he/">עִברִית</a></li>
+                            <li><a href="../../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
+                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart GUIDE</li>
+                <li class="nb-site-nav__mobile">
+                    <details name="nb-site-navigation">
+                        <summary>Content-Produktion <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="./">Unser Produktionsprozess</a></li>
                             <li><a href="was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
                         </ul>
-                    </li>
-                    <li style="margin-right: 22px;">
-                        <a href="../../audioguides/barrierefrei.html">Barrierefreiheit</a>
-                    </li>
-
-                    <li><a class="nav-link scrollto" href="../../kunden/">Kunden</a></li>
-                    <li style="margin-right: 30px;">
-                        <a class="getstarted scrollto"
-                           href="#" onclick="ZohoLightbox.open(); return false;">Angebot anfordern</a>
-                    </li>
-                </ul>
-            </div>
+                    </details>
+                </li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Angebot anfordern</a></li>
+<!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
+</div>
 </header>
-<div class="d-md-none" style="height: 60px;"></div>
-    <section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        
-        <ol>
-            <li><a href="../../">Startseite</a></li>
-            
-            <li><a href="../">Nubart GUIDE</a></li>
-            <li><a href=".">Produktion von Inhalten</a></li>
-            <li>Wie schreibe ich das Skript für einen Museums-Audioguide?</li>
-        </ol>
-    
-    </div>
-</section>
-<!-- End Breadcrumbs -->
-<main id="main">
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <br>
-                    <div>
-
-                        <img src="../../../assets/img/team/nubart-profile.webp" class="img-thumbnail rounded-circle d-none d-lg-block"
-                             style="margin-right:30px;" width="45%" alt="Nubart">
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Nubarts Team</h4>
-                        <p class="nubart-blog-author">Produktion</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-                    <br>
-
-                    <h1>Audioguide erstellen: So schreiben Sie das Skript für Ihr Museum?</h1>
-                    <img src="../../../assets/img/blog/cover-write-script-audioguide.webp" class="img-fluid" alt="Skript für einen Museums-Audioguide schreiben"><br><br>
-
-                    <p class="lead">Das Schreiben eines Skripts für einen Museums-Audioguide wirkt täuschend einfach. Die größte Herausforderung ist nicht das Fachwissen – davon haben Kuratoren reichlich –, sondern die strukturellen und redaktionellen Entscheidungen, die darüber bestimmen, ob die Besucher aufmerksam bleiben oder nach der dritten Station abschalten. Das Produktionsteam von Nubart GUIDE hat Audioguides für Museen in ganz Europa erstellt, und die Fehler, die wir beobachten, wiederholen sich unabhängig von Größe oder Budget der Einrichtung. Die folgenden Empfehlungen aus unserer Produktionspraxis gehen diese Muster direkt an.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;" />
-                    <p>Folgende Punkte sollten bei der Erstellung eines Audioguides u. a. beachtet werden:</p>
-                    <ul>
-                        <li>Wählen Sie Exponate strategisch aus, nicht erschöpfend – vollständige Abdeckung ist nicht das Ziel.</li>
-                        <li>Schreiben Sie fürs Hören, nicht fürs Lesen: gesprochene und geschriebene Sprache folgen unterschiedlichen Regeln.</li>
-                        <li>Nutzen Sie kontextualisierende Tracks, um Räume oder Epochen einzuführen, nicht nur einzelne Objekte.</li>
-                        <li>Nehmen Sie nach Möglichkeit die Stimmen von Kuratoren oder Künstlern auf – eine Authentizität, die kein Skript nachbilden kann.</li>
-                        <li>Halten Sie die Gesamtdauer des Guides bei etwa der Hälfte der durchschnittlichen Besuchszeit.</li>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--dense" aria-label="Nubart GUIDE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="../"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#headphones"/></svg>Nubart GUIDE</a>
+            <div class="nb-product-nav__links" id="secondary-menu-items">
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Anwendungsfälle <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="../../audioguides/">Museen</a></li>
+                        <li><a href="../fuer-zoos.html">Zoos &amp; Tiergärten</a></li>
+                        <li><a href="../fuer-bootsfahrten-und-schiffstouren.html">Bootsfahrten und Schiffstouren</a></li>
                     </ul>
-                    <h2>Wählen Sie die Exponate aus, die im Audioguide erscheinen sollen.</h2>
-                    <p>Selbst wenn Ihr Museum sehr klein ist, wird es nicht möglich (und sicherlich auch nicht wünschenswert) sein, einen Audioguide mit Erklärungen zu <em>allen</em> ausgestellten Objekten zu erstellen. Die Produktion von Audioguides ist teuer, besonders wenn sie in mehreren Sprachen sein soll, und Ihre Besucher könnten sich von zu viel Inhalt überfordert fühlen. Wir empfehlen Ihnen, mit dem Notwendigsten zu beginnen. Bei Bedarf können Sie Ihren Audioguide später jederzeit um neue Stationen und Sprachen erweitern. </p>
-                    <p>Bevor Sie mit dem Schreiben des Skripts für den Audioguide beginnen, müssen Sie eine Liste der Exponate erstellen, die Sie in Ihrem Audioguide vorstellen möchten. Ihre Auswahl ist auch eine indirekte Möglichkeit, die Aufmerksamkeit Ihrer Besucher auf die Werke zu lenken, die Sie besonders hervorheben möchten. Diese Entscheidung ist nicht einfach, aber es gibt einige Kriterien, die Ihnen dabei helfen können:</p>
-                    <ul>
-                        <li>Es handelt sich um ein Objekt von großem historischem oder künstlerischem Wert, d.h. um ein Highlight des Museums, das im Audioguide nicht fehlen darf.</li>
-                        <li>Es ist ein Exponat, dessen Funktion oder Bedeutung ohne Erläuterung schwer zu verstehen wäre. </li>
-                        <li>Es ist ein Stück, das künstlerisch oder historisch nicht sehr bedeutend ist, aber eine Geschichte hat, die es unvergesslich macht.</li>
-                        <li>Es ist ein Stück, das unabhängig von seiner Bedeutung oder seinem Wert viel öffentliche Aufmerksamkeit auf sich zieht.</li>
+                </details>
+                <a class="nb-product-nav__extra" href="../multimedia.html">Multimedia-Elemente</a>
+                <details class="nb-product-nav__extra" name="nb-guide-product">
+                    <summary>Content-Produktion <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                    <ul class="nb-product-nav__panel" role="list">
+                        <li><a href="./">Unser Produktionsprozess</a></li>
+                        <li><a href="was-wir-brauchen.html">Was wir von Ihnen brauchen</a></li>
                     </ul>
-                    <p>Die Anzahl der Objekte auf dieser Liste hängt von verschiedenen Faktoren ab, wie z.B. der Größe des Museums und natürlich dem verfügbaren Budget und der Zeit. </p>
-                    <p>Es ist üblich, dass die Besucher den Werken zu Beginn der Führung viel mehr Aufmerksamkeit schenken, wenn sie noch voller Energie sind und die <a href="https://en.wikipedia.org/wiki/Museum_fatigue" target="blank"><em>Museumsmüdigkeit</em></a> noch nicht ihren Tribut gefordert hat. Wissenschaftliche Studien haben gezeigt, dass Museumsbesucher nach dreißig Minuten ihre Konzentrationsfähigkeit verlieren und es ihnen schwerer fällt, vor einem Objekt zu stehen und einer Erklärung zuzuhören. Wenn Sie es also mit der Anzahl der Objekte im Audioguide übertreiben, laufen Sie Gefahr, Ihr Publikum in den ersten Räumen zu übersättigen und in den letzten Räumen zu überfordern.  </p>
-                    <p>Dreißig Minuten Audioguide entsprechen etwa 15-20 Stationen.</p>
-                    <h2>Bereiten Sie einen Text vor, der gehört und nicht gelesen wird.</h2>
-                    <p>Die Konzentration beim Zuhören ist ganz anders als beim Lesen. Es ist wichtig, während des Schreibens an das zu Hörende zu denken:</p>
-                    <ul>
-                        <li><b>Reduzieren Sie numerische Daten auf das Wesentliche.</b> Die Größe einer Leinwand in Zentimetern ist eine geeignete Zahl für ein Poster neben dem ausgestellten Werk, aber nicht für das Skript eines Audioguides. </li>
-                        <li><b>Lesen Sie Ihren Text laut vor, bevor Sie ihn für gut befinden.</b> Wenn Sie zum Beispiel "Picasso (Malaga 1881 - Mougins 1973)..." schreiben, wird daraus "Picasso, 1881 in Malaga geboren und 1973 in Mougins gestorben...".</li>
-                        <li><b>Vermeiden Sie verschachtelte Sätze.</b>. Kürzen oder trennen Sie Sätze, die schwer zu lesen sind. Wenn es für Sie schon schwierig ist, sie zu lesen, wird es für den Besucher dreimal schwieriger sein, sie zu hören und zu verinnerlichen.</li>
-                        <li><b>Vermeiden Sie Fachjargon oder hochspezialisiertes Vokabular</b>. Die Funktion eines Audioguides besteht darin, das Thema Ihres Museums zu vermitteln und es allen Zielgruppen zugänglich zu machen. Wenn Sie unbedingt einen technischen Begriff verwenden müssen, versuchen Sie, ihn aufzulösen. Zum Beispiel: Statt "Dieses <em>Trompe l'oeil</em> zeigt uns..." sagen Sie besser "Dieses Bild ist ein sogenanntes <em>Trompe l'oeil</em>, eine Form der Malerei, die Dreidimensionalität vortäuscht. Es zeigt uns..." </li>
-                        <li><b>Versuchen Sie, wann immer Sie können, eine Anekdote oder einen amusänten Fakt einzufügen</b>. Das hilft Ihren Besuchern, sich zu konzentrieren und sich an Ihre Ausführungen zu erinnern. </li>
-                        <li><b>Sprechen Sie Ihr Publikum an</b>.   Zum Beispiel: "Haben Sie das Messingstück bemerkt, das aus der Tür dieser Kutsche ragt? Es wurde verwendet für..." ist besser als "Das Messingstück, das aus der Tür dieser Kutsche ragt, wurde verwendet für...".</li>
-
-                    </ul>
-
-                    <h2>Beginnen Sie jeden Track mit einem Haken, nicht mit einem Katalogeintrag.</h2>
-                    <p>Die häufigste Schwäche in Audioguide-Skripten ist nicht die Länge, sondern der Einstieg. Die meisten Tracks beginnen mit einer Identifikation des Objekts oder des Künstlers: „Dieses Gemälde von Caspar David Friedrich zeigt..." — und verlieren den Besucher in den ersten drei Sekunden. Wer gerade eine Treppe hochgestiegen ist und vor einem unbekannten Bild steht, braucht zunächst einen Grund zuzuhören.</p>
-                    <p>Bewährt haben sich Einstiege, die eine Spannung aufbauen: eine unerwartete Tatsache, eine offene Frage, ein Detail, das der Besucher selbst am Objekt überprüfen kann. „Achten Sie auf die kleine Figur am rechten Bildrand. Sie löste bei den ersten Besuchern einen Skandal aus." ist keine dramaturgische Übertreibung — es ist eine einfache Technik, die Aufmerksamkeit für die nächsten neunzig Sekunden sichert.</p>
-                    <p>Das bedeutet nicht, dass jeder Track dramatisch beginnen muss. Bei Objekten mit starker Eigenwirkung — einem monumentalen Exponat, einem bekannten Meisterwerk — reicht oft eine direkte Einladung zur Beobachtung: „Treten Sie einen Schritt zurück und sehen Sie sich das Format an." Entscheidend ist in jedem Fall: Der erste Satz eines Audioguide-Tracks sollte den Besucher zum Beobachten, Vergleichen oder Nachdenken anregen — nicht lediglich einen Sachverhalt referieren.</p>
-                    <h2>Kann man ein Audioguide-Skript mit KI schreiben?</h2>
-                    <p>Die kurze Antwort: ja, mit Einschränkungen, die genau dort liegen, wo Audioguides am anfälligsten sind.</p>
-                    <p>KI-Sprachmodelle produzieren sprachlich korrekte, gut strukturierte Texte — und das ist bei Audioguides zunächst ein Problem. Gut strukturierte Prosa ist oft zu komplex zum Hören: verschachtelte Relativsätze, abstrakte Übergänge, Passivkonstruktionen, die auf dem Papier unauffällig sind, aber gesprochen wie Beton klingen. Ein KI-generierter Entwurf muss fast immer in Bezug auf Satzbau und Rhythmus überarbeitet werden, bevor er sich natürlich anhört.</p>
-                    <p>Ein grundlegenderes Problem liegt darin, dass Sprachmodelle das Exponat selbst nicht sehen. Sie arbeiten mit Beschreibungen, Katalogtexten oder den Informationen, die ihnen zur Verfügung gestellt werden. Dadurch entstehen häufig Texte, die sachlich korrekt wirken, aber keine gezielte Aufmerksamkeit auf konkrete Details des Objekts lenken — genau die Verbindung zwischen dem, was Besucher sehen, und dem, was sie hören, die einen guten Audioguide ausmacht.</p>
-                    <p>Hinzu kommt, dass KI-Modelle dazu neigen, Tracks mit einer Identifikation des Objekts zu eröffnen — genau das Muster, das Besucher in den ersten Sekunden verliert. Und sie irren bei der Länge systematisch in Richtung zu viel: Ein Modell, das auf Vollständigkeit und Verständlichkeit trainiert wurde, hat keinen Instinkt für Museumsermüdung.</p>
-                    <p>Sinnvoll ist KI als Recherche- und Rohentwurfswerkzeug: um schnell einen strukturierten Überblick über ein Exponat zu bekommen, Formulierungsalternativen zu testen oder bei temporären Ausstellungen mit knappem Zeitplan einen Ausgangspunkt zu haben. Die besten Ergebnisse entstehen in unserer Praxis dort, wo KI als Hilfsmittel dient und die eigentliche redaktionelle Arbeit — Kürzung, Rhythmus, Direktansprache des Besuchers — von Personen übernommen wird, die Erfahrung mit Audioguide-Produktionen haben.</p>
-                    <p>Hier geht es ausschließlich um das Schreiben des Skripts. Ob KI auch die Vertonung übernehmen sollte, ist eine eigene Frage — die <a href="pros-und-contras-ki-stimmen.html">Vor- und Nachteile von KI-Stimmen</a> behandeln wir in einem gesonderten Beitrag.</p>
-                    <h2>Ergänzen Sie bei Bedarf die Erläuterungen zu den einzelnen Exponaten durch eine einführende Tonspur.</h2>
-                    <p>Audioguides müssen sich nicht auf die Erläuterung einzelner Exponate beschränken. Manchmal ist auch ein wenig Kontext notwendig. Sie können einführende Tonspuren gestalten, um beispielsweise den Inhalt eines Saales vorzustellen, eine Epoche zu beschreiben oder einen allgemeinen Überblick über den Künstler zu geben, dessen Werk ausgestellt ist. Einführende Inhalte, die nicht an ein bestimmtes Objekt gebunden sind, erfordern in der Regel die größte Konzentration und Aufmerksamkeit des Besuchers. Beschränken Sie sich auf das Wesentliche und versuchen Sie, diese Ergänzungstexte besonders ansprechend und kurz zu halten.</p>
-                    <h2>Ziehen Sie Sprachaufnahmen von Kuratoren und Künstlern in Betracht.</h2>
-                    <p>Dieser Rat gilt immer, ist aber besonders nützlich für temporäre Ausstellungen, wenn die Zeit drängt und es nicht immer möglich ist, wochenlang an einem Drehbuch zu schreiben. O-Töne des Kurators, des Künstlers oder der Museumsleitung sind schnell und einfach zu beschaffen und sorgen für eine Authentizität, die Ihr Publikum zu schätzen weiß.
-                    </p>
-                    <p>Außerdem werden die Kuratoren einer Ausstellung von der breiten Öffentlichkeit oft nicht gebührend wahrgenommen. Viele werden es begrüßen, wenn sie die Möglichkeit haben, ihre besondere Sichtweise in die Konzeption der Ausstellung oder die Auswahl eines bestimmten Werkes einzubringen. </p>
-                    <p>Um O-Töne in anderen Sprachen anbieten zu können, muss der Text mit einer der zahlreichen auf dem Markt erhältlichen Software transkribiert und anschließend in die andere Sprache übersetzt und vertont werden. Um die Authentizität der Originalstimme zu erhalten und den Besuchern deutlich zu machen, dass sie ein Zitat hören, empfehlen wir, die Simultanübersetzung durch einen <a href="https://de.wikipedia.org/wiki/Overdub" target="blank"><em>Overdub</em></a> oder ein <em>Voice-Overlay</em> zu simulieren.</p>
-                    <p>Ob Sie für die Vertonung professionelle Sprecherinnen und Sprecher engagieren oder synthetische Stimmen einsetzen, ist eine eigene Entscheidung. Wie gut <a href="pros-und-contras-ki-stimmen.html">KI-Stimmen für Audioguides</a> inzwischen wirklich sind, wägen wir in einem eigenen Beitrag mit allen Vor- und Nachteilen ab.</p>
-
-
-                    <h2>Berechnen Sie die Dauer des Audioguides</h2>
-
-                    <p>Die Synthese von Informationen ist immer eine Herausforderung, aber eine zu lange Audiospur kann die Besucher überfordern. Was zu Hause kurz erscheint, kann sich im Stehen und in einer Menschenmenge als sehr lang erweisen. </p>
-                    <p>Im Idealfall sollten die Audiotracks für den Audioguide nicht länger als zwei Minuten sein.
-                    </p>
-                    <p><a href="https://vortrags.coach/redezeit-berechnen-wie-viele-woerter-pro-minute-rede-ich/" target="blank">Eine Minute Redezeit entspricht im Deutschen etwa 110 Wörtern</a>. Wir empfehlen Ihnen daher, für jede Station einen Text von maximal 250 Wörtern zu schreiben. </p>
-                    <p>Kein Besucher wird sich alle Tracks Ihres Audioguides hintereinander anhören: Es ist ja gerade einer der Reize eines Audioguides -also eines <em>selbstgeführten</em> Rundgangs- dass der Besucher auswählen kann, über welche Exponate er mehr erfahren möchte. Wenn wir jedoch alle Tracks zusammenzählen, sollte die Gesamtzeit nicht die Dauer überschreiten, die ein Ausstellungsbesuch ohne Audioguide haben würde.</p>
-                    <p>Wahrscheinlich hat Ihr Museum bereits die durchschnittliche Verweildauer der Besucher berechnet: Ein guter Richtwert für die ideale Länge eines Audioguides ist, diese Zeit zu halbieren. Wenn Ihre Besucher also normalerweise eine Stunde in Ihrem Museum verbringen, könnte Ihr Audioguide insgesamt 30 Minuten dauern.</p>
-
-                    <p>Ein gutes Audioguide-Skript zu schreiben ist anspruchsvolle Arbeit. Wenn Sie das lieber Profis überlassen möchten, erfahren Sie, wie <a href="../produktion/">unser Service für die Inhaltsproduktion</a> Skript, Übersetzung und Vertonung übernimmt.</p>
-
-                    <p>Möchten Sie die Produktion mit uns angehen? Welche Materialien und Informationen wir dafür von Ihnen benötigen, lesen Sie unter <a href="was-wir-brauchen.html">Was wir von Ihnen brauchen</a>.</p>
-
-                    <p>Vielleicht interessiert Sie auch unser Beitrag <a href="wie-drehbuch-fuer-kinder-schreiben.html" target="blank"><em>Wie entwickele ich einen Audioguide für Kinder?</em></a></p>
-
-                </div>
+                </details>
+                <a class="nb-product-nav__extra" href="../barrierefrei.html">Barrierefreiheit</a>
+                <a class="nb-product-nav__extra" href="../../kunden/">Kunden</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de" data-nb-zoho="Nubart GUIDE" aria-haspopup="dialog">Angebot anfordern</a>
             </div>
         </div>
-    </section>
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Brotkrumennavigation">
+                    <a class="nb-link" href="../../">Startseite</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../">Nubart GUIDE</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="./">Produktion von Inhalten</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Wie schreibe ich das Skript für einen Museums-Audioguide?</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Audioguide erstellen: So schreiben Sie das Skript für Ihr Museum?</h1>
+                <div class="nb-article__byline">
+                    <img src="../../../assets/img/team/nubart-profile.webp?v=2" width="325" height="325" alt="">
+                    <p><strong>Nubarts Team</strong><br>Produktion</p>
                 </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Nützliche Links</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../../kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../../impressum.html" rel="nofollow">Impressum</a>
-                        </li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../agb.html" rel="nofollow">AGB für Nubart GUIDE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../../datenschutz-web.html" rel="nofollow">Datenschutz</a>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
-
-                    </ul>
-
-                </div>
-
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                    <img src="../../../assets/img/blog/cover-write-script-audioguide.webp" width="1000" height="500" alt="Skript für einen Museums-Audioguide schreiben" fetchpriority="high">
+                </figure>
+                <p class="nb-lede nb-article__intro">Das Schreiben eines Skripts für einen Museums-Audioguide wirkt täuschend einfach. Die größte Herausforderung ist nicht das Fachwissen – davon haben Kuratoren reichlich –, sondern die strukturellen und redaktionellen Entscheidungen, die darüber bestimmen, ob die Besucher aufmerksam bleiben oder nach der dritten Station abschalten. Das Produktionsteam von Nubart GUIDE hat Audioguides für Museen in ganz Europa erstellt, und die Fehler, die wir beobachten, wiederholen sich unabhängig von Größe oder Budget der Einrichtung. Die folgenden Empfehlungen aus unserer Produktionspraxis gehen diese Muster direkt an.</p>
+            </div>
+            <div class="nb-article__body">
+                <br>
+                <br>
+                <p>Folgende Punkte sollten bei der Erstellung eines Audioguides u. a. beachtet werden:</p>
+                <ul>
+                <li>Wählen Sie Exponate strategisch aus, nicht erschöpfend – vollständige Abdeckung ist nicht das Ziel.</li>
+                <li>Schreiben Sie fürs Hören, nicht fürs Lesen: gesprochene und geschriebene Sprache folgen unterschiedlichen Regeln.</li>
+                <li>Nutzen Sie kontextualisierende Tracks, um Räume oder Epochen einzuführen, nicht nur einzelne Objekte.</li>
+                <li>Nehmen Sie nach Möglichkeit die Stimmen von Kuratoren oder Künstlern auf – eine Authentizität, die kein Skript nachbilden kann.</li>
+                <li>Halten Sie die Gesamtdauer des Guides bei etwa der Hälfte der durchschnittlichen Besuchszeit.</li>
+                </ul>
+                <h2>Wählen Sie die Exponate aus, die im Audioguide erscheinen sollen.</h2>
+                <p>Selbst wenn Ihr Museum sehr klein ist, wird es nicht möglich (und sicherlich auch nicht wünschenswert) sein, einen Audioguide mit Erklärungen zu <em>allen</em> ausgestellten Objekten zu erstellen. Die Produktion von Audioguides ist teuer, besonders wenn sie in mehreren Sprachen sein soll, und Ihre Besucher könnten sich von zu viel Inhalt überfordert fühlen. Wir empfehlen Ihnen, mit dem Notwendigsten zu beginnen. Bei Bedarf können Sie Ihren Audioguide später jederzeit um neue Stationen und Sprachen erweitern. </p>
+                <p>Bevor Sie mit dem Schreiben des Skripts für den Audioguide beginnen, müssen Sie eine Liste der Exponate erstellen, die Sie in Ihrem Audioguide vorstellen möchten. Ihre Auswahl ist auch eine indirekte Möglichkeit, die Aufmerksamkeit Ihrer Besucher auf die Werke zu lenken, die Sie besonders hervorheben möchten. Diese Entscheidung ist nicht einfach, aber es gibt einige Kriterien, die Ihnen dabei helfen können:</p>
+                <ul>
+                <li>Es handelt sich um ein Objekt von großem historischem oder künstlerischem Wert, d.h. um ein Highlight des Museums, das im Audioguide nicht fehlen darf.</li>
+                <li>Es ist ein Exponat, dessen Funktion oder Bedeutung ohne Erläuterung schwer zu verstehen wäre. </li>
+                <li>Es ist ein Stück, das künstlerisch oder historisch nicht sehr bedeutend ist, aber eine Geschichte hat, die es unvergesslich macht.</li>
+                <li>Es ist ein Stück, das unabhängig von seiner Bedeutung oder seinem Wert viel öffentliche Aufmerksamkeit auf sich zieht.</li>
+                </ul>
+                <p>Die Anzahl der Objekte auf dieser Liste hängt von verschiedenen Faktoren ab, wie z.B. der Größe des Museums und natürlich dem verfügbaren Budget und der Zeit. </p>
+                <p>Es ist üblich, dass die Besucher den Werken zu Beginn der Führung viel mehr Aufmerksamkeit schenken, wenn sie noch voller Energie sind und die <a class="nb-link" href="https://en.wikipedia.org/wiki/Museum_fatigue" target="_blank" rel="noopener"><em>Museumsmüdigkeit</em></a> noch nicht ihren Tribut gefordert hat. Wissenschaftliche Studien haben gezeigt, dass Museumsbesucher nach dreißig Minuten ihre Konzentrationsfähigkeit verlieren und es ihnen schwerer fällt, vor einem Objekt zu stehen und einer Erklärung zuzuhören. Wenn Sie es also mit der Anzahl der Objekte im Audioguide übertreiben, laufen Sie Gefahr, Ihr Publikum in den ersten Räumen zu übersättigen und in den letzten Räumen zu überfordern.  </p>
+                <p>Dreißig Minuten Audioguide entsprechen etwa 15-20 Stationen.</p>
+                <h2>Bereiten Sie einen Text vor, der gehört und nicht gelesen wird.</h2>
+                <p>Die Konzentration beim Zuhören ist ganz anders als beim Lesen. Es ist wichtig, während des Schreibens an das zu Hörende zu denken:</p>
+                <ul>
+                <li><b>Reduzieren Sie numerische Daten auf das Wesentliche.</b> Die Größe einer Leinwand in Zentimetern ist eine geeignete Zahl für ein Poster neben dem ausgestellten Werk, aber nicht für das Skript eines Audioguides. </li>
+                <li><b>Lesen Sie Ihren Text laut vor, bevor Sie ihn für gut befinden.</b> Wenn Sie zum Beispiel "Picasso (Malaga 1881 - Mougins 1973)..." schreiben, wird daraus "Picasso, 1881 in Malaga geboren und 1973 in Mougins gestorben...".</li>
+                <li><b>Vermeiden Sie verschachtelte Sätze.</b>. Kürzen oder trennen Sie Sätze, die schwer zu lesen sind. Wenn es für Sie schon schwierig ist, sie zu lesen, wird es für den Besucher dreimal schwieriger sein, sie zu hören und zu verinnerlichen.</li>
+                <li><b>Vermeiden Sie Fachjargon oder hochspezialisiertes Vokabular</b>. Die Funktion eines Audioguides besteht darin, das Thema Ihres Museums zu vermitteln und es allen Zielgruppen zugänglich zu machen. Wenn Sie unbedingt einen technischen Begriff verwenden müssen, versuchen Sie, ihn aufzulösen. Zum Beispiel: Statt "Dieses <em>Trompe l'oeil</em> zeigt uns..." sagen Sie besser "Dieses Bild ist ein sogenanntes <em>Trompe l'oeil</em>, eine Form der Malerei, die Dreidimensionalität vortäuscht. Es zeigt uns..." </li>
+                <li><b>Versuchen Sie, wann immer Sie können, eine Anekdote oder einen amusänten Fakt einzufügen</b>. Das hilft Ihren Besuchern, sich zu konzentrieren und sich an Ihre Ausführungen zu erinnern. </li>
+                <li><b>Sprechen Sie Ihr Publikum an</b>.   Zum Beispiel: "Haben Sie das Messingstück bemerkt, das aus der Tür dieser Kutsche ragt? Es wurde verwendet für..." ist besser als "Das Messingstück, das aus der Tür dieser Kutsche ragt, wurde verwendet für...".</li>
+                </ul>
+                <h2>Beginnen Sie jeden Track mit einem Haken, nicht mit einem Katalogeintrag.</h2>
+                <p>Die häufigste Schwäche in Audioguide-Skripten ist nicht die Länge, sondern der Einstieg. Die meisten Tracks beginnen mit einer Identifikation des Objekts oder des Künstlers: „Dieses Gemälde von Caspar David Friedrich zeigt..." – und verlieren den Besucher in den ersten drei Sekunden. Wer gerade eine Treppe hochgestiegen ist und vor einem unbekannten Bild steht, braucht zunächst einen Grund zuzuhören.</p>
+                <p>Bewährt haben sich Einstiege, die eine Spannung aufbauen: eine unerwartete Tatsache, eine offene Frage, ein Detail, das der Besucher selbst am Objekt überprüfen kann. „Achten Sie auf die kleine Figur am rechten Bildrand. Sie löste bei den ersten Besuchern einen Skandal aus." ist keine dramaturgische Übertreibung – es ist eine einfache Technik, die Aufmerksamkeit für die nächsten neunzig Sekunden sichert.</p>
+                <p>Das bedeutet nicht, dass jeder Track dramatisch beginnen muss. Bei Objekten mit starker Eigenwirkung – einem monumentalen Exponat, einem bekannten Meisterwerk – reicht oft eine direkte Einladung zur Beobachtung: „Treten Sie einen Schritt zurück und sehen Sie sich das Format an." Entscheidend ist in jedem Fall: Der erste Satz eines Audioguide-Tracks sollte den Besucher zum Beobachten, Vergleichen oder Nachdenken anregen – nicht lediglich einen Sachverhalt referieren.</p>
+                <h2>Kann man ein Audioguide-Skript mit KI schreiben?</h2>
+                <p>Die kurze Antwort: ja, mit Einschränkungen, die genau dort liegen, wo Audioguides am anfälligsten sind.</p>
+                <p>KI-Sprachmodelle produzieren sprachlich korrekte, gut strukturierte Texte – und das ist bei Audioguides zunächst ein Problem. Gut strukturierte Prosa ist oft zu komplex zum Hören: verschachtelte Relativsätze, abstrakte Übergänge, Passivkonstruktionen, die auf dem Papier unauffällig sind, aber gesprochen wie Beton klingen. Ein KI-generierter Entwurf muss fast immer in Bezug auf Satzbau und Rhythmus überarbeitet werden, bevor er sich natürlich anhört.</p>
+                <p>Ein grundlegenderes Problem liegt darin, dass Sprachmodelle das Exponat selbst nicht sehen. Sie arbeiten mit Beschreibungen, Katalogtexten oder den Informationen, die ihnen zur Verfügung gestellt werden. Dadurch entstehen häufig Texte, die sachlich korrekt wirken, aber keine gezielte Aufmerksamkeit auf konkrete Details des Objekts lenken – genau die Verbindung zwischen dem, was Besucher sehen, und dem, was sie hören, die einen guten Audioguide ausmacht.</p>
+                <p>Hinzu kommt, dass KI-Modelle dazu neigen, Tracks mit einer Identifikation des Objekts zu eröffnen – genau das Muster, das Besucher in den ersten Sekunden verliert. Und sie irren bei der Länge systematisch in Richtung zu viel: Ein Modell, das auf Vollständigkeit und Verständlichkeit trainiert wurde, hat keinen Instinkt für Museumsermüdung.</p>
+                <p>Sinnvoll ist KI als Recherche- und Rohentwurfswerkzeug: um schnell einen strukturierten Überblick über ein Exponat zu bekommen, Formulierungsalternativen zu testen oder bei temporären Ausstellungen mit knappem Zeitplan einen Ausgangspunkt zu haben. Die besten Ergebnisse entstehen in unserer Praxis dort, wo KI als Hilfsmittel dient und die eigentliche redaktionelle Arbeit – Kürzung, Rhythmus, Direktansprache des Besuchers – von Personen übernommen wird, die Erfahrung mit Audioguide-Produktionen haben.</p>
+                <p>Hier geht es ausschließlich um das Schreiben des Skripts. Ob KI auch die Vertonung übernehmen sollte, ist eine eigene Frage – die <a class="nb-link" href="pros-und-contras-ki-stimmen.html">Vor- und Nachteile von KI-Stimmen</a> behandeln wir in einem gesonderten Beitrag.</p>
+                <h2>Ergänzen Sie bei Bedarf die Erläuterungen zu den einzelnen Exponaten durch eine einführende Tonspur.</h2>
+                <p>Audioguides müssen sich nicht auf die Erläuterung einzelner Exponate beschränken. Manchmal ist auch ein wenig Kontext notwendig. Sie können einführende Tonspuren gestalten, um beispielsweise den Inhalt eines Saales vorzustellen, eine Epoche zu beschreiben oder einen allgemeinen Überblick über den Künstler zu geben, dessen Werk ausgestellt ist. Einführende Inhalte, die nicht an ein bestimmtes Objekt gebunden sind, erfordern in der Regel die größte Konzentration und Aufmerksamkeit des Besuchers. Beschränken Sie sich auf das Wesentliche und versuchen Sie, diese Ergänzungstexte besonders ansprechend und kurz zu halten.</p>
+                <h2>Ziehen Sie Sprachaufnahmen von Kuratoren und Künstlern in Betracht.</h2>
+                <p>Dieser Rat gilt immer, ist aber besonders nützlich für temporäre Ausstellungen, wenn die Zeit drängt und es nicht immer möglich ist, wochenlang an einem Drehbuch zu schreiben. O-Töne des Kurators, des Künstlers oder der Museumsleitung sind schnell und einfach zu beschaffen und sorgen für eine Authentizität, die Ihr Publikum zu schätzen weiß.
+                </p>
+                <p>Außerdem werden die Kuratoren einer Ausstellung von der breiten Öffentlichkeit oft nicht gebührend wahrgenommen. Viele werden es begrüßen, wenn sie die Möglichkeit haben, ihre besondere Sichtweise in die Konzeption der Ausstellung oder die Auswahl eines bestimmten Werkes einzubringen. </p>
+                <p>Um O-Töne in anderen Sprachen anbieten zu können, muss der Text mit einer der zahlreichen auf dem Markt erhältlichen Software transkribiert und anschließend in die andere Sprache übersetzt und vertont werden. Um die Authentizität der Originalstimme zu erhalten und den Besuchern deutlich zu machen, dass sie ein Zitat hören, empfehlen wir, die Simultanübersetzung durch einen <a class="nb-link" href="https://de.wikipedia.org/wiki/Overdub" target="_blank" rel="noopener"><em>Overdub</em></a> oder ein <em>Voice-Overlay</em> zu simulieren.</p>
+                <p>Ob Sie für die Vertonung professionelle Sprecherinnen und Sprecher engagieren oder synthetische Stimmen einsetzen, ist eine eigene Entscheidung. Wie gut <a class="nb-link" href="pros-und-contras-ki-stimmen.html">KI-Stimmen für Audioguides</a> inzwischen wirklich sind, wägen wir in einem eigenen Beitrag mit allen Vor- und Nachteilen ab.</p>
+                <h2>Berechnen Sie die Dauer des Audioguides</h2>
+                <p>Die Synthese von Informationen ist immer eine Herausforderung, aber eine zu lange Audiospur kann die Besucher überfordern. Was zu Hause kurz erscheint, kann sich im Stehen und in einer Menschenmenge als sehr lang erweisen. </p>
+                <p>Im Idealfall sollten die Audiotracks für den Audioguide nicht länger als zwei Minuten sein.
+                </p>
+                <p><a class="nb-link" href="https://vortrags.coach/redezeit-berechnen-wie-viele-woerter-pro-minute-rede-ich/" target="_blank" rel="noopener">Eine Minute Redezeit entspricht im Deutschen etwa 110 Wörtern</a>. Wir empfehlen Ihnen daher, für jede Station einen Text von maximal 250 Wörtern zu schreiben. </p>
+                <p>Kein Besucher wird sich alle Tracks Ihres Audioguides hintereinander anhören: Es ist ja gerade einer der Reize eines Audioguides -also eines <em>selbstgeführten</em> Rundgangs- dass der Besucher auswählen kann, über welche Exponate er mehr erfahren möchte. Wenn wir jedoch alle Tracks zusammenzählen, sollte die Gesamtzeit nicht die Dauer überschreiten, die ein Ausstellungsbesuch ohne Audioguide haben würde.</p>
+                <p>Wahrscheinlich hat Ihr Museum bereits die durchschnittliche Verweildauer der Besucher berechnet: Ein guter Richtwert für die ideale Länge eines Audioguides ist, diese Zeit zu halbieren. Wenn Ihre Besucher also normalerweise eine Stunde in Ihrem Museum verbringen, könnte Ihr Audioguide insgesamt 30 Minuten dauern.</p>
+                <p>Ein gutes Audioguide-Skript zu schreiben ist anspruchsvolle Arbeit. Wenn Sie das lieber Profis überlassen möchten, erfahren Sie, wie <a class="nb-link" href="../produktion/">unser Service für die Inhaltsproduktion</a> Skript, Übersetzung und Vertonung übernimmt.</p>
+                <p>Möchten Sie die Produktion mit uns angehen? Welche Materialien und Informationen wir dafür von Ihnen benötigen, lesen Sie unter <a class="nb-link" href="was-wir-brauchen.html">Was wir von Ihnen brauchen</a>.</p>
+                <p>Vielleicht interessiert Sie auch unser Beitrag <a class="nb-link" href="wie-drehbuch-fuer-kinder-schreiben.html" target="_blank" rel="noopener"><em>Wie entwickele ich einen Audioguide für Kinder?</em></a></p>
             </div>
         </div>
-    </div>
-
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Alle Rechte vorbehalten
+    </article>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Nützliche Links</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../../de/kontakt.html">Kontakt</a></li>
+                    <li><a href="../../../de/impressum.html" rel="nofollow">Impressum</a></li>
+                    <li><a href="../agb.html" rel="nofollow">AGB für Nubart GUIDE</a></li>
+                    <li><a href="../../../de/datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie-Einstellungen</button></li>
+                    <li><a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
+                </ul>
+            </nav>
         </div>
-
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Alle Rechte vorbehalten</p>
     </div>
-</footer><!-- End Footer -->
+    <a href="#top" class="nb-back-top" aria-label="Nach oben" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<script src="../../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../../assets/js/nubart-chrome.js?v=19" defer></script>
 
-<!-- Vendor JS Files -->
-<script src="../../../assets/vendor/aos/aos.js"></script>
-<script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../../../assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="../../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-
-<script src="../../../assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-<!-- Template Main JS File -->
-<script src="../../../assets/js/main.js"></script>
-
-<!-- Start of HubSpot Embed Code -->
-<script type="text/plain" data-category="analytics" id="hs-script-loader" async defer src="//js.hs-scripts.com/2430134.js"></script>
-<!-- End of HubSpot Embed Code -->
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-<!-- Zoho Forms Lightbox -->
-<script src="../../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener("DOMContentLoaded", function () {
-        ZohoLightbox.init("https://forms.zohopublic.eu/rosasala/form/NubartGUIDEQuotedeliverysystemNewform/formperma/jenSf-2G-aVy2Py21XbzZ5gRmLK_WcmRGz4DgxHZR9U?zf_lang=de");
-    });
-</script>
+<!-- HubSpot analytics -->
+<script type="text/plain" data-category="analytics" id="hs-script-loader" async src="//js.hs-scripts.com/2430134.js"></script>
 </body>
-
 </html>

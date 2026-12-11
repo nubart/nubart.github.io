@@ -10,43 +10,31 @@
   <!-- Icons -->
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
-  <!-- CSS (RTL) -->
-  <link href="../../assets/vendor/bootstrap/css/bootstrap.rtl.min.css" rel="stylesheet"/>
-  <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-
-  <style>
-    /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-    @media print {
-      @page { size: A4 portrait; margin: 2cm; }
-      /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-         while keeping each individual item from being split mid-line. */
-      .content-area ol { page-break-inside: auto; }
-      .content-area ol li { page-break-inside: avoid; }
-    }
-  </style>
+  <link href="../../assets/css/nubart.css?v=17" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
-        🖨️ הדפסת המסמך
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        הדפסת המסמך
       </button>
-      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
+      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
     </div>
 
     <h1>אישור ליצירת מסמך לאחר האירוע</h1>
-    <p><strong>שירות:</strong> Nubart TRANSLATE</p>
-    <p><strong>גרסת המסמך:</strong> 1.1 &mdash; נובמבר 2026</p>
+    <div class="nb-document__meta">
+      <p><strong>שירות:</strong> Nubart TRANSLATE</p>
+      <p><strong>גרסת המסמך:</strong> 1.1 – נובמבר 2026</p>
+    </div>
 
-    <div class="alert alert-warning my-4">
+    <div class="nb-document__notice">
       <p><strong>אנא קראו מסמך זה בעיון לפני חתימה.</strong> אישור זה מתעד הנחיה ספציפית של הלקוח כבעל השליטה בנתונים כמעבד נתונים, המאפשרת פעילויות עיבוד נוספות מחוץ להיקף הסטנדרטי של הסכם עיבוד הנתונים (ה-APD) הקיים. בחתימה, הלקוח מאשר שהוא מוסמך לקבל את כל התנאים הקבועים במסמך זה.</p>
-      <p class="mb-0">לקוחות שזרימות העבודה שלהם דורשות תמלולים באופן קבוע, ארכיון או תיעוד לאחר אירוע, צריכים לשקול פלטפורמות תמלול ייעודיות, המתוכננות במיוחד לשמירת תוכן מתמשכת ולייצור מסמכים.</p>
+      <p>לקוחות שזרימות העבודה שלהם דורשות תמלולים באופן קבוע, ארכיון או תיעוד לאחר אירוע, צריכים לשקול פלטפורמות תמלול ייעודיות, המתוכננות במיוחד לשמירת תוכן מתמשכת ולייצור מסמכים.</p>
     </div>
 
     <h2>1. רקע</h2>
@@ -61,18 +49,18 @@
 
     <h2>2. פרטי האירוע</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--event">
       <p><strong>לקוח (בעל השליטה בנתונים):</strong> _________________________________</p>
       <p><strong>תאריך/י האירוע:</strong> _________________________________</p>
       <p><strong>שפת/שפות המקור:</strong> _________________________________</p>
-      <p class="mb-0"><strong>שפת/שפות היעד למסמך לאחר האירוע:</strong> _________________________________</p>
+      <p><strong>שפת/שפות היעד למסמך לאחר האירוע:</strong> _________________________________</p>
     </div>
 
     <h2>3. אישורי הלקוח</h2>
 
-    <p>בחתימה על אישור זה, הלקוח מאשר, כבעל השליטה בנתונים, כל אחת מהנקודות הבאות:</p>
+    <p class="nb-document__section-lead">בחתימה על אישור זה, הלקוח מאשר, כבעל השליטה בנתונים, כל אחת מהנקודות הבאות:</p>
 
-    <div class="bg-light p-4 my-3">
+    <div class="nb-document__panel nb-document__panel--acknowledgements">
       <ol>
         <li><strong>בקשה מפורשת ובסיס משפטי.</strong> הלקוח מבקש במפורש כי נוברט תיצור מסמך לאחר האירוע עבור האירוע המזוהה בסעיף 2. הלקוח מאשר שבקשה זו היא הנחיה מתועדת וכי יש לו בסיס משפטי תקף לעיבוד זה לפי דיני הגנת המידע החלים עליו.</li>
 
@@ -86,7 +74,7 @@
 
         <li><strong>תוכן ממפגשי בדיקה.</strong> הלקוח מכיר בכך שנתוני האירוע הגולמיים עשויים להכיל תוכן ממפגשי בדיקה טכניים שנערכו לפני האירוע או אחריו. נוברט תעשה מאמצים סבירים להחריג תוכן בדיקה ניתן לזיהוי.</li>
 
-        <li><strong>אחריות.</strong> אחריותה של נוברט בקשר למסמך לאחר האירוע כפופה ל<a href="terms-and-conditions.html#section-9">סעיף 9 בתנאי השימוש</a>. הלקוח אחראי למטרות שלשמן הוא משתמש במסמך לאחר האירוע.</li>
+        <li><strong>אחריות.</strong> אחריותה של נוברט בקשר למסמך לאחר האירוע כפופה ל<a class="nb-link" href="terms-and-conditions.html#section-9">סעיף 9 בתנאי השימוש</a>. הלקוח אחראי למטרות שלשמן הוא משתמש במסמך לאחר האירוע.</li>
 
         <li><strong>סמכות לתת הנחיות.</strong> הלקוח מוסמך כדין לתת הנחיות לנוברט במסגרת אישור זה.</li>
 
@@ -105,10 +93,10 @@
 
     <h2>5. חתימה</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--signature">
       <p>בחתימה להלן, הלקוח מאשר שקרא והבין אישור זה במלואו, שהוא מקבל את כל האישורים בסעיף 3 כבעל השליטה בנתונים, ושהוא מוסמך לתת הנחיה זו לנוברט.</p>
 
-      <div class="my-4">
+      <div class="nb-document__signature-lines">
         <p><strong>בשם הלקוח (בעל השליטה בנתונים):</strong></p>
         <p>שם מלא: _________________________________</p>
         <p>תפקיד: _________________________________</p>
@@ -117,31 +105,26 @@
         <p>חתימה: _________________________________</p>
       </div>
 
-      <div class="bg-white p-3 mt-4 rounded">
-        <h3 class="mt-0">שלחו את הטופס המלא אל:</h3>
-        <ul class="mb-0">
+      <div class="nb-document__panel nb-document__panel--submission">
+        <h3>שלחו את הטופס המלא אל:</h3>
+        <ul>
           <li>Nubart GmbH (לקוחות מחוץ לספרד, איטליה, פורטוגל, ברזיל, אמריקה הלטינית): <strong>info@nubart.eu</strong></li>
           <li>Digital Tangible SL (לקוחות בספרד, איטליה, פורטוגל, ברזיל, אמריקה הלטינית): <strong>info@digitaltangible.com</strong></li>
         </ul>
       </div>
     </div>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart TRANSLATE &mdash; אישור ליצירת מסמך לאחר האירוע v1.1<br>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – אישור ליצירת מסמך לאחר האירוע v1.1<br>
       Nubart GmbH, ברלין, גרמניה &nbsp;|&nbsp; Digital Tangible SL, ברצלונה, ספרד<br>
       מסמך זה מהווה חלק מהמסגרת החוזית בין הלקוח לנוברט ויש לשמרו על ידי שני הצדדים.</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-  <a href="./" style="color: #00a7b5; text-decoration: none;">
-    ← חזרה ל-Nubart TRANSLATE
-  </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← חזרה ל-Nubart TRANSLATE</a>
 </div>
 
 </body>

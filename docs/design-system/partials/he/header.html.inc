@@ -33,6 +33,7 @@
                             <li><a href="{{root}}pl/">Polski</a></li>
                             <li><a href="{{root}}bg/">български</a></li>
                             <li><a href="{{root}}ja/">日本語</a></li>
+                            <li><a href="{{root}}he/">עִברִית</a></li>
                         </ul>
                     </details>
                 </li>

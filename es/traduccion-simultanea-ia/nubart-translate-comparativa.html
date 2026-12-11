@@ -92,7 +92,7 @@
             },
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -271,399 +271,239 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=30" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Ir al contenido</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown primary-menu">
-                    <a href="#"><span>Productos</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul style="text-align: left;">
-                        <li>
-                            <a href="../audioguias.html">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Audioguías multimedia basadas en QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../sistema-guiado-grupos/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Sistema de guiado de grupos con traducción por IA</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../tours-barcos-buses.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">Nubart MOTION</span>
-                                    <span class="product-description">Audioguía automatizada para vehículos turísticos</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../traduccion-simultanea-ia/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Traducción simultánea por IA para eventos y conferencias</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../gamificacion-juego-audioguia.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Juego de realidad aumentada y preguntas para audioguía</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="https://www.nubart.eu/es/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../es/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – inicio"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menú principal" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navegación principal">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Productos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/audioguias.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguías multimedia vía código QR (PWA)</small></span></a></li>
+                            <li><a href="../../es/sistema-guiado-grupos/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Sistema de guiado de grupos con traducción por IA</small></span></a></li>
+                            <li><a href="../../es/tours-barcos-buses.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguía automatizada para vehículos turísticos</small></span></a></li>
+                            <li><a href="../../es/traduccion-simultanea-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traducción simultánea por IA para eventos y conferencias</small></span></a></li>
+                            <li><a href="../../es/gamificacion-juego-audioguia.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Juego de realidad aumentada y preguntas para audioguía</small></span></a></li>
+                            <li><a href="../../es/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Contacto</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-                        <li><a href="../contacto.html">Contacto</a></li>
-                    </ul>
+                <li><a href="../../es/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contacto <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/quienes-somos.html">Quiénes somos</a></li>
+                            <li><a href="../../es/contacto.html">Contacto</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Idiomas</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../de/">Deutsch</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../">English</a></li>
-                        <li><a href="../../de/">Deutsch</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../he/">עִברִית</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none"><hr></li>
-                <li class="mobile-secondary-header d-md-none" style="color: #028a8c;">
-                    <i class="bi bi-translate product-icon"></i>&nbsp;<span>NUBART TRANSLATE</span>
-                </li>
-                <li class="d-md-none">
-                    <a href="../traduccion-simultanea-ia/">Interpretación simultánea por IA</a>
-                </li>
+                <!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="instrucciones-nubart-translate.html" target="_blank" rel="noopener">Instrucciones</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">Comienza tu prueba gratuita</a></li>
+                <!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
+</div>
 </header>
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="." style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
-                </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li style="margin-right: 22px;"><a target="_blank" href="instrucciones-nubart-translate.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Instrucciones</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="index.html#faq">Preguntas frecuentes</a></li>
-                    <li style="margin-right: 22px;"><a href="index.html#pricing">Precios</a></li>
-                    <li style="margin-right: 22px;"><a href="terminos-y-condiciones.html">Términos</a></li>
-                    <li>
-                        <a class="getstarted scrollto"
-                           href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" onclick="ZohoLightbox.open(); return false;">Comienza tu prueba gratuita</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
-</header>
-
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">Inicio</a></li>
-            <li><a href="../blog/">Blog de Nubart</a></li>
-            <li>¿En qué se diferencia Nubart TRANSLATE de otros proveedores de interpretación con IA?</li>
-        </ol>
-    </div>
-</section>
-
-<main id="main">
-
-    <section class="inner-page services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO de Nubart</p>
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>¿En qué se diferencia Nubart TRANSLATE de otros proveedores de interpretación con IA?</h1>
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/cover-nubart-translate-comparison.webp" class="figure-img img-fluid rounded"
-                             alt="Comparativa entre Nubart TRANSLATE y otros proveedores de interpretación simultánea con IA para eventos.">
-                    </figure>
-
-                    <p class="lead">Las plataformas de interpretación en directo con IA suelen parecer muy similares a primera vista: traducción en tiempo real, múltiples idiomas, acceso desde el navegador y cumplimiento del RGPD. Las verdaderas diferencias aparecen cuando se utilizan en un evento real.</p>
-
-                    <p class="lead">Nubart TRANSLATE es una plataforma de interpretación con IA basada en el navegador para eventos presenciales e híbridos. Este artículo explica qué la diferencia de la mayoría de los demás proveedores, desde la configuración de los ponentes hasta el modelo de precios, el acceso de los asistentes, el tratamiento de los datos y el despliegue de la plataforma. Estos son los aspectos prácticos que organizadores de eventos, equipos de TI y responsables de cumplimiento normativo suelen evaluar antes de elegir una solución.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <h2 id="at-a-glance">De un vistazo</h2>
-
-                    <div class="table-responsive">
-                        <table class="table table-bordered">
-                            <thead>
-                            <tr>
-                                <th scope="col">Característica</th>
-                                <th scope="col">Nubart TRANSLATE</th>
-                            </tr>
-                            </thead>
-                            <tbody>
-                            <tr>
-                                <td>¿El precio aumenta según el número de asistentes?</td>
-                                <td>No: el mismo precio para 20 o 2.000 oyentes</td>
-                            </tr>
-                            <tr>
-                                <td>¿El precio aumenta según el número de idiomas?</td>
-                                <td>No: el mismo precio para 2 o 35 idiomas</td>
-                            </tr>
-                            <tr>
-                                <td>¿Es necesario descargar una aplicación?</td>
-                                <td>No: funciona directamente en el navegador</td>
-                            </tr>
-                            <tr>
-                                <td>¿Se puede reutilizar el mismo código QR en futuros eventos?</td>
-                                <td>Sí</td>
-                            </tr>
-                            <tr>
-                                <td>¿Un mismo código QR sirve para varias salas simultáneas?</td>
-                                <td>Sí</td>
-                            </tr>
-                            <tr>
-                                <td>¿Existe una opción de acceso vinculada al dispositivo para eventos confidenciales?</td>
-                                <td>Sí</td>
-                            </tr>
-                            <tr>
-                                <td>¿El procesamiento se realiza en la UE (para la mayoría de los idiomas compatibles)?</td>
-                                <td>Sí</td>
-                            </tr>
-                            <tr>
-                                <td>¿Hay una prueba gratuita de autoservicio?</td>
-                                <td>Sí: 30 minutos, sin llamada comercial</td>
-                            </tr>
-                            <tr>
-                                <td>¿La personalización de la marca (logotipo y colores) está incluida sin coste adicional?</td>
-                                <td>Sí: la aplica nuestro equipo en unos 3 días laborables, sin complementos</td>
-                            </tr>
-                            <tr>
-                                <td>¿Prepara la terminología del evento a partir de sus documentos?</td>
-                                <td>Sí, la prepara nuestro equipo a partir de sus documentos. Sin glosario que crear</td>
-                            </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <h2 id="try-it-yourself">Pruébelo usted mismo antes de seguir leyendo</h2>
-
-                    <p>Nubart TRANSLATE ofrece una <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" onclick="ZohoLightbox.open(); return false;">prueba gratuita de 30 minutos</a> en condiciones idénticas a las que recibiría para un evento real, sin necesidad de hablar con un comercial. Puede distribuir esos 30 minutos entre tantas sesiones y días como desee. Lo único que no incluye la prueba es la customización con su logo y colores corporativos, así como la preparación terminológica que normalmente realizamos a partir de la documentación de su evento; ambas están incluidas en la prueba preparada. Todo lo demás funciona exactamente igual que el día del evento. Si desea probar con una IA preparada antes de hacer el pedido, puede reservar la prueba preparada, con IA preparada y su logotipo y colores, por €150 (IVA no incluido). Cuando esté lista, dispondrá de 30 minutos de uso; los minutos de la prueba gratuita que aún no haya usado están incluidos en esos 30 minutos, no se suman a ellos. Se incluye una ronda de revisión: después de su prueba, envíenos una lista de términos que deberían reconocerse o traducirse mejor, y actualizaremos la preparación.</p>
-
-                    <h2 id="pricing">1. El precio no depende del número de asistentes</h2>
-
-                    <p>Nubart TRANSLATE cobra en función del tiempo durante el que los canales de traducción están activos, no del número de personas que escuchan ni del número de idiomas empleados. La <a href="index.html#pricing">calculadora de precios de nuestro sitio web</a> permite estimar el coste del evento antes de contratar el servicio, sin necesidad de solicitar un presupuesto personalizado.</p>
-
-                    <h2 id="confidentiality">2. Los eventos confidenciales siguen siendo confidenciales</h2>
-
-                    <p>La mayoría de los sistemas de acceso para los asistentes, incluidos los códigos QR convencionales, pueden compartirse con facilidad: cualquiera puede reenviar el enlace, de modo que una sesión confidencial puede acabar llegando a personas que nunca debieron tener acceso. Para reuniones de consejos de administración, presentaciones a inversores y otros eventos sensibles, Nubart TRANSLATE ofrece como opción un código QR no transferible. Este queda vinculado al primer dispositivo que lo activa, por lo que un enlace reenviado no funcionará en un segundo dispositivo, sin necesidad de registro personal. Explicamos este mecanismo con más detalle en un <a href="brecha-seguridad-qr-traduccion-ia.html">artículo específico</a>.</p>
-
-                    <h2 id="eu-based">3. Procesamiento de datos en la UE por defecto</h2>
-
-                    <p>Nubart TRANSLATE está desarrollado y operado por empresas con sede en la Unión Europea, y el flujo principal de procesamiento —reconocimiento de voz, traducción y síntesis de voz— se ejecuta por defecto en infraestructura ubicada en la UE para la gran mayoría de los idiomas compatibles. Además, los clientes pueden elegir la política de conservación de datos para cada evento: eliminación inmediata, conservación durante 30 días o conservación indefinida con un uso contractualmente limitado. No hay que confundir el tener la sede en Europa con procesar los datos dentro de la UE, que suele ser el aspecto realmente relevante para los equipos de compras y de cumplimiento normativo. En el caso de Nubart aplican ambas cosas</p>
-
-                    <h2 id="reusable-qr">4. Un único código QR para todos sus eventos</h2>
-
-                    <p>El código QR para los asistentes está vinculado a la cuenta del cliente y no se genera de nuevo para cada evento. El mismo código puede reutilizarse una y otra vez en todos los eventos futuros, sin necesidad de volver a imprimirlo ni distribuirlo. Igual de importante es que el cliente solo tiene que gestionar un único código QR para los asistentes, lo que reduce el riesgo de mostrar o distribuir el código equivocado durante un evento. En una conferencia con varias salas, por ejemplo, no puede ocurrir que el código QR de la Sala A acabe colocado por error en la Sala B. En cambio, muchas otras plataformas generan un código QR nuevo para cada evento.</p>
-
-                    <h2 id="event-structure">5. Se adapta a cualquier estructura de evento</h2>
-
-                    <p><strong>La misma interfaz para los asistentes se adapta automáticamente a medida que cambia su evento.</strong> Un evento puede celebrarse en una sola sala y el siguiente en cinco salas simultáneas. Nubart TRANSLATE simplemente muestra un botón para cada sala dentro de la misma interfaz.</p>
-
-                    <p><strong>La configuración de los ponentes es igual de flexible.</strong> Un evento sencillo puede funcionar con una única cuenta de ponente. Si en un evento posterior participan varios ponentes o se alternan distintos idiomas, puede crear tantas cuentas de ponente como necesite, o utilizar una cuenta compartida cambiando el idioma cuando sea necesario. El equipo de Nubart también estará encantado de asesorarle sobre la configuración más adecuada para cada evento.</p>
-
-                    <p>En cambio, muchas otras plataformas utilizan una configuración fija para cada sesión, lo que deja mucho menos margen para adaptarse cuando cambian las necesidades del evento.</p>
-
-                    <figure class="figure text-center">
-                        <img src="../../assets/img/translate/custom-layout-translate-two-rooms.webp" class="figure-img img-fluid rounded"
-                             style="max-width: 410px; width: 100%;"
-                             alt="Dos pantallas de smartphone una junto a la otra: a la izquierda, la interfaz donde los oyentes eligen su sala; a la derecha, la siguiente pantalla una vez dentro de esa sala.">
-                    </figure>
-
-                    <h2 id="branding">6. Su logotipo y sus colores, incluidos de serie</h2>
-
-                    <p>La personalización de la interfaz para los asistentes con el logotipo y los colores de su evento está incluida en Nubart TRANSLATE sin coste adicional. Según nuestro análisis del mercado, esto es poco habitual: cuando otros proveedores ofrecen la personalización de la interfaz, normalmente lo hacen como un servicio profesional de pago y no como parte de la oferta estándar.</p>
-
-                    <p>No tiene que configurar nada usted mismo: envíenos su logotipo y sus colores al hacer el pedido y nuestro equipo los aplicará a la interfaz de los oyentes, normalmente en unos 3 días laborables. Si no nos envía nada, utilizaremos la imagen de marca de su web o de la página del evento.</p>
-
-                    <figure class="figure text-center">
-                        <img src="../../assets/img/translate/custom-layout-translate.webp" class="figure-img img-fluid rounded"
-                             style="max-width: 410px; width: 100%;"
-                             alt="Dos pantallas de smartphone una junto a la otra, mostrando dos diseños personalizados diferentes de Nubart TRANSLATE.">
-                    </figure>
-
-                    <h2 id="glossary">7. No necesita crear un glosario: bastan sus propios documentos</h2>
-
-                    <p>Nubart TRANSLATE se prepara para su evento a partir de los documentos que usted ya tiene. Basta con subir a su área de cliente protegida con contraseña la presentación, el guion, el PDF, las notas de los ponentes o cualquier otro material relacionado con el evento. La IA elabora un borrador de la preparación, identificando la terminología, los nombres de productos, las marcas y el vocabulario técnico, y nuestro equipo lo revisa y lo afina a mano. Preparamos el reconocimiento de voz y el motor de traducción por separado, para cada idioma que se hable en el escenario. No necesita elaborar un glosario desde cero.</p>
-                    <p>Solo hace falta una hoja de cálculo en dos casos concretos: cuando determinados términos deban traducirse siempre de una forma específica o cuando ciertos nombres no deban traducirse nunca. Todo lo demás se obtiene directamente de la documentación del evento.</p>
-                    <p>Si alguna vez ha trabajado con intérpretes humanos, el proceso es muy parecido: los mismos documentos que les entregaría para preparar una conferencia son los que Nubart TRANSLATE utiliza para preparar la terminología del evento.</p>
-                    <p>En cambio, muchas otras plataformas exigen que el cliente cree y mantenga manualmente un glosario mediante una herramienta específica.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <p>La calidad de la traducción es solo uno de los aspectos a tener en cuenta al elegir una plataforma de interpretación con IA. El modelo de precios, el acceso de los asistentes, los flujos de trabajo de los ponentes y el lugar donde se procesan los datos suelen influir tanto como la propia calidad de la traducción en el buen desarrollo de un evento. Nubart TRANSLATE se diseñó pensando en todos esos aspectos operativos, no solo en la precisión de la traducción.</p>
-
-                    <p><em>¿Tiene un caso de uso concreto? <a href="../contacto.html">Póngase en contacto con nosotros</a> y le ayudaremos a encontrar la configuración más adecuada para su evento.</em></p>
-
-
-
-
-                </div>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="instrucciones-nubart-translate.html" target="_blank" rel="noopener">Instrucciones</a>
+                <a href="./#faq">Preguntas frecuentes</a>
+                <a href="./#pricing">Precios</a>
+                <a class="nb-product-nav__extra" href="terminos-y-condiciones.html">Términos</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">Comienza tu prueba gratuita</a>
             </div>
         </div>
-    </section>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Ruta de navegación">
+                    <a class="nb-link" href="../">Inicio</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">Blog de Nubart</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Nubart TRANSLATE frente a otros proveedores</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">¿En qué se diferencia Nubart TRANSLATE de otros proveedores de interpretación con IA?</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Rosa Sala</strong><br>CEO de Nubart</p>
+                </div>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+<figure class="nb-article__figure nb-article__cover">
+<img src="../../assets/img/blog/cover-nubart-translate-comparison.webp" width="1000" height="500" alt="Comparativa entre Nubart TRANSLATE y otros proveedores de interpretación simultánea con IA para eventos." fetchpriority="high">
+</figure>
+<p class="nb-lede nb-article__intro">Las plataformas de interpretación en directo con IA suelen parecer muy similares a primera vista: traducción en tiempo real, múltiples idiomas, acceso desde el navegador y cumplimiento del RGPD. Las verdaderas diferencias aparecen cuando se utilizan en un evento real.</p>
+<p class="nb-lede nb-article__intro">Nubart TRANSLATE es una plataforma de interpretación con IA basada en el navegador para eventos presenciales e híbridos. Este artículo explica qué la diferencia de la mayoría de los demás proveedores, desde la configuración de los ponentes hasta el modelo de precios, el acceso de los asistentes, el tratamiento de los datos y el despliegue de la plataforma. Estos son los aspectos prácticos que organizadores de eventos, equipos de TI y responsables de cumplimiento normativo suelen evaluar antes de elegir una solución.</p>
+            </div>
+            <div class="nb-article__body">
+<h2 id="at-a-glance">De un vistazo</h2>
+<div class="nb-comparison nb-comparison--compact">
+<div class="nb-comparison__scroll">
+<table>
+<thead><tr>
+<th scope="col">Característica</th>
+<th scope="col">Nubart TRANSLATE</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">¿El precio aumenta según el número de asistentes?</th>
+<td>No: el mismo precio para 20 o 2.000 oyentes</td>
+</tr>
+<tr>
+<th scope="row">¿El precio aumenta según el número de idiomas?</th>
+<td>No: el mismo precio para 2 o 35 idiomas</td>
+</tr>
+<tr>
+<th scope="row">¿Es necesario descargar una aplicación?</th>
+<td>No: funciona directamente en el navegador</td>
+</tr>
+<tr>
+<th scope="row">¿Se puede reutilizar el mismo código QR en futuros eventos?</th>
+<td>Sí</td>
+</tr>
+<tr>
+<th scope="row">¿Un mismo código QR sirve para varias salas simultáneas?</th>
+<td>Sí</td>
+</tr>
+<tr>
+<th scope="row">¿Existe una opción de acceso vinculada al dispositivo para eventos confidenciales?</th>
+<td>Sí</td>
+</tr>
+<tr>
+<th scope="row">¿El procesamiento se realiza en la UE (para la mayoría de los idiomas compatibles)?</th>
+<td>Sí</td>
+</tr>
+<tr>
+<th scope="row">¿Hay una prueba gratuita de autoservicio?</th>
+<td>Sí: 30 minutos, sin llamada comercial</td>
+</tr>
+<tr>
+<th scope="row">¿La personalización de la marca (logotipo y colores) está incluida sin coste adicional?</th>
+<td>Sí: la aplica nuestro equipo en unos 3 días laborables, sin complementos</td>
+</tr>
+<tr>
+<th scope="row">¿Prepara la terminología del evento a partir de sus documentos?</th>
+<td>Sí, la prepara nuestro equipo a partir de sus documentos. Sin glosario que crear</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<h2 id="try-it-yourself">Pruébelo usted mismo antes de seguir leyendo</h2>
+<p>Nubart TRANSLATE ofrece una <a class="nb-link" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es" data-nb-zoho aria-haspopup="dialog">prueba gratuita de 30 minutos</a> en condiciones idénticas a las que recibiría para un evento real, sin necesidad de hablar con un comercial. Puede distribuir esos 30 minutos entre tantas sesiones y días como desee. Lo único que no incluye la prueba es la customización con su logo y colores corporativos, así como la preparación terminológica que normalmente realizamos a partir de la documentación de su evento; ambas están incluidas en la prueba preparada. Todo lo demás funciona exactamente igual que el día del evento. Si desea probar con una IA preparada antes de hacer el pedido, puede reservar la prueba preparada, con IA preparada y su logotipo y colores, por €150 (IVA no incluido). Cuando esté lista, dispondrá de 30 minutos de uso; los minutos de la prueba gratuita que aún no haya usado están incluidos en esos 30 minutos, no se suman a ellos. Se incluye una ronda de revisión: después de su prueba, envíenos una lista de términos que deberían reconocerse o traducirse mejor, y actualizaremos la preparación.</p>
+<h2 id="pricing">1. El precio no depende del número de asistentes</h2>
+<p>Nubart TRANSLATE cobra en función del tiempo durante el que los canales de traducción están activos, no del número de personas que escuchan ni del número de idiomas empleados. La <a class="nb-link" href="index.html#pricing">calculadora de precios de nuestro sitio web</a> permite estimar el coste del evento antes de contratar el servicio, sin necesidad de solicitar un presupuesto personalizado.</p>
+<h2 id="confidentiality">2. Los eventos confidenciales siguen siendo confidenciales</h2>
+<p>La mayoría de los sistemas de acceso para los asistentes, incluidos los códigos QR convencionales, pueden compartirse con facilidad: cualquiera puede reenviar el enlace, de modo que una sesión confidencial puede acabar llegando a personas que nunca debieron tener acceso. Para reuniones de consejos de administración, presentaciones a inversores y otros eventos sensibles, Nubart TRANSLATE ofrece como opción un código QR no transferible. Este queda vinculado al primer dispositivo que lo activa, por lo que un enlace reenviado no funcionará en un segundo dispositivo, sin necesidad de registro personal. Explicamos este mecanismo con más detalle en un <a class="nb-link" href="brecha-seguridad-qr-traduccion-ia.html">artículo específico</a>.</p>
+<h2 id="eu-based">3. Procesamiento de datos en la UE por defecto</h2>
+<p>Nubart TRANSLATE está desarrollado y operado por empresas con sede en la Unión Europea, y el flujo principal de procesamiento – reconocimiento de voz, traducción y síntesis de voz – se ejecuta por defecto en infraestructura ubicada en la UE para la gran mayoría de los idiomas compatibles. Además, los clientes pueden elegir la política de conservación de datos para cada evento: eliminación inmediata, conservación durante 30 días o conservación indefinida con un uso contractualmente limitado. No hay que confundir el tener la sede en Europa con procesar los datos dentro de la UE, que suele ser el aspecto realmente relevante para los equipos de compras y de cumplimiento normativo. En el caso de Nubart aplican ambas cosas</p>
+<h2 id="reusable-qr">4. Un único código QR para todos sus eventos</h2>
+<p>El código QR para los asistentes está vinculado a la cuenta del cliente y no se genera de nuevo para cada evento. El mismo código puede reutilizarse una y otra vez en todos los eventos futuros, sin necesidad de volver a imprimirlo ni distribuirlo. Igual de importante es que el cliente solo tiene que gestionar un único código QR para los asistentes, lo que reduce el riesgo de mostrar o distribuir el código equivocado durante un evento. En una conferencia con varias salas, por ejemplo, no puede ocurrir que el código QR de la Sala A acabe colocado por error en la Sala B. En cambio, muchas otras plataformas generan un código QR nuevo para cada evento.</p>
+<h2 id="event-structure">5. Se adapta a cualquier estructura de evento</h2>
+<p><strong>La misma interfaz para los asistentes se adapta automáticamente a medida que cambia su evento.</strong> Un evento puede celebrarse en una sola sala y el siguiente en cinco salas simultáneas. Nubart TRANSLATE simplemente muestra un botón para cada sala dentro de la misma interfaz.</p>
+<p><strong>La configuración de los ponentes es igual de flexible.</strong> Un evento sencillo puede funcionar con una única cuenta de ponente. Si en un evento posterior participan varios ponentes o se alternan distintos idiomas, puede crear tantas cuentas de ponente como necesite, o utilizar una cuenta compartida cambiando el idioma cuando sea necesario. El equipo de Nubart también estará encantado de asesorarle sobre la configuración más adecuada para cada evento.</p>
+<p>En cambio, muchas otras plataformas utilizan una configuración fija para cada sesión, lo que deja mucho menos margen para adaptarse cuando cambian las necesidades del evento.</p>
+<figure class="nb-article__figure nb-article__figure--detail">
+<img src="../../assets/img/translate/custom-layout-translate-two-rooms.webp" width="630" height="630" alt="Dos pantallas de smartphone una junto a la otra: a la izquierda, la interfaz donde los oyentes eligen su sala; a la derecha, la siguiente pantalla una vez dentro de esa sala." loading="lazy" decoding="async">
+</figure>
+<h2 id="branding">6. Su logotipo y sus colores, incluidos de serie</h2>
+<p>La personalización de la interfaz para los asistentes con el logotipo y los colores de su evento está incluida en Nubart TRANSLATE sin coste adicional. Según nuestro análisis del mercado, esto es poco habitual: cuando otros proveedores ofrecen la personalización de la interfaz, normalmente lo hacen como un servicio profesional de pago y no como parte de la oferta estándar.</p>
+<p>No tiene que configurar nada usted mismo: envíenos su logotipo y sus colores al hacer el pedido y nuestro equipo los aplicará a la interfaz de los oyentes, normalmente en unos 3 días laborables. Si no nos envía nada, utilizaremos la imagen de marca de su web o de la página del evento.</p>
+<figure class="nb-article__figure nb-article__figure--detail">
+<img src="../../assets/img/translate/custom-layout-translate.webp" width="630" height="630" alt="Dos pantallas de smartphone una junto a la otra, mostrando dos diseños personalizados diferentes de Nubart TRANSLATE." loading="lazy" decoding="async">
+</figure>
+<h2 id="glossary">7. No necesita crear un glosario: bastan sus propios documentos</h2>
+<p>Nubart TRANSLATE se prepara para su evento a partir de los documentos que usted ya tiene. Basta con subir a su área de cliente protegida con contraseña la presentación, el guion, el PDF, las notas de los ponentes o cualquier otro material relacionado con el evento. La IA elabora un borrador de la preparación, identificando la terminología, los nombres de productos, las marcas y el vocabulario técnico, y nuestro equipo lo revisa y lo afina a mano. Preparamos el reconocimiento de voz y el motor de traducción por separado, para cada idioma que se hable en el escenario. No necesita elaborar un glosario desde cero.</p>
+<p>Solo hace falta una hoja de cálculo en dos casos concretos: cuando determinados términos deban traducirse siempre de una forma específica o cuando ciertos nombres no deban traducirse nunca. Todo lo demás se obtiene directamente de la documentación del evento.</p>
+<p>Si alguna vez ha trabajado con intérpretes humanos, el proceso es muy parecido: los mismos documentos que les entregaría para preparar una conferencia son los que Nubart TRANSLATE utiliza para preparar la terminología del evento.</p>
+<p>En cambio, muchas otras plataformas exigen que el cliente cree y mantenga manualmente un glosario mediante una herramienta específica.</p>
+<p>La calidad de la traducción es solo uno de los aspectos a tener en cuenta al elegir una plataforma de interpretación con IA. El modelo de precios, el acceso de los asistentes, los flujos de trabajo de los ponentes y el lugar donde se procesan los datos suelen influir tanto como la propia calidad de la traducción en el buen desarrollo de un evento. Nubart TRANSLATE se diseñó pensando en todos esos aspectos operativos, no solo en la precisión de la traducción.</p>
+<p><em>¿Tiene un caso de uso concreto? <a class="nb-link" href="../contacto.html">Póngase en contacto con nosotros</a> y le ayudaremos a encontrar la configuración más adecuada para su evento.</em></p>
+            </div>
+        </div>
+    </article>
 </main>
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlín<br>
-                            <strong>E-mail:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nub_art" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Enlaces útiles</p>
-                    <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contacto.html">Contacto</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../aviso-legal.html" rel="nofollow">Aviso legal</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="terminos-y-condiciones.html" rel="nofollow">Términos y Condiciones - Nubart TRANSLATE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../politica-privacidad.html" rel="nofollow">Política de privacidad</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencias de cookies</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a nuestro boletín de noticias</a></li>
-                    </ul>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nub_art" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Enlaces útiles</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../es/contacto.html">Contacto</a></li>
+                    <li><a href="../../es/aviso-legal.html" rel="nofollow">Aviso legal</a></li>
+                    <li><a href="terminos-y-condiciones.html" rel="nofollow">Términos y Condiciones - Nubart TRANSLATE</a></li>
+                    <li><a href="../../es/politica-privacidad.html" rel="nofollow">Política de privacidad</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencias de cookies</button></li>
+                    <li><a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a nuestro boletín de noticias</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Todos los derechos reservados</p>
     </div>
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Todos los derechos reservados
-        </div>
-    </div>
+    <a href="#top" class="nb-back-top" aria-label="Volver arriba" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=16" defer></script>
 
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
-
-<!-- Hubspot Analytics -->
+<!-- Hubspot Analytics scripts with proper async loading -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=es');
-    });
-</script>
 </body>
 </html>

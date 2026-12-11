@@ -91,11 +91,7 @@
             "wordCount": 1969,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [
-                    ".lead",
-                    "h1",
-                    "h2"
-                ]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -230,358 +226,223 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
     <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#076e72">
     <meta name="theme-color" content="#ffffff">
-
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top" data-nb-form-close="Testformular schließen">
+<a class="nb-skip nb-button" href="#main">Zum Inhalt springen</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>Produkte</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="../audioguides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">QR-basierte Multimedia-Audioguides (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../personenfuehrungsanlage-app/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">Gruppenführungssystem mit KI-Übersetzung in Echtzeit</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audioguides/fuer-bootsfahrten-und-schiffstouren.html">
-                                <i class="bi bi-bus-front-fill product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART MOTION</span>
-                                    <span class="product-description">Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../simultan-uebersetzung-ki/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="../audioguides/ar-quiz-spiel.html">
-                                <i class="bi bi-controller product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GAME</span>
-                                    <span class="product-description">Interaktives AR-Spiel und Quiz für Audioguides</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li>
-                            <a href="https://www.nubart.eu/de/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</span>
-                                </div>
-                            </a>
-                        </li>
-                    </ul>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../de/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – Startseite"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Hauptmenü" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Hauptnavigation">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkte <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/audioguides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>QR-basierte Multimedia-Audioguides (PWA)</small></span></a></li>
+                            <li><a href="../../de/personenfuehrungsanlage-app/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Gruppenführungssystem mit KI-Übersetzung in Echtzeit</small></span></a></li>
+                            <li><a href="../../de/audioguides/fuer-bootsfahrten-und-schiffstouren.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Kommentarsystem für Fahrzeuge mit automatischer Aktivierung</small></span></a></li>
+                            <li><a href="../../de/simultan-uebersetzung-ki/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Simultane KI-Übersetzung in Echtzeit für Ihre Veranstaltungen</small></span></a></li>
+                            <li><a href="../../de/audioguides/ar-quiz-spiel.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Interaktives AR-Spiel und Quiz für Audioguides</small></span></a></li>
+                            <li><a href="../../de/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Synchronisiertes Streaming des Tons von vor Ort abgespielten Videos</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../ueber-uns.html">Über uns</a></li>
-                        <li><a href="../kontakt.html">Kontakt zu Nubart</a></li>
-                    </ul>
+                <li><a href="../../de/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../de/ueber-uns.html">Über uns</a></li>
+                            <li><a href="../../de/kontakt.html">Kontakt zu Nubart</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex d-none d-md-block">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Sprachen</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../he/">עִברִית</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none"><hr></li>
-                <li class="mobile-secondary-header d-md-none"><span>Nubart TRANSLATE</span></li>
-                <li class="d-md-none"><a href="anleitung-nubart-translate.html" target="_blank">Anleitung</a></li>
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" onclick="ZohoLightbox.open(); return false;">30 Minuten gratis testen</a>
-                </li>
-                <li class="d-flex d-md-none">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="anleitung-nubart-translate.html" target="_blank" rel="noopener">Anleitung</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">30 Minuten gratis testen</a></li>
+<!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
+</div>
 </header>
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="." style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
-                </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li style="margin-right: 22px;"><a target="_blank" href="anleitung-nubart-translate.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;Anleitung</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="index.html#faq">FAQ</a></li>
-                    <li style="margin-right: 22px;"><a href="index.html#pricing">Preise</a></li>
-                    <li style="margin-right: 22px;"><a href="agb.html">AGB</a></li>
-                    <li>
-                        <a class="getstarted scrollto"
-                           href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" onclick="ZohoLightbox.open(); return false;">30 Minuten gratis testen</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
-</header>
-
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">Startseite</a></li>
-            <li><a href="../blog/">Nubart-Blog</a></li>
-            <li>Warum KI-Dolmetschen Namen falsch wiedergibt</li>
-        </ol>
-    </div>
-</section>
-
-<main id="main">
-
-    <section class="inner-page services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Dr. Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO von Nubart</p>
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>Warum KI-Dolmetschsysteme Namen auch nach der Vorbereitung noch falsch wiedergeben</h1>
-                    <img src="../../assets/img/blog/cover-why-ai-interpretation-gets-names-wrong.webp" class="img-fluid"
-                         alt="Namensschild auf einem Konferenztisch: Der aufgedruckte Name Jane Smith ist rot durchgestrichen, darunter steht handschriftlich Janet."><br><br>
-
-                    <p class="lead">Unsere Kunden für <a href="../simultan-uebersetzung-ki/">Nubart TRANSLATE</a>, unser KI-Simultandolmetschsystem für Live-Veranstaltungen, schicken uns ihre Programme, Präsentationen und Rednerlisten. Unser Team verwendet diese Unterlagen, um <a href="../simultan-uebersetzung-ki/#preparation">die KI auf die jeweilige Veranstaltung vorzubereiten</a>. Trotzdem erhalten wir gelegentlich nach einer Veranstaltung eine Nachricht mit einer Frage wie dieser: „Der Firmenname stand doch in meinen Folien, die ich euch geschickt hatte. Warum hat die KI ihn dann falsch wiedergegeben?“ Das ist eine berechtigte Frage. In vielen Fällen liegt der Fehler bereits vor der eigentlichen Übersetzung: Das System hat etwas anderes erkannt als das, was der Redner tatsächlich gesagt hat. Als Konferenzdolmetscherin kenne ich diese Schwierigkeit nur zu gut. Ein Name, den man im Programm schwarz auf weiß liest, kann ganz anders klingen, wenn ihn jemand schnell und laut ausspricht. In diesem Artikel erklären wir die drei Schritte des KI-Dolmetschprozesses, bei denen Fehler mit Namen auftreten können, und zeigen, wie die Vorbereitung Ihrer Unterlagen dabei hilft, sie zu vermeiden.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;" />
-
-                    <h2 id="three-steps">Drei Schritte, drei mögliche Fehlerquellen bei der Wiedergabe von Namen</h2>
-
-                    <p>Beim KI-Dolmetschen arbeiten drei Systeme nacheinander. Zunächst hört die Spracherkennung dem Redner zu und wandelt das Gesprochene in Text um. Anschließend übersetzt eine Übersetzungs-Engine diesen Text – jeweils in kurzen Abschnitten. Zum Schluss gibt eine synthetische Stimme die Übersetzung wieder. Nubart TRANSLATE stellt alle Übersetzungen sowohl als Audio als auch in Textform bereit.</p>
-
-                    <ol class="step-diagram row g-3" aria-label="Die drei Schritte des KI-Dolmetschens und die typischen Fehlerquellen in jeder Phase">
-                        <li class="col-md-4">
-                            <div class="step-box">
-                                <span class="step-name">1. Spracherkennung</span>
-                                <span>wandelt das Gesprochene in Text um</span>
-                                <span class="step-error">Typischer Fehler: Der Name wird falsch erkannt</span>
-                            </div>
-                        </li>
-                        <li class="col-md-4">
-                            <div class="step-box">
-                                <span class="step-name">2. Übersetzung</span>
-                                <span>übersetzt den Text Abschnitt für Abschnitt</span>
-                                <span class="step-error">Typischer Fehler: Der Name wird falsch übersetzt</span>
-                            </div>
-                        </li>
-                        <li class="col-md-4">
-                            <div class="step-box">
-                                <span class="step-name">3. Sprachsynthese</span>
-                                <span>gibt die Übersetzung laut wieder</span>
-                                <span class="step-error">Typischer Fehler: Der Name wird falsch ausgesprochen</span>
-                            </div>
-                        </li>
-                    </ol>
-                    <p>Fehler bei Namen können in einer dieser drei Phasen auftreten. Je nachdem, in welcher Phase der Fehler entsteht, ist eine andere Lösung gefragt. Wenn ein Kunde uns mitteilt, dass ein Begriff falsch wiedergegeben wurde, denkt er in der Regel an die Übersetzung. Wir hingegen denken aufgrund unserer Erfahrung aus hunderten von Veranstaltungen zuerst an die „Transkription“. Unsere erste Frage lautet deshalb immer: Was hat die Spracherkennung tatsächlich erkannt? Wenn sie das falsche Wort transkribiert hat, hat die Übersetzungs-Engine den richtigen Begriff nie zu Gesicht bekommen.</p>
-
-                    <h2 id="misheard">Wenn das System etwas anderes hört</h2>
-
-                    <p>Nehmen wir den Firmennamen „Accenture“, ausgesprochen von einem deutschen Redner während eines Vortrags auf Deutsch. Wenn der Name in den Unterlagen vorkommt, bereitet unser Team die Spracherkennung gezielt darauf vor. Im Grunde geben wir dem System folgende Anweisung: Wenn du etwas hörst, das ungefähr wie „aksentür“, „axentür“ oder „aksentschur“ klingt, ist wahrscheinlich „Accenture“ gemeint. Transkribiere den Namen also als „Accenture“. So erhält die Übersetzungs-Engine den korrekten Namen in der Transkription und kann ihn bei der Übersetzung unverändert übernehmen.</p>
-
-                    <p>Was aber, wenn ein Redner den Namen unerwartet ausspricht – zum Beispiel eher wie „Achsentür“? Das klingt zufällig wie ein deutsches Wort: eine Achsentür (was auch immer das sein mag!). Wenn diese Aussprachevariante nicht zu den vorbereiteten Varianten gehört, könnte die Spracherkennung tatsächlich „Achsentür“ transkribieren. Die Übersetzungs-Engine übersetzt dann dieses Wort ganz korrekt als „axle door“.</p>
-                    <p class="pull-quote">Die Übersetzung stimmt also – aber sie übersetzt das falsche Wort.</p>
-
-                    <p>Ähnlich verhält es sich mit Personennamen. Ein französischer Name wie „Thibaut“ kann ganz unterschiedlich klingen, je nachdem, ob ihn jemand auf Englisch, Spanisch oder Deutsch ausspricht. Wir bereiten die wahrscheinlichsten Aussprachevarianten vor. Doch es ist unmöglich, jede denkbare Aussprache vorherzusehen – bei all den unterschiedlichen Akzenten und Sprechgeschwindigkeiten. Nach unserer Erfahrung mit Nubart TRANSLATE gehen etwa drei Viertel aller Fehler darauf zurück, dass die Spracherkennung nicht korrekt erfasst, was der Redner gesagt hat.</p>
-
-                    <p>Auch die Forschung kommt zu ähnlichen Ergebnissen. Eine Studie zur Wiedergabe von Personennamen in der Sprachübersetzung zeigte, dass solche Systeme Schwierigkeiten mit Namen haben. Bei Systemen, die das Gesprochene zunächst transkribieren und anschließend den Text übersetzen, entsteht ein Großteil der Fehler bereits bei der Spracherkennung (<a href="https://arxiv.org/abs/2205.06755" target="_blank" rel="noopener">Gaido et al., 2022</a>). Eine weitere Untersuchung aus dem Jahr 2024 testete Sprachübersetzungssysteme anhand von Namen in aufgezeichneten Vorträgen. Eine Liste der zu erwartenden Namen zur Verfügung zu stellen, verbesserte die Ergebnisse. Dennoch erkannte selbst das beste System noch etwa jeden achten Namen einer Organisation nicht korrekt (<a href="https://aclanthology.org/2024.iwslt-1.35/" target="_blank" rel="noopener">Awiszus et al., 2024</a>). Die Systeme konnten dabei die gesamte Aufzeichnung auf einmal verarbeiten. Beim Live-Dolmetschen hingegen müssen Entscheidungen in Echtzeit getroffen werden. Beide Studien bestätigen, was wir auch bei der Auswertung unserer eigenen Transkriptionen beobachten.</p>
-                    <h2 id="rare-terms">Wenn ein seltener Name wie ein geläufiger klingt</h2>
-
-                    <p>Ein zweiter Fall ist etwas schwieriger. Nehmen wir an, bei einer Veranstaltung geht es um zwei Personen mit den Nachnamen „Hahn“ und „Haan“. Beide Namen werden im Deutschen gleich ausgesprochen, bezeichnen aber unterschiedliche Personen. Beide Schreibweisen sind in den Sprachdaten vertreten, mit denen das System vorbereitet wurde. Wenn die Aussprache keinen Hinweis darauf gibt, welcher Name gemeint ist, neigt die Spracherkennung dazu, die geläufigere Schreibweise „Hahn“ zu wählen.</p>
-
-                    <p>Eine gezielte Vorbereitung kann dem System helfen, auch den selteneren Namen „Haan“ korrekt zu erkennen. Wir können ihm jedoch nicht einfach vorgeben, jede entsprechende Aussprache als „Haan“ zu transkribieren. Schließlich wird bei derselben Veranstaltung auch ein Herr Hahn erwähnt. Besonders häufig tritt diese Art von Verwechslung bei Namen mit identischer Aussprache, aber unterschiedlicher Schreibweise auf. Auch kurze Abkürzungen und Namen, die wie ganz gewöhnliche Wörter klingen, können davon betroffen sein.</p>
-
-                    <h2 id="heard-correctly">Wenn das Wort richtig erkannt wurde</h2>
-
-                    <p>Manchmal transkribiert die Spracherkennung das richtige Wort, und der Fehler entsteht erst im nächsten Schritt.</p>
-
-                    <p>Die Übersetzungs-Engine arbeitet normalerweise mit kurzen Textabschnitten und hat keinen umfassenden Überblick über das Gesprächsthema. Deshalb kann sie ein Wort mit mehreren Bedeutungen falsch übersetzen. Das deutsche Wort „Schalter“ kann beispielsweise je nach Zusammenhang „switch“ oder „counter“ bedeuten. Um solche Fehler zu vermeiden, erstellt unser Team einen kurzen Kontexttext über die Veranstaltung in der Sprache des Redners und stellt ihn der Übersetzungs-Engine zur Verfügung. Diese berücksichtigt den Kontext bei jedem Übersetzungsabschnitt – ähnlich wie ein Dolmetscher, der seine Vorbereitungsnotizen im Hinterkopf behält. Bei Begriffen, die immer auf eine bestimmte Weise übersetzt oder gar nicht übersetzt werden sollen, legt unser Team die entsprechenden Vorgaben für jede Zielsprache einzeln fest. Geht es beispielsweise um ein technisches Thema, wird „Schalter“ mit größerer Wahrscheinlichkeit als „switch“ und nicht als „counter“ übersetzt.</p>
-
-                    <p>Der letzte Schritt betrifft die Sprachausgabe. Eine synthetische Stimme spricht fremdsprachige Namen nach den Lautregeln ihrer eigenen Sprache aus. So könnte beispielsweise eine englische Stimme den deutschen Nachnamen „Grünwald“ so aussprechen, dass ihn jemand, der mit der deutschen Aussprache vertraut ist, kaum wiedererkennen würde. Auch die Aussprache lässt sich manuell anpassen.</p>
-
-                    <p>Eigennamen müssen je nach Art und Verwendungszweck unterschiedlich behandelt werden. Ein Firmenname wie „Accenture“ wird beispielsweise in allen Sprachen gleich geschrieben. Bei Städten kann sich der Name dagegen je nach Sprache unterscheiden: Aus „Köln“ wird im Englischen „Cologne“ – und das ist völlig korrekt. Personennamen behalten ihre Schreibweise, ihre Aussprache kann sich jedoch von Sprache zu Sprache ändern. Abkürzungen wiederum können wie ein Wort oder Buchstabe für Buchstabe ausgesprochen werden. Ein einfaches Glossar reicht deshalb selten aus, um alle Probleme zu lösen. Jeder Name braucht eine eigene Herangehensweise.</p>
-                    <p>Bei den wichtigsten Namen recherchiert unser Team die Aussprache mithilfe des Internationalen Phonetischen Alphabets (IPA) und berücksichtigt dabei die Sprachen der Redner, die uns der Kunde bei der Auftragserteilung mitteilt. Etwa 60 % unseres Vorbereitungsprozesses sind automatisiert und basieren auf den Dateien, die der Kunde in sein passwortgeschütztes Kunden-Dashboard hochlädt. Entscheidungen wie diese trifft jedoch weiterhin unser sprachlich geschultes Team – nicht die KI.</p>
-
-                    <h2 id="never-prepared">Wörter, auf die das System nicht vorbereitet wurde – und warum mehr nicht immer besser ist</h2>
-
-                    <p>Die Vorbereitung kann sich nur auf das stützen, was in den Unterlagen steht. Taucht ein Name darin nicht auf, kann unser Team auch nicht wissen, dass er besonders behandelt werden muss. Dasselbe gilt für Unterlagen, die zu spät eintreffen. Manche Aspekte einer Veranstaltung lassen sich grundsätzlich nicht im Voraus vorbereiten, denn Live-Veranstaltungen sind von Natur aus unvorhersehbar. Bei einer Frage-und-Antwort-Runde weiß beispielsweise niemand, welche Fragen das Publikum stellen oder welche Namen in den Antworten fallen werden. Die besten Beiträge sind oft gerade diejenigen, die spontan und ungeplant entstehen. Ein menschlicher Dolmetscher steht vor derselben Herausforderung. Was das für Ihre Gäste und die Vereinbarung mit Ihrem Kunden bedeutet, erläutere ich im Artikel <a href="ki-dolmetschen-fehler-hinweis-gaeste.html">„Kann KI-Dolmetschen schwerwiegende Fehler machen?“</a>.</p>
-
-                    <p>Natürlich möchten viele Kunden am liebsten alles schicken: jedes Dokument, jede Begriffsliste, Hunderte von Seiten. In der Regel hilft das jedoch nicht weiter. Unser Team bereitet die Spracherkennung gezielt auf Wörter vor, bei denen tatsächlich ein Fehlerrisiko besteht, etwa Namen, Abkürzungen, eigens erfundene Produktnamen und ungewöhnliche Schreibweisen. Gewöhnliche Wörter lassen wir bewusst außen vor, denn eine zu lange Liste kann die Erkennung anderer geläufiger Wörter beeinträchtigen, die ähnlich klingen. Auch der Kontexttext für die Übersetzungs-Engine ist aus gutem Grund in seiner Länge begrenzt: Er wird bei jedem Übersetzungsabschnitt mitgeschleppt, und ein zu umfangreicher Kontext kann die Übersetzungsqualität verschlechtern. Zu einer guten Vorbereitung gehört deshalb nicht nur die Entscheidung, was aufgenommen wird, sondern auch, was besser weggelassen wird. Dasselbe Phänomen beschreibe ich im Zusammenhang mit umfangreichen Begriffslisten im Artikel <a href="erwartungen-ki-vs-menschliche-dolmetscher.html#long-glossaries">„Was Sie vom KI-Dolmetschen im Vergleich zum menschlichen Dolmetschen erwarten können“</a>.</p>
-                    <h2 id="preparing-not-training">Die Vorbereitung der KI ist nicht dasselbe wie ihr Training</h2>
-
-                    <p>Manche Kunden gehen davon aus, dass die KI ihre Terminologie lernt und sich mit jeder Veranstaltung verbessert. Doch so funktioniert es nicht. Beim Training eines KI-Modells geht es darum, es mit riesigen Datenmengen zu füttern, damit es daraus lernt. Das ist zwar grundsätzlich möglich, gehört aber nicht zu dem, was wir für einzelne Veranstaltungen leisten, und wäre dafür auch unverhältnismäßig aufwendig und teuer. Stattdessen <em>bereitet</em> unser Team bereits existierende Modelle gezielt auf die jeweilige Veranstaltung <em>vor</em>. Das lässt sich mit der Vorbereitung eines menschlichen Dolmetschers vergleichen: Er verfügt bereits über das nötige Wissen und die erforderlichen Fähigkeiten (das "Modell" ist bereits in seinem Kopf), muss sich aber noch mit dem Thema der Veranstaltung vertraut machen. </p>
-
-                    <p>Das hat zwei wichtige Konsequenzen. Erstens werden Ihre Unterlagen ausschließlich für Ihre Veranstaltung verwendet. Die Inhalte Ihrer Veranstaltung werden nicht zum Training von KI-Modellen genutzt, und unseren Partnern ist dies vertraglich untersagt. Zweitens verbessert sich das System nicht einfach dadurch, dass es zuhört. Eine Präsentation vor der Veranstaltung mehrmals der Ki-Übersetzung laut vorzulesen, verbessert das Ergebnis also nicht. Jede Veranstaltung wird auf Grundlage ihrer eigenen Unterlagen vorbereitet.</p>
-
-                    <h2 id="what-helps">Was Sie tun können – und was passiert, wenn ein Begriff falsch wiedergegeben wurde</h2>
-
-                    <p>Laden Sie in Ihrem Kundenbereich alles hoch, was Sie auch einem menschlichen Dolmetscher zur Verfügung stellen würden: das Programm, die Präsentationsfolien, die Biografien der Redner und die Produktinformationen. Unser Team weiß, worauf es bei der Vorbereitung ankommt, und kümmert sich darum. Achten Sie darauf, dass die Namen der Redner, der Produkte und des Veranstaltungsortes irgendwo in den Unterlagen auftauchen. Ein eigenes Glossar müssen Sie nicht erstellen. Falls bestimmte Namen oder Begriffe auf eine bestimmte Weise übersetzt oder ausgesprochen werden sollen, genügt eine kurze Liste mit diesen Angaben. Schicken Sie uns die Unterlagen möglichst frühzeitig, denn die Vorbereitung der KI braucht Zeit. Materialien, die erst wenige Stunden vor Veranstaltungsbeginn eintreffen, können möglicherweise nicht mehr berücksichtigt werden.</p>
-
-                    <p>Falls bei Ihrer Veranstaltung ein Begriff falsch wiedergegeben wurde, teilen Sie uns bitte mit, welches Wort Sie erwartet hätten, ungefähr wann es gesagt wurde und, falls zutreffend, in welchem Raum. Sofern Sie nicht die sofortige Löschung Ihrer Veranstaltungsdaten gewählt haben, können wir die Transkription überprüfen und feststellen, in welcher der drei Phasen der Fehler aufgetreten ist. So lässt sich feststellen, ob das Problem bei der Spracherkennung, der Übersetzung oder der Sprachausgabe lag. Die Erkenntnisse daraus können wir bei der Vorbereitung Ihrer nächsten Veranstaltung berücksichtigen.</p>
-
-                    <p>Wenn Sie ganz sichergehen möchten, können Sie auch einen Test mit einer speziell auf Ihre Veranstaltung vorbereiteten KI anfordern. Bei dieser kostenpflichtigen Option bereitet unser Team das System anhand Ihrer Unterlagen vor, und Sie können es 30 Minuten lang ausprobieren. Sollten einzelne Wörter trotz der Vorbereitung noch nicht korrekt erkannt, übersetzt oder ausgesprochen werden, geben Sie uns Bescheid. Unser Team kümmert sich dann erneut darum. Eine Überarbeitungsrunde ist im Preis inbegriffen.</p>
-
-                </div>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="anleitung-nubart-translate.html" target="_blank" rel="noopener">Anleitung</a>
+                <a href="./#faq">FAQ</a>
+                <a href="./#pricing">Preise</a>
+                <a class="nb-product-nav__extra" href="agb.html">AGB</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">30 Minuten gratis testen</a>
             </div>
         </div>
-    </section>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Brotkrumennavigation">
+                    <a class="nb-link" href="../">Startseite</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">Nubart-Blog</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Warum KI-Dolmetschen Namen falsch wiedergibt</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Warum KI-Dolmetschsysteme Namen auch nach der Vorbereitung noch falsch wiedergeben</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Dr. Rosa Sala</strong><br>CEO von Nubart</p>
+                </div>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                    <img src="../../assets/img/blog/cover-why-ai-interpretation-gets-names-wrong.webp" width="1000" height="500" alt="Namensschild auf einem Konferenztisch: Der aufgedruckte Name Jane Smith ist rot durchgestrichen, darunter steht handschriftlich Janet." fetchpriority="high">
+                </figure>
+                <p class="nb-lede nb-article__intro">Unsere Kunden für <a class="nb-link" href="../simultan-uebersetzung-ki/">Nubart TRANSLATE</a>, unser KI-Simultandolmetschsystem für Live-Veranstaltungen, schicken uns ihre Programme, Präsentationen und Rednerlisten. Unser Team verwendet diese Unterlagen, um <a class="nb-link" href="../simultan-uebersetzung-ki/#preparation">die KI auf die jeweilige Veranstaltung vorzubereiten</a>. Trotzdem erhalten wir gelegentlich nach einer Veranstaltung eine Nachricht mit einer Frage wie dieser: „Der Firmenname stand doch in meinen Folien, die ich euch geschickt hatte. Warum hat die KI ihn dann falsch wiedergegeben?“ Das ist eine berechtigte Frage. In vielen Fällen liegt der Fehler bereits vor der eigentlichen Übersetzung: Das System hat etwas anderes erkannt als das, was der Redner tatsächlich gesagt hat. Als Konferenzdolmetscherin kenne ich diese Schwierigkeit nur zu gut. Ein Name, den man im Programm schwarz auf weiß liest, kann ganz anders klingen, wenn ihn jemand schnell und laut ausspricht. In diesem Artikel erklären wir die drei Schritte des KI-Dolmetschprozesses, bei denen Fehler mit Namen auftreten können, und zeigen, wie die Vorbereitung Ihrer Unterlagen dabei hilft, sie zu vermeiden.</p>
+            </div>
+            <div class="nb-article__body">
+                <h2 id="three-steps">Drei Schritte, drei mögliche Fehlerquellen bei der Wiedergabe von Namen</h2>
+
+                <p>Beim KI-Dolmetschen arbeiten drei Systeme nacheinander. Zunächst hört die Spracherkennung dem Redner zu und wandelt das Gesprochene in Text um. Anschließend übersetzt eine Übersetzungs-Engine diesen Text – jeweils in kurzen Abschnitten. Zum Schluss gibt eine synthetische Stimme die Übersetzung wieder. Nubart TRANSLATE stellt alle Übersetzungen sowohl als Audio als auch in Textform bereit.</p>
+
+                <ol class="nb-steps nb-card nb-article__callout nb-article__process" role="list" aria-label="Die drei Schritte des KI-Dolmetschens und die typischen Fehlerquellen in jeder Phase">
+                    <li><div>
+                        <strong><span class="nb-visually-hidden">1. </span>Spracherkennung</strong>
+                        <span>wandelt das Gesprochene in Text um</span>
+                        <small>Typischer Fehler: Der Name wird falsch erkannt</small>
+                    </div></li>
+                    <li><div>
+                        <strong><span class="nb-visually-hidden">2. </span>Übersetzung</strong>
+                        <span>übersetzt den Text Abschnitt für Abschnitt</span>
+                        <small>Typischer Fehler: Der Name wird falsch übersetzt</small>
+                    </div></li>
+                    <li><div>
+                        <strong><span class="nb-visually-hidden">3. </span>Sprachsynthese</strong>
+                        <span>gibt die Übersetzung laut wieder</span>
+                        <small>Typischer Fehler: Der Name wird falsch ausgesprochen</small>
+                    </div></li>
+                </ol>
+                <p>Fehler bei Namen können in einer dieser drei Phasen auftreten. Je nachdem, in welcher Phase der Fehler entsteht, ist eine andere Lösung gefragt. Wenn ein Kunde uns mitteilt, dass ein Begriff falsch wiedergegeben wurde, denkt er in der Regel an die Übersetzung. Wir hingegen denken aufgrund unserer Erfahrung aus hunderten von Veranstaltungen zuerst an die „Transkription“. Unsere erste Frage lautet deshalb immer: Was hat die Spracherkennung tatsächlich erkannt? Wenn sie das falsche Wort transkribiert hat, hat die Übersetzungs-Engine den richtigen Begriff nie zu Gesicht bekommen.</p>
+
+                <h2 id="misheard">Wenn das System etwas anderes hört</h2>
+
+                <p>Nehmen wir den Firmennamen „Accenture“, ausgesprochen von einem deutschen Redner während eines Vortrags auf Deutsch. Wenn der Name in den Unterlagen vorkommt, bereitet unser Team die Spracherkennung gezielt darauf vor. Im Grunde geben wir dem System folgende Anweisung: Wenn du etwas hörst, das ungefähr wie „aksentür“, „axentür“ oder „aksentschur“ klingt, ist wahrscheinlich „Accenture“ gemeint. Transkribiere den Namen also als „Accenture“. So erhält die Übersetzungs-Engine den korrekten Namen in der Transkription und kann ihn bei der Übersetzung unverändert übernehmen.</p>
+
+                <p>Was aber, wenn ein Redner den Namen unerwartet ausspricht – zum Beispiel eher wie „Achsentür“? Das klingt zufällig wie ein deutsches Wort: eine Achsentür (was auch immer das sein mag!). Wenn diese Aussprachevariante nicht zu den vorbereiteten Varianten gehört, könnte die Spracherkennung tatsächlich „Achsentür“ transkribieren. Die Übersetzungs-Engine übersetzt dann dieses Wort ganz korrekt als „axle door“.</p>
+                <p class="nb-article__pull-quote">Die Übersetzung stimmt also – aber sie übersetzt das falsche Wort.</p>
+
+                <p>Ähnlich verhält es sich mit Personennamen. Ein französischer Name wie „Thibaut“ kann ganz unterschiedlich klingen, je nachdem, ob ihn jemand auf Englisch, Spanisch oder Deutsch ausspricht. Wir bereiten die wahrscheinlichsten Aussprachevarianten vor. Doch es ist unmöglich, jede denkbare Aussprache vorherzusehen – bei all den unterschiedlichen Akzenten und Sprechgeschwindigkeiten. Nach unserer Erfahrung mit Nubart TRANSLATE gehen etwa drei Viertel aller Fehler darauf zurück, dass die Spracherkennung nicht korrekt erfasst, was der Redner gesagt hat.</p>
+
+                <p>Auch die Forschung kommt zu ähnlichen Ergebnissen. Eine Studie zur Wiedergabe von Personennamen in der Sprachübersetzung zeigte, dass solche Systeme Schwierigkeiten mit Namen haben. Bei Systemen, die das Gesprochene zunächst transkribieren und anschließend den Text übersetzen, entsteht ein Großteil der Fehler bereits bei der Spracherkennung (<a class="nb-link" href="https://arxiv.org/abs/2205.06755" target="_blank" rel="noopener">Gaido et al., 2022</a>). Eine weitere Untersuchung aus dem Jahr 2024 testete Sprachübersetzungssysteme anhand von Namen in aufgezeichneten Vorträgen. Eine Liste der zu erwartenden Namen zur Verfügung zu stellen, verbesserte die Ergebnisse. Dennoch erkannte selbst das beste System noch etwa jeden achten Namen einer Organisation nicht korrekt (<a class="nb-link" href="https://aclanthology.org/2024.iwslt-1.35/" target="_blank" rel="noopener">Awiszus et al., 2024</a>). Die Systeme konnten dabei die gesamte Aufzeichnung auf einmal verarbeiten. Beim Live-Dolmetschen hingegen müssen Entscheidungen in Echtzeit getroffen werden. Beide Studien bestätigen, was wir auch bei der Auswertung unserer eigenen Transkriptionen beobachten.</p>
+                <h2 id="rare-terms">Wenn ein seltener Name wie ein geläufiger klingt</h2>
+
+                <p>Ein zweiter Fall ist etwas schwieriger. Nehmen wir an, bei einer Veranstaltung geht es um zwei Personen mit den Nachnamen „Hahn“ und „Haan“. Beide Namen werden im Deutschen gleich ausgesprochen, bezeichnen aber unterschiedliche Personen. Beide Schreibweisen sind in den Sprachdaten vertreten, mit denen das System vorbereitet wurde. Wenn die Aussprache keinen Hinweis darauf gibt, welcher Name gemeint ist, neigt die Spracherkennung dazu, die geläufigere Schreibweise „Hahn“ zu wählen.</p>
+
+                <p>Eine gezielte Vorbereitung kann dem System helfen, auch den selteneren Namen „Haan“ korrekt zu erkennen. Wir können ihm jedoch nicht einfach vorgeben, jede entsprechende Aussprache als „Haan“ zu transkribieren. Schließlich wird bei derselben Veranstaltung auch ein Herr Hahn erwähnt. Besonders häufig tritt diese Art von Verwechslung bei Namen mit identischer Aussprache, aber unterschiedlicher Schreibweise auf. Auch kurze Abkürzungen und Namen, die wie ganz gewöhnliche Wörter klingen, können davon betroffen sein.</p>
+
+                <h2 id="heard-correctly">Wenn das Wort richtig erkannt wurde</h2>
+
+                <p>Manchmal transkribiert die Spracherkennung das richtige Wort, und der Fehler entsteht erst im nächsten Schritt.</p>
+
+                <p>Die Übersetzungs-Engine arbeitet normalerweise mit kurzen Textabschnitten und hat keinen umfassenden Überblick über das Gesprächsthema. Deshalb kann sie ein Wort mit mehreren Bedeutungen falsch übersetzen. Das deutsche Wort „Schalter“ kann beispielsweise je nach Zusammenhang „switch“ oder „counter“ bedeuten. Um solche Fehler zu vermeiden, erstellt unser Team einen kurzen Kontexttext über die Veranstaltung in der Sprache des Redners und stellt ihn der Übersetzungs-Engine zur Verfügung. Diese berücksichtigt den Kontext bei jedem Übersetzungsabschnitt – ähnlich wie ein Dolmetscher, der seine Vorbereitungsnotizen im Hinterkopf behält. Bei Begriffen, die immer auf eine bestimmte Weise übersetzt oder gar nicht übersetzt werden sollen, legt unser Team die entsprechenden Vorgaben für jede Zielsprache einzeln fest. Geht es beispielsweise um ein technisches Thema, wird „Schalter“ mit größerer Wahrscheinlichkeit als „switch“ und nicht als „counter“ übersetzt.</p>
+
+                <p>Der letzte Schritt betrifft die Sprachausgabe. Eine synthetische Stimme spricht fremdsprachige Namen nach den Lautregeln ihrer eigenen Sprache aus. So könnte beispielsweise eine englische Stimme den deutschen Nachnamen „Grünwald“ so aussprechen, dass ihn jemand, der mit der deutschen Aussprache vertraut ist, kaum wiedererkennen würde. Auch die Aussprache lässt sich manuell anpassen.</p>
+
+                <p>Eigennamen müssen je nach Art und Verwendungszweck unterschiedlich behandelt werden. Ein Firmenname wie „Accenture“ wird beispielsweise in allen Sprachen gleich geschrieben. Bei Städten kann sich der Name dagegen je nach Sprache unterscheiden: Aus „Köln“ wird im Englischen „Cologne“ – und das ist völlig korrekt. Personennamen behalten ihre Schreibweise, ihre Aussprache kann sich jedoch von Sprache zu Sprache ändern. Abkürzungen wiederum können wie ein Wort oder Buchstabe für Buchstabe ausgesprochen werden. Ein einfaches Glossar reicht deshalb selten aus, um alle Probleme zu lösen. Jeder Name braucht eine eigene Herangehensweise.</p>
+                <p>Bei den wichtigsten Namen recherchiert unser Team die Aussprache mithilfe des Internationalen Phonetischen Alphabets (IPA) und berücksichtigt dabei die Sprachen der Redner, die uns der Kunde bei der Auftragserteilung mitteilt. Etwa 60 % unseres Vorbereitungsprozesses sind automatisiert und basieren auf den Dateien, die der Kunde in sein passwortgeschütztes Kunden-Dashboard hochlädt. Entscheidungen wie diese trifft jedoch weiterhin unser sprachlich geschultes Team – nicht die KI.</p>
+
+                <h2 id="never-prepared">Wörter, auf die das System nicht vorbereitet wurde – und warum mehr nicht immer besser ist</h2>
+
+                <p>Die Vorbereitung kann sich nur auf das stützen, was in den Unterlagen steht. Taucht ein Name darin nicht auf, kann unser Team auch nicht wissen, dass er besonders behandelt werden muss. Dasselbe gilt für Unterlagen, die zu spät eintreffen. Manche Aspekte einer Veranstaltung lassen sich grundsätzlich nicht im Voraus vorbereiten, denn Live-Veranstaltungen sind von Natur aus unvorhersehbar. Bei einer Frage-und-Antwort-Runde weiß beispielsweise niemand, welche Fragen das Publikum stellen oder welche Namen in den Antworten fallen werden. Die besten Beiträge sind oft gerade diejenigen, die spontan und ungeplant entstehen. Ein menschlicher Dolmetscher steht vor derselben Herausforderung. Was das für Ihre Gäste und die Vereinbarung mit Ihrem Kunden bedeutet, erläutere ich im Artikel <a class="nb-link" href="ki-dolmetschen-fehler-hinweis-gaeste.html">„Kann KI-Dolmetschen schwerwiegende Fehler machen?“</a>.</p>
+
+                <p>Natürlich möchten viele Kunden am liebsten alles schicken: jedes Dokument, jede Begriffsliste, Hunderte von Seiten. In der Regel hilft das jedoch nicht weiter. Unser Team bereitet die Spracherkennung gezielt auf Wörter vor, bei denen tatsächlich ein Fehlerrisiko besteht, etwa Namen, Abkürzungen, eigens erfundene Produktnamen und ungewöhnliche Schreibweisen. Gewöhnliche Wörter lassen wir bewusst außen vor, denn eine zu lange Liste kann die Erkennung anderer geläufiger Wörter beeinträchtigen, die ähnlich klingen. Auch der Kontexttext für die Übersetzungs-Engine ist aus gutem Grund in seiner Länge begrenzt: Er wird bei jedem Übersetzungsabschnitt mitgeschleppt, und ein zu umfangreicher Kontext kann die Übersetzungsqualität verschlechtern. Zu einer guten Vorbereitung gehört deshalb nicht nur die Entscheidung, was aufgenommen wird, sondern auch, was besser weggelassen wird. Dasselbe Phänomen beschreibe ich im Zusammenhang mit umfangreichen Begriffslisten im Artikel <a class="nb-link" href="erwartungen-ki-vs-menschliche-dolmetscher.html#long-glossaries">„Was Sie vom KI-Dolmetschen im Vergleich zum menschlichen Dolmetschen erwarten können“</a>.</p>
+                <h2 id="preparing-not-training">Die Vorbereitung der KI ist nicht dasselbe wie ihr Training</h2>
+
+                <p>Manche Kunden gehen davon aus, dass die KI ihre Terminologie lernt und sich mit jeder Veranstaltung verbessert. Doch so funktioniert es nicht. Beim Training eines KI-Modells geht es darum, es mit riesigen Datenmengen zu füttern, damit es daraus lernt. Das ist zwar grundsätzlich möglich, gehört aber nicht zu dem, was wir für einzelne Veranstaltungen leisten, und wäre dafür auch unverhältnismäßig aufwendig und teuer. Stattdessen <em>bereitet</em> unser Team bereits existierende Modelle gezielt auf die jeweilige Veranstaltung <em>vor</em>. Das lässt sich mit der Vorbereitung eines menschlichen Dolmetschers vergleichen: Er verfügt bereits über das nötige Wissen und die erforderlichen Fähigkeiten (das "Modell" ist bereits in seinem Kopf), muss sich aber noch mit dem Thema der Veranstaltung vertraut machen. </p>
+
+                <p>Das hat zwei wichtige Konsequenzen. Erstens werden Ihre Unterlagen ausschließlich für Ihre Veranstaltung verwendet. Die Inhalte Ihrer Veranstaltung werden nicht zum Training von KI-Modellen genutzt, und unseren Partnern ist dies vertraglich untersagt. Zweitens verbessert sich das System nicht einfach dadurch, dass es zuhört. Eine Präsentation vor der Veranstaltung mehrmals der Ki-Übersetzung laut vorzulesen, verbessert das Ergebnis also nicht. Jede Veranstaltung wird auf Grundlage ihrer eigenen Unterlagen vorbereitet.</p>
+
+                <h2 id="what-helps">Was Sie tun können – und was passiert, wenn ein Begriff falsch wiedergegeben wurde</h2>
+
+                <p>Laden Sie in Ihrem Kundenbereich alles hoch, was Sie auch einem menschlichen Dolmetscher zur Verfügung stellen würden: das Programm, die Präsentationsfolien, die Biografien der Redner und die Produktinformationen. Unser Team weiß, worauf es bei der Vorbereitung ankommt, und kümmert sich darum. Achten Sie darauf, dass die Namen der Redner, der Produkte und des Veranstaltungsortes irgendwo in den Unterlagen auftauchen. Ein eigenes Glossar müssen Sie nicht erstellen. Falls bestimmte Namen oder Begriffe auf eine bestimmte Weise übersetzt oder ausgesprochen werden sollen, genügt eine kurze Liste mit diesen Angaben. Schicken Sie uns die Unterlagen möglichst frühzeitig, denn die Vorbereitung der KI braucht Zeit. Materialien, die erst wenige Stunden vor Veranstaltungsbeginn eintreffen, können möglicherweise nicht mehr berücksichtigt werden.</p>
+
+                <p>Falls bei Ihrer Veranstaltung ein Begriff falsch wiedergegeben wurde, teilen Sie uns bitte mit, welches Wort Sie erwartet hätten, ungefähr wann es gesagt wurde und, falls zutreffend, in welchem Raum. Sofern Sie nicht die sofortige Löschung Ihrer Veranstaltungsdaten gewählt haben, können wir die Transkription überprüfen und feststellen, in welcher der drei Phasen der Fehler aufgetreten ist. So lässt sich feststellen, ob das Problem bei der Spracherkennung, der Übersetzung oder der Sprachausgabe lag. Die Erkenntnisse daraus können wir bei der Vorbereitung Ihrer nächsten Veranstaltung berücksichtigen.</p>
+
+                <p>Wenn Sie ganz sichergehen möchten, können Sie auch einen Test mit einer speziell auf Ihre Veranstaltung vorbereiteten KI anfordern. Bei dieser kostenpflichtigen Option bereitet unser Team das System anhand Ihrer Unterlagen vor, und Sie können es 30 Minuten lang ausprobieren. Sollten einzelne Wörter trotz der Vorbereitung noch nicht korrekt erkannt, übersetzt oder ausgesprochen werden, geben Sie uns Bescheid. Unser Team kümmert sich dann erneut darum. Eine Überarbeitungsrunde ist im Preis inbegriffen.</p>
+            </div>
+        </div>
+    </article>
 </main>
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Nützliche Links</p>
-                    <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../impressum.html" rel="nofollow">Impressum</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen - Nubart TRANSLATE</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Cookie-Einstellungen</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
-                    </ul>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Nützliche Links</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../de/kontakt.html">Kontakt</a></li>
+                    <li><a href="../../de/impressum.html" rel="nofollow">Impressum</a></li>
+                    <li><a href="agb.html" rel="nofollow">Allgemeine Geschäftsbedingungen – Nubart TRANSLATE</a></li>
+                    <li><a href="../../de/datenschutz-web.html" rel="nofollow">Datenschutz</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Cookie-Einstellungen</button></li>
+                    <li><a href="https://share.hsforms.com/1zz_2kT0_SPqvfHoYSBleWw1g33q" rel="nofollow">Abonnieren Sie unseren Newsletter</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Alle Rechte vorbehalten</p>
     </div>
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Alle Rechte vorbehalten
-        </div>
-    </div>
+    <a href="#top" class="nb-back-top" aria-label="Nach oben" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
 </footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=19" defer></script>
 
 <!-- Hubspot Analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=de');
-    });
-</script>
 </body>
 </html>

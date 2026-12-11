@@ -10,43 +10,31 @@
   <!-- Icons -->
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 
-  <!-- CSS -->
-  <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"/>
-  <link href="../../assets/css/printable-terms.css" rel="stylesheet"/>
-
-  <style>
-    /* Page-specific print overrides: portrait A4 with comfortable margins for a legal form */
-    @media print {
-      @page { size: A4 portrait; margin: 2cm; }
-      /* Allow long ordered lists (e.g. the 9 acknowledgements) to break across pages,
-         while keeping each individual item from being split mid-line. */
-      .content-area ol { page-break-inside: auto; }
-      .content-area ol li { page-break-inside: avoid; }
-    }
-  </style>
+  <link href="../../assets/css/nubart.css?v=17" rel="stylesheet"/>
+  <link href="../../assets/css/nubart-document.css" rel="stylesheet"/>
 </head>
-<body>
+<body class="nb-theme nb-document-page">
 
-<main id="main">
-<div class="terms-container">
-  <div class="row justify-content-center">
-   <div class="col-lg-8">
-    <div class="content-area">
+<main id="main" class="nb-document">
+  <article class="nb-document__sheet">
 
-    <div class="d-flex justify-content-between align-items-start mb-4">
-      <button onclick="window.print()" class="btn btn-primary no-print">
-        🖨️ Dokument drucken
+    <div class="nb-document__masthead">
+      <button type="button" onclick="window.print()" class="nb-button no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg>
+        Dokument drucken
       </button>
-      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" style="width: 260px;">
+      <img src="../../assets/img/logos/logo-nubart-translate-teal.svg" alt="Nubart TRANSLATE" class="nb-document__logo">
     </div>
 
     <h1>GENEHMIGUNG ZUM VERANSTALTUNGS-TEXTDOKUMENT</h1>
-    <p><strong>Dienst:</strong> Nubart TRANSLATE</p>
-    <p><strong>Dokumentversion:</strong> 1.1 &mdash; November 2026</p>
+    <div class="nb-document__meta">
+      <p><strong>Dienst:</strong> Nubart TRANSLATE</p>
+      <p><strong>Dokumentversion:</strong> 1.1 – November 2026</p>
+    </div>
 
-    <div class="alert alert-warning my-4">
+    <div class="nb-document__notice">
       <p><strong>Bitte lesen Sie dieses Dokument sorgfältig, bevor Sie es unterzeichnen.</strong> Diese Genehmigung dokumentiert eine spezifische Weisung des Kunden als Verantwortlichem an Nubart als Auftragsverarbeiter und ermöglicht zusätzliche Verarbeitungstätigkeiten außerhalb des Standardumfangs des bestehenden Auftragsverarbeitungsvertrags (AVV). Durch die Unterzeichnung bestätigt der Kunde, dass er befugt ist, alle hierin genannten Bedingungen zu akzeptieren.</p>
-      <p class="mb-0">Kunden, deren Arbeitsabläufe regelmäßig Transkripte, Archivierung oder nachträgliche Ereignisdokumentation erfordern, sollten spezialisierte Transkriptionsplattformen in Betracht ziehen, die speziell für die dauerhafte Inhaltsspeicherung und Dokumentenproduktion entwickelt wurden.</p>
+      <p>Kunden, deren Arbeitsabläufe regelmäßig Transkripte, Archivierung oder nachträgliche Ereignisdokumentation erfordern, sollten spezialisierte Transkriptionsplattformen in Betracht ziehen, die speziell für die dauerhafte Inhaltsspeicherung und Dokumentenproduktion entwickelt wurden.</p>
     </div>
 
     <h2>1. HINTERGRUND</h2>
@@ -61,18 +49,18 @@
 
     <h2>2. VERANSTALTUNGSDETAILS</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--event">
       <p><strong>Kunde (Verantwortlicher):</strong> _________________________________</p>
       <p><strong>Veranstaltungsdatum/-daten:</strong> _________________________________</p>
       <p><strong>Ausgangssprache(n):</strong> _________________________________</p>
-      <p class="mb-0"><strong>Zielsprache(n) des Veranstaltungs-Textdokuments:</strong> _________________________________</p>
+      <p><strong>Zielsprache(n) des Veranstaltungs-Textdokuments:</strong> _________________________________</p>
     </div>
 
     <h2>3. BESTÄTIGUNGEN DES KUNDEN</h2>
 
-    <p>Durch die Unterzeichnung dieser Genehmigung bestätigt der Kunde als Verantwortlicher Folgendes:</p>
+    <p class="nb-document__section-lead">Durch die Unterzeichnung dieser Genehmigung bestätigt der Kunde als Verantwortlicher Folgendes:</p>
 
-    <div class="bg-light p-4 my-3">
+    <div class="nb-document__panel nb-document__panel--acknowledgements">
       <ol>
         <li><strong>Ausdrückliche Anforderung und Rechtsgrundlage.</strong> Der Kunde fordert ausdrücklich, dass Nubart ein Veranstaltungs-Textdokument für die in Abschnitt 2 genannte Veranstaltung erstellt. Der Kunde bestätigt, dass diese Anforderung eine dokumentierte Weisung ist und dass er für diese Verarbeitung über eine gültige Rechtsgrundlage nach dem für ihn geltenden Datenschutzrecht verfügt.</li>
 
@@ -86,7 +74,7 @@
 
         <li><strong>Inhalt von Testsitzungen.</strong> Der Kunde bestätigt, dass rohe Veranstaltungsdaten Inhalte aus technischen Testsitzungen vor oder nach der Veranstaltung enthalten können. Nubart wird angemessene Anstrengungen unternehmen, identifizierbaren Testinhalt auszuschließen.</li>
 
-        <li><strong>Haftung.</strong> Die Haftung von Nubart im Zusammenhang mit dem Veranstaltungs-Textdokument richtet sich nach <a href="agb.html#section-9">Abschnitt 9 der Allgemeinen Geschäftsbedingungen</a>. Der Kunde ist für die Zwecke verantwortlich, für die er das Veranstaltungs-Textdokument verwendet.</li>
+        <li><strong>Haftung.</strong> Die Haftung von Nubart im Zusammenhang mit dem Veranstaltungs-Textdokument richtet sich nach <a class="nb-link" href="agb.html#section-9">Abschnitt 9 der Allgemeinen Geschäftsbedingungen</a>. Der Kunde ist für die Zwecke verantwortlich, für die er das Veranstaltungs-Textdokument verwendet.</li>
 
         <li><strong>Weisungsbefugnis.</strong> Der Kunde ist ordnungsgemäß befugt, Nubart im Rahmen dieser Genehmigung Weisungen zu erteilen.</li>
 
@@ -105,10 +93,10 @@
 
     <h2>5. UNTERZEICHNUNG</h2>
 
-    <div class="bg-light p-4 my-3 border-start border-4 border-primary">
+    <div class="nb-document__panel nb-document__panel--signature">
       <p>Durch die Unterzeichnung bestätigt der Kunde, dass er diese Genehmigung vollständig gelesen und verstanden hat, dass er alle Bestätigungen in Abschnitt 3 als Verantwortlicher akzeptiert und dass er befugt ist, diese Weisung an Nubart zu erteilen.</p>
 
-      <div class="my-4">
+      <div class="nb-document__signature-lines">
         <p><strong>Im Namen des Kunden (Verantwortlicher):</strong></p>
         <p>Vollständiger Name: _________________________________</p>
         <p>Berufsbezeichnung: _________________________________</p>
@@ -117,31 +105,26 @@
         <p>Unterschrift: _________________________________</p>
       </div>
 
-      <div class="bg-white p-3 mt-4 rounded">
-        <h3 class="mt-0">Ausgefülltes Formular senden an:</h3>
-        <ul class="mb-0">
+      <div class="nb-document__panel nb-document__panel--submission">
+        <h3>Ausgefülltes Formular senden an:</h3>
+        <ul>
           <li>Nubart GmbH (Kunden außerhalb Spaniens, Italiens, Portugals, Brasiliens, Lateinamerikas): <strong>info@nubart.eu</strong></li>
           <li>Digital Tangible SL (Kunden in Spanien, Italien, Portugal, Brasilien, Lateinamerika): <strong>info@digitaltangible.com</strong></li>
         </ul>
       </div>
     </div>
 
-    <footer class="mt-5 pt-3 border-top text-center text-muted small">
-      <p>Nubart TRANSLATE &mdash; Genehmigung zum Veranstaltungs-Textdokument v1.1<br>
+    <footer class="nb-document__footer">
+      <p>Nubart TRANSLATE – Genehmigung zum Veranstaltungs-Textdokument v1.1<br>
       Nubart GmbH, Berlin, Deutschland &nbsp;|&nbsp; Digital Tangible SL, Barcelona, Spanien<br>
       Dieses Dokument ist Teil des Vertragsrahmens zwischen dem Kunden und Nubart und sollte von beiden Parteien aufbewahrt werden.</p>
     </footer>
 
-    </div>
-   </div>
-  </div>
-</div>
-</main><!-- End #main -->
+  </article>
+</main>
 
-<div class="no-print text-center my-4">
-  <a href="./" style="color: #00a7b5; text-decoration: none;">
-    ← Zurück zu Nubart TRANSLATE
-  </a>
+<div class="nb-document__back no-print">
+  <a class="nb-link" href="./">← Zurück zu Nubart TRANSLATE</a>
 </div>
 
 </body>

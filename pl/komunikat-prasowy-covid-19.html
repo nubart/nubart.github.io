@@ -11,35 +11,28 @@
     <!-- Structured data -->
 
     <script type="application/ld+json">
-
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
         {
-            "@context": "http://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-               
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@id": "https://www.nubart.eu/pl/",
-                        "name": "Cyfrowy system audio i prowadzenia grup dla muzeów i atrakcji"
-                    }
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "item": {
-                        "@id": "https://www.nubart.eu/pl/komunikat-prasowy-covid-19.html",
-                        "name": "Covid-19 - Urządzenia audioguide"
-                    }
-                }
-            ]
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Nubart",
+            "item": "https://www.nubart.eu/pl/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Covid-19 - Urządzenia audioguide",
+            "item": "https://www.nubart.eu/pl/komunikat-prasowy-covid-19.html"
         }
-
+    ]
+}
     </script>
 
     <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+<script type="text/plain" data-category="analytics">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
@@ -61,8 +54,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="module" src="/js/cookieconsent-config.js"></script>
 
 
-    <title>komunikat prasowy covid-19</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Komunikat prasowy COVID-19</title>
     <meta name="description" content="Nubart opracowuje cyfrowy system 'covid-free', który pozwala na zachowanie higieny i dystansu społecznego w grupach.">
     <meta name="author" content="Nubart">
 
@@ -83,271 +75,160 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../assets/css/style.css" rel="stylesheet">
-
-    <!-- custom CSS file-->
-    <link href="../assets/css/custom.css" rel="stylesheet">
-
-
-
-
-    <!-- =======================================================
-    * Template Name: Dewi - v4.6.0
-    * Template URL: https://bootstrapmade.com/dewi-free-multi-purpose-html-template/
-    * Author: BootstrapMade.com
-    * License: https://bootstrapmade.com/license/
-    ======================================================== -->
+    <link href="../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../assets/css/nubart-article.css?v=9" rel="stylesheet">
 </head>
 
-<body>
-
-
-
-<!-- ======= Header ======= -->
-<header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo"> <img src="../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid" /> </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>Produkty</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="audioprzewodnik/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">Samodzielne wycieczki audio oparte na kodach QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="tour-guide-system/">
-                                <i class="bi bi-headset product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART LIVE</span>
-                                    <span class="product-description">System przewodników turystycznych z tłumaczeniem na żywo przez sztuczną inteligencję</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="tlumaczenie-symultaniczne-ai/">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">Tłumaczenie symultaniczne AI w czasie rzeczywistym podczas wydarzeń</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                    </ul>
+<body id="top" class="nb-theme nb-chrome nb-article-page">
+<a class="nb-skip nb-button" href="#main">Przejdź do treści</a>
+<!-- nubart:header:start -->
+<header class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../pl/" class="nb-site-header__brand"><img src="../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – strona główna"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menu główne" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Nawigacja główna">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Produkty <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../pl/audioprzewodnik/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Samodzielne wycieczki audio oparte na kodach QR (PWA)</small></span></a></li>
+                            <li><a href="../pl/tour-guide-system/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>System przewodników turystycznych z tłumaczeniem na żywo przez sztuczną inteligencję</small></span></a></li>
+                            <li><a href="../pl/tlumaczenie-symultaniczne-ai/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Tłumaczenie symultaniczne AI w czasie rzeczywistym podczas wydarzeń</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li><a class="nav-link scrollto" href="blog/">Blog</a></li>
-                <li class="dropdown">
-                    <a href="#"><span>Kontakt</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="o-nas.html">O nas</a></li>
-                        <li><a href="kontakt.html">Kontakt Nubart</a></li>
-                    </ul>
+                <li><a href="../pl/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Kontakt <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../pl/o-nas.html">O nas</a></li>
+                            <li><a href="../pl/kontakt.html">Kontakt Nubart</a></li>
+                        </ul>
+                    </details>
                 </li>
-                <li class="d-flex">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank" href="https://www.nub.art/customer/login"> <i class="bi bi-person-circle"></i>&nbsp; Login </a>        </li>
-                
-                <li class="dropdown">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="/">English</a></li>
-                        <li><a href="../es/">Español</a></li>
-                        <li><a href="../de/">Deutsch</a></li>
-                        <li><a href="../fr/">Français</a></li>
-                        <li><a href="../pt-br/">Português</a></li>
-                        <li><a href="../nl/">Nederlands</a></li>
-                        <li><a href="../it/">Italiano</a></li>
-                        <li><a href="../bg/">български</a></li>
-                        <li><a href="../he/">עִברִית</a></li>
-                        <li><a href="../ja/">日本語</a></li>
-                    </ul>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Języki</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../">English</a></li>
+                            <li><a href="../es/">Español</a></li>
+                            <li><a href="../de/">Deutsch</a></li>
+                            <li><a href="../fr/">Français</a></li>
+                            <li><a href="../pt-br/">Português</a></li>
+                            <li><a href="../nl/">Nederlands</a></li>
+                            <li><a href="../it/">Italiano</a></li>
+                            <li><a href="../bg/">български</a></li>
+                            <li><a href="../he/">עִברִית</a></li>
+                            <li><a href="../ja/">日本語</a></li>
+                        </ul>
+                    </details>
                 </li>
+<!-- nubart:mobile-items:start -->
+<!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
-<main id="main">
-
-    <!-- ======= Breadcrumbs ======= -->
-    <div class="d-md-none" style="height: 60px;"></div>
-    <section class="breadcrumbs d-none d-md-block">
-        <div class="container">
-
-            <div class="d-flex justify-content-between align-items-center">
-                <h2>Informacja prasowa</h2>
-                <ol>
-                    <li><a href=".">Strona główna</a></li>
-                    <li>Informacja prasowa</li>
-                </ol>
+</header>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint">
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Ścieżka nawigacji">
+                    <a class="nb-link" href="./">Strona główna</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span aria-current="page">Informacja prasowa</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Nubart opracowuje system "covid-free" czyli bezpieczne oprowadzania dla grup. System ten pozwala na utrzymanie bezpiecznego dystansu podczas zwiedzania w czasie pandemii.</h1>
             </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <img src="../img/logo-nubart-hor-negro-200x.png" width="200" height="33" alt="logo Nubart">
+                <p><strong>Komunikat prasowy</strong></p>
+                <p class="nb-lede nb-article__intro">Chcemy wesprzeć muzea i miejsca turystyczne stojące przed wyzwaniami związanymi z ponownym otwarciem w ramach walki z wirusem Covid-19. Dlatego firma Nubart opracowała cyfrową platformę audioprzewodnika spełniającą wymogi higieniczne i pozwalającą na utrzymanie dystansu społecznego podczas zwiedzania atrakcji turystycznych.</p>
+            </div>
+            <div class="nb-article__body">
+<p>
+                <b>BARCELONA, 27 kwietnia 2020 r.</b> Po tygodniach dezorientacji i konsternacji spowodowanych pandemią Covid-19, niektóre muzea stopniowo przygotowują się do ponownego otwarcia drzwi, jak tylko obowiązujące restrykcje zostaną złagodzone. Ponowne otwarcie będzie musiało odbyć się przy zachowaniu ścisłych warunków bezpieczeństwa i higieny. Niektóre kraje, takie jak Niemcy, przed pozwoleniem na ponowne otwarcie, żądają sprawozdań na temat stosowanych środków higienicznych. Najczęstsze środki obejmują budowanie osłon z pleksiglasu w kasach biletowych, dostarczanie środków dezynfekcyjnych dla personelu, przedkładanie kart kredytowych nad gotówkę, ograniczanie liczby odwiedzających i zwiększanie środków higieny wszelkiego rodzaju. W Wielkiej Brytanii niektóre muzea rozważają również usunięcie audioprzewodników i ekranów dotykowych ze swoich obiektów. Według British Museum Association, niektóre muzea ostrzegają o ryzyku utraty reputacji, jeśli ich placówki zostaną zidentyfikowane jako źródło infekcji.
+                </p>
+                <p>Biorąc to pod uwagę,
+                <b>używane przez wielu zwiedzających i trzymane blisko twarzy tradycyjne urządzenia z audioprzewodnikami stanowią potencjalne ryzyko przenoszenia wirusa</b>. To samo dotyczy urządzeń radionawigacyjnych często używanych do prowadzenia grupy.
+                </p>
+                <p>Dlatego, aby wesprzeć muzea i inne obiekty turystyczne stojące przed tymi nowymi wyzwaniami przy ponownym otwarciu w ramach sytuacji związanej z Covid-19,
+                <b>Nubart przyspieszył rozwój obszernej platformy audioprzewodników, która spełnia wymogi higieny i pozwoli na zachowanie społecznego dystansu podczas odwiedzania wszelkiego rodzaju obiektów publicznych.</b>
+                </p>
+                <p>Nubart produkuje audioprzewodniki-karty, które odwiedzający mogą zatrzymać dla siebie: nie trzeba ich zwracać i dzięki temu unika się ryzyka zarażenia związanego z dotykaniem jednego przedmiotu przez wiele osób. Ponadto, firma Nubart oferuje ultra-kompaktowy karton jako nowy materiał do drukowania swoich kart zamiast dotychczasowego Bio-PVC. Według najnowszych badań, czas życia wirusa SARS-CoV-1 na powierzchni kartonu wynosi tylko jedną trzecią czasu życia na powierzchniach plastikowych, takich jak te powszechnie używane do produkcji urządzeń elektronicznych. </p>
+                <figure class="nb-article__figure">
+                <img src="../assets/img/how-nubart-works-trans.png" width="850" height="400" loading="lazy" decoding="async" alt="Audioprzewodnik Nubart dostępny po zeskanowaniu kodu QR">
+                </figure>
+                <p>Poza tym, a przede wszystkim,
+                <b>Nubart właśnie uruchomił system, który pozwala na prowadzenie grup przy jednoczesnym zachowaniu społecznego dystansu</b>.
+                </p>
+                <p>Wystarczy zeskanować kody wydrukowane na audioprzewodnikach-kartach członków grupy (bez konieczności dotykania). Przewodnicy automatycznie wygenerują jednokierunkowy kanał do przekazywania treści na prywatne smartfony gości. Smartfon Przewodnika działa jak nadajnik, a smartfony zwiedzających jak odbiorniki. W ten sposób
+                <b>Przewodnik będzie mógł mówić przy normalnej głośności i nadal będzie słyszany przez członków grupy, którzy z łatwością utrzymają dwumetrową odległość pomiędzy Przewodnikiem a pozostałymi zwiedzającymi</b>. Poprzednio efekt ten można było osiągnąć tylko za pomocą urządzeń elektronicznych, ale te stawiają takie same wymagania higieniczne jak tradycyjne audioprzewodniki.
+                </p><figure class="nb-article__figure">
+                <img src="../assets/img/live/en-nubart-live-group-guiding-system.webp" width="1124" height="525" loading="lazy" decoding="async" alt="System prowadzenia grup Nubart LIVE">
+                </figure>
+                <p>"To rozwiązanie nie tylko pozwoli muzeom nadal oferować wycieczki z Przewodnikiem po swoich kolekcjach, bez konieczności zbliżania się do Przewodnika", mówi Rosa Sala, dyrektor generalny firmy Digital Tangible SL, właściciel Nubart. "Będzie
+                <b>to również doskonała okazja, aby przyczynić się do reaktywacji ważnej branży turystycznej poprzez promowanie wycieczek z Przewodnikiem w otwartych przestrzeniach bez ryzyka zarażenia. </b> Wszystko czego potrzebujesz to nasze audioprzewodniki-karty, Twój własny telefon komórkowy i akceptowalny zasięg danych mobilnych".
+                </p>
+                <p>Wyobraźmy sobie następujący przypadek: po wizycie w muzeum lub obiekcie kulturalnym oferującym kartę Nubart, Zwiedzający uzyska pozytywny wynik testu na Covid-19 i przekazuje tę informację do zarządzających obiektem, który niedawno odwiedził. Dzięki temu, że karty Nubart posiadają unikalny, anonimowy i nieprzekazywalny identyfikator, możliwe będzie przekazanie tej informacji wszystkim pozostałym uczestnikom tej samej trasy/wycieczki. W jaki sposób? Po tym, jak zainfekowana osoba powiadomi Nubart anonimowo (dzięki funkcji zintegrowanej w audioprzewodniku), Nubart wyśle powiadomienie w trybie push tylko do odwiedzających, którzy znajdowali się w tej samej grupie. "Niestety, iPhone nie obsługuje jeszcze internetowych powiadomień w trybie push", mówi Rosa Sala. "Android jest dominujący na rynku europejskim, ale podejmowane są też działania, aby umożliwić powiadomienia w trybie push również na telefonach iPhone. Do tego czasu użytkownicy iPhone mogą po prostu ponownie przeskanować kartę i sprawdzić, czy pojawił się alert". </p>
+                <p>Wiele muzeów oferuje bezpłatne, powszechnie dostępne cyfrowe audioprzewodniki. "To był doskonały pomysł, aby utrzymać stały kontakt ze zwiedzającymi oraz chociaż wirtualny dostęp do zasobów muzeum w okresie zamknięcia", mówi Rosa Sala. "Ale to rozwiązanie nie przynosi żadnych zysków. Po ponownym otwarciu, muzea będą musiały zmierzyć się z zerowym dochodem, jaki miały w okresie zamknięcia.
+                <b>Kody na naszych kartach audioprzewodnikach umożliwiające dostęp do cyfrowych treści są niezbywalne i nieprzekazywalne. Mają wartość handlową i mogą być sprzedawane zwiedzającym</b> podobnie jak w przypadku, gdy muzeum pobiera opłaty za wypożyczenie tradycyjnych urządzeń".
+                </p>
+                <p>W ramach wsparcia muzeów podczas tego przejścia, Nubart oferuje znaczne zniżki oraz bezpłatną integrację wszelkich treści cyfrowych (ścieżki dźwiękowe, filmy i obrazy), które muzeum może już posiadać z innych audioprzewodników lub aplikacji. "Przy współpracy z Nubart muzeum nie musi podpisywać umowy, jak to zwykle bywa w przypadku tradycyjnych urządzeń audioprzewodników", mówi Rosa Sala. "Możesz kupić pewną liczbę kart, aby pokryć tę fazę przejściową i w razie potrzeby wrócić do tradycyjnych audioprzewodników, gdy tylko będziemy mieli szczepionkę przeciwko wirusowi". </p>
+                <p>Kontakt:</p>
+                <p><b>Anna Melcher </b></p>
+                <p>Business Development Polska</p>
+                <p><a class="nb-link" href="mailto:anna.melcher@nubart.eu">anna.melcher@nubart.eu</a></p>
+                <p>Tel.: +48 794 305 405</p>
 
-        </div>
-    </section><!-- End Breadcrumbs -->
-
-    <section class="inner-page">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-10 col-md-offset-1">
-                    <div class="text-box3" style="font-size:18px">
-                        <img src="../img/logo-nubart-hor-negro-200x.png" alt="logo Nubart"> <br>
-                        <h4 style="color:black">Komunikat prasowy</h4><br> <br>
-                        <h3 style="color:black">Nubart opracowuje system "covid-free" czyli bezpieczne oprowadzania dla grup. System ten pozwala na utrzymanie bezpiecznego dystansu podczas zwiedzania w czasie pandemii.</h3>
-                        <br>
-                        <p class="lead" style="font-size:20px">Chcemy wesprzeć muzea i miejsca turystyczne stojące przed wyzwaniami związanymi z ponownym otwarciem w ramach walki z wirusem Covid-19. Dlatego firma Nubart opracowała cyfrową platformę audioprzewodnika spełniającą wymogi higieniczne i pozwalającą na utrzymanie dystansu społecznego podczas zwiedzania atrakcji turystycznych.<br>
-                        <p>
-                            <b>BARCELONA, 27 kwietnia 2020 r.</b> Po tygodniach dezorientacji i konsternacji spowodowanych pandemią Covid-19, niektóre muzea stopniowo przygotowują się do ponownego otwarcia drzwi, jak tylko obowiązujące restrykcje zostaną złagodzone. Ponowne otwarcie będzie musiało odbyć się przy zachowaniu ścisłych warunków bezpieczeństwa i higieny. Niektóre kraje, takie jak Niemcy, przed pozwoleniem na ponowne otwarcie, żądają sprawozdań na temat stosowanych środków higienicznych. Najczęstsze środki obejmują budowanie osłon z pleksiglasu w kasach biletowych, dostarczanie środków dezynfekcyjnych dla personelu, przedkładanie kart kredytowych nad gotówkę, ograniczanie liczby odwiedzających i zwiększanie środków higieny wszelkiego rodzaju. W Wielkiej Brytanii niektóre muzea rozważają również usunięcie audioprzewodników i ekranów dotykowych ze swoich obiektów. Według British Museum Association, niektóre muzea ostrzegają o ryzyku utraty reputacji, jeśli ich placówki zostaną zidentyfikowane jako źródło infekcji.
-                        </p>
-                        <p>Biorąc to pod uwagę,
-                            <b>używane przez wielu zwiedzających i trzymane blisko twarzy tradycyjne urządzenia z audioprzewodnikami stanowią potencjalne ryzyko przenoszenia wirusa</b>. To samo dotyczy urządzeń radionawigacyjnych często używanych do prowadzenia grupy.
-                        </p>
-                        <p>Dlatego, aby wesprzeć muzea i inne obiekty turystyczne stojące przed tymi nowymi wyzwaniami przy ponownym otwarciu w ramach sytuacji związanej z Covid-19,
-                            <b>Nubart przyspieszył rozwój obszernej platformy audioprzewodników, która spełnia wymogi higieny i pozwoli na zachowanie społecznego dystansu podczas odwiedzania wszelkiego rodzaju obiektów publicznych.</b>
-                        </p>
-                        <p>Nubart produkuje audioprzewodniki-karty, które odwiedzający mogą zatrzymać dla siebie: nie trzeba ich zwracać i dzięki temu unika się ryzyka zarażenia związanego z dotykaniem jednego przedmiotu przez wiele osób. Ponadto, firma Nubart oferuje ultra-kompaktowy karton jako nowy materiał do drukowania swoich kart zamiast dotychczasowego Bio-PVC. Według najnowszych badań, czas życia wirusa SARS-CoV-1 na powierzchni kartonu wynosi tylko jedną trzecią czasu życia na powierzchniach plastikowych, takich jak te powszechnie używane do produkcji urządzeń elektronicznych. </p>
-                        <br>
-                        <div class="wrapper">
-                            <img src="../assets/img/live/en-nubart-live-group-guiding-system.webp" class="center-block img-responsive lazyload" alt="Nubart audio guide accessed by reading the QR code">
-                        </div>
-
-                        <br>
-                        <p>Poza tym, a przede wszystkim,
-                            <b>Nubart właśnie uruchomił system, który pozwala na prowadzenie grup przy jednoczesnym zachowaniu społecznego dystansu</b>.
-                        </p>
-                        <p>Wystarczy zeskanować kody wydrukowane na audioprzewodnikach-kartach członków grupy (bez konieczności dotykania). Przewodnicy automatycznie wygenerują jednokierunkowy kanał do przekazywania treści na prywatne smartfony gości. Smartfon Przewodnika działa jak nadajnik, a smartfony zwiedzających jak odbiorniki. W ten sposób
-                            <b>Przewodnik będzie mógł mówić przy normalnej głośności i nadal będzie słyszany przez członków grupy, którzy z łatwością utrzymają dwumetrową odległość pomiędzy Przewodnikiem a pozostałymi zwiedzającymi</b>. Poprzednio efekt ten można było osiągnąć tylko za pomocą urządzeń elektronicznych, ale te stawiają takie same wymagania higieniczne jak tradycyjne audioprzewodniki.
-                        </p> <br>
-                        <div>
-                            <img src="../assets/img/live/en-nubart-live-group-guiding-system.webp" class="img-responsive" alt="Nubart's group guiding system Nubart Live">
-                        </div>
-                        <br>
-                        <p>"To rozwiązanie nie tylko pozwoli muzeom nadal oferować wycieczki z Przewodnikiem po swoich kolekcjach, bez konieczności zbliżania się do Przewodnika", mówi Rosa Sala, dyrektor generalny firmy Digital Tangible SL, właściciel Nubart. "Będzie
-                            <b>to również doskonała okazja, aby przyczynić się do reaktywacji ważnej branży turystycznej poprzez promowanie wycieczek z Przewodnikiem w otwartych przestrzeniach bez ryzyka zarażenia. </b> Wszystko czego potrzebujesz to nasze audioprzewodniki-karty, Twój własny telefon komórkowy i akceptowalny zasięg danych mobilnych".
-                        </p>
-                        <p>Wyobraźmy sobie następujący przypadek: po wizycie w muzeum lub obiekcie kulturalnym oferującym kartę Nubart, Zwiedzający uzyska pozytywny wynik testu na Covid-19 i przekazuje tę informację do zarządzających obiektem, który niedawno odwiedził. Dzięki temu, że karty Nubart posiadają unikalny, anonimowy i nieprzekazywalny identyfikator, możliwe będzie przekazanie tej informacji wszystkim pozostałym uczestnikom tej samej trasy/wycieczki. W jaki sposób? Po tym, jak zainfekowana osoba powiadomi Nubart anonimowo (dzięki funkcji zintegrowanej w audioprzewodniku), Nubart wyśle powiadomienie w trybie push tylko do odwiedzających, którzy znajdowali się w tej samej grupie. "Niestety, iPhone nie obsługuje jeszcze internetowych powiadomień w trybie push", mówi Rosa Sala. "Android jest dominujący na rynku europejskim, ale podejmowane są też działania, aby umożliwić powiadomienia w trybie push również na telefonach iPhone. Do tego czasu użytkownicy iPhone mogą po prostu ponownie przeskanować kartę i sprawdzić, czy pojawił się alert". </p>
-                        <p>Wiele muzeów oferuje bezpłatne, powszechnie dostępne cyfrowe audioprzewodniki. "To był doskonały pomysł, aby utrzymać stały kontakt ze zwiedzającymi oraz chociaż wirtualny dostęp do zasobów muzeum w okresie zamknięcia", mówi Rosa Sala. "Ale to rozwiązanie nie przynosi żadnych zysków. Po ponownym otwarciu, muzea będą musiały zmierzyć się z zerowym dochodem, jaki miały w okresie zamknięcia.
-                            <b>Kody na naszych kartach audioprzewodnikach umożliwiające dostęp do cyfrowych treści są niezbywalne i nieprzekazywalne. Mają wartość handlową i mogą być sprzedawane zwiedzającym</b> podobnie jak w przypadku, gdy muzeum pobiera opłaty za wypożyczenie tradycyjnych urządzeń".
-                        </p>
-                        <p>W ramach wsparcia muzeów podczas tego przejścia, Nubart oferuje znaczne zniżki oraz bezpłatną integrację wszelkich treści cyfrowych (ścieżki dźwiękowe, filmy i obrazy), które muzeum może już posiadać z innych audioprzewodników lub aplikacji. "Przy współpracy z Nubart muzeum nie musi podpisywać umowy, jak to zwykle bywa w przypadku tradycyjnych urządzeń audioprzewodników", mówi Rosa Sala. "Możesz kupić pewną liczbę kart, aby pokryć tę fazę przejściową i w razie potrzeby wrócić do tradycyjnych audioprzewodników, gdy tylko będziemy mieli szczepionkę przeciwko wirusowi". </p>
-
-                        <br>
-
-                        <br>
-                        <p>Kontakt:</p>
-                        <p><b>Anna Melcher </b></p>
-                        <p>Business Development Polska</p>
-                        <p><a href="mailto:anna.melcher@nubart.eu" style="color:black;">anna.melcher@nubart.eu</a></p>
-                        <p>Tel.: +48 794 305 405</p>
-
-                    </div>
-                </div>
-                <!-- ./row -->
+                    
             </div>
         </div>
-    </section>
-
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlin<br>
-
-                            <strong>Email:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3"><a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-<a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+    </article>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <h4>Przydatne linki</h4>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/kontakt.html">Kontakt</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/nota-prawna.html" rel="nofollow">Nota prawna
-                        </a></li>
-                        <!-- <li><i class="bi bi-chevron-right"></i> <a href="terms-conditions.html" rel="nofollow">Nubart's terms and conditions</a></li> -->
-                        <li><i class="bi bi-chevron-right"></i> <a href="../pl/polityka-prywatnosci.html" rel="nofollow">Polityka prywatności</a>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencje dotyczące plików cookie</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1MTASE5HyTbyJ6hDnkGFg0Q1g33q" rel="nofollow">Zapisz się do naszego newslettera</a></li>
-                    </ul>
-                </div>
-
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Przydatne linki</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../pl/kontakt.html">Kontakt</a></li>
+                    <li><a href="../pl/nota-prawna.html" rel="nofollow">Nota prawna</a></li>
+                    <li><a href="../pl/polityka-prywatnosci.html" rel="nofollow">Polityka prywatności</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencje dotyczące plików cookie</button></li>
+                    <li><a href="https://share.hsforms.com/1MTASE5HyTbyJ6hDnkGFg0Q1g33q" rel="nofollow">Zapisz się do naszego newslettera</a></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Wszelkie prawa zastrzeżone</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="Do góry" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Wszelkie prawa zastrzeżone
-        </div>
-
-    </div>
-</footer><!-- End Footer -->
-<!-- ================================================== -->
-<!-- Placed at the end of the document so the pages load faster -->
-
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Vendor JS Files -->
-<script src="../assets/vendor/aos/aos.js"></script>
-<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
-<script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../assets/vendor/purecounter/purecounter.js"></script>
-<script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-<!-- Template Main JS File -->
-<script src="../assets/js/main-min.js" defer></script>
-
-
-
+<script src="../assets/js/nubart-chrome.js?v=18" defer></script>
 <!-- Start of HubSpot Embed Code -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async defer src="//js.hs-scripts.com/2430134.js"></script>
 <!-- End of HubSpot Embed Code -->
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
-
 </html>

@@ -95,7 +95,7 @@
             "wordCount": 2250,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -208,7 +208,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="description"
           content="Las megafonías molestan a los pasajeros. Las apps nativas hunden la tasa de uso. Y el GPS basado en navegador sobre los teléfonos de los pasajeros falla más de lo que admiten los proveedores. Esto es lo que necesita un sistema de comentarios fiable para barcos y autobuses turísticos.">
     <meta name="author" content="Nubart">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:description"
           content="Las megafonías molestan a los pasajeros. Las apps nativas hunden la tasa de uso. Y el GPS basado en navegador sobre los teléfonos de los pasajeros falla más de lo que admiten los proveedores. Esto es lo que necesita un sistema de comentarios fiable para barcos y autobuses turísticos.">
@@ -258,136 +257,57 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- ./Icons -->
 
     <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
 
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-
-
-    <link href="../../assets/css/custom.css" rel="stylesheet">
-
-
+    <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
+    <link href="../../assets/css/nubart.css?v=17" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=33" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-
-<!-- ======= Header ======= -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">Ir al contenido</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <div class="container d-flex align-items-center justify-content-between">
-            <a href="../" class="logo"> <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="logo de Nubart" class="img-fluid">
-            </a>
-            <nav id="navbar" class="navbar">
-                <ul>
-                    <li class="dropdown">
-                        <a href="#"><span>Productos</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li>
-                                <a href="../audioguias.html">
-                                    <i class="bi bi-headphones product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GUIDE</span>
-                                        <span class="product-description">Audioguías multimedia vía código QR (PWA)</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="../sistema-guiado-grupos/">
-                                    <i class="bi bi-headset product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART LIVE</span>
-                                        <span class="product-description">Sistema de guiado de grupos con traducción por IA</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../tours-barcos-buses.html">
-                                    <i class="bi bi-bus-front-fill product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">Nubart MOTION</span>
-                                        <span class="product-description">Audioguía automatizada para vehículos turísticos</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../traduccion-simultanea-ia/">
-                                    <i class="bi bi-translate product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART TRANSLATE</span>
-                                        <span class="product-description">Traducción simultánea por IA para eventos y conferencias</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li>
-                                <a href="../gamificacion-juego-audioguia.html">
-                                    <i class="bi bi-controller product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART GAME</span>
-                                        <span class="product-description">Juego de realidad aumentada y preguntas para audioguía</span>
-                                    </div>
-                                </a>
-                            </li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-
-                            <li>
-                                <a href="https://www.nubart.eu/es/sync/">
-                                    <i class="bi bi-person-video3 product-icon"></i>
-                                    <div class="product-text">
-                                        <span class="product-name">NUBART SYNC</span>
-                                        <span class="product-description">Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</span>
-                                    </div>
-                                </a>
-                            </li>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../es/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – inicio"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="Menú principal" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="Navegación principal">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Productos <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/audioguias.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>Audioguías multimedia vía código QR (PWA)</small></span></a></li>
+                            <li><a href="../../es/sistema-guiado-grupos/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headset"/></svg><span><strong>Nubart LIVE</strong><small>Sistema de guiado de grupos con traducción por IA</small></span></a></li>
+                            <li><a href="../../es/tours-barcos-buses.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg><span><strong>Nubart MOTION</strong><small>Audioguía automatizada para vehículos turísticos</small></span></a></li>
+                            <li><a href="../../es/traduccion-simultanea-ia/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>Traducción simultánea por IA para eventos y conferencias</small></span></a></li>
+                            <li><a href="../../es/gamificacion-juego-audioguia.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#controller"/></svg><span><strong>Nubart GAME</strong><small>Juego de realidad aumentada y preguntas para audioguía</small></span></a></li>
+                            <li><a href="../../es/sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>Sonido multilingüe perfectamente sincronizado vía QR para pantallas de vídeo</small></span></a></li>
                         </ul>
-                    </li>
-                    <li><a class="nav-link scrollto" href="../blog/">Blog</a></li>
-                    <li class="dropdown">
-                        <a href="#"><span>Contacto</span> <i class="bi bi-chevron-down"></i></a>
-                        <ul>
-                            <li><a href="../quienes-somos.html">Quiénes somos</a></li>
-                            <li><a href="../contacto.html">Contacto</a></li>
-
+                    </details>
+                </li>
+                <li><a href="../../es/blog/">Blog</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>Contacto <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../es/quienes-somos.html">Quiénes somos</a></li>
+                            <li><a href="../../es/contacto.html">Contacto</a></li>
                         </ul>
-                    </li>
-                    <li class="d-flex">
-                        <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                           href="https://www.nub.art/customer/login">
-                            <i class="bi bi-person-circle"></i>&nbsp; Login </a>
-                    </li>
-
-                    <li class="dropdown d-none d-md-block">
-                        <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i
-                                class="bi bi-chevron-down"></i></a>
-                        <ul>
+                    </details>
+                </li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>Login</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">Idiomas</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
                             <li><a href="../../">English</a></li>
                             <li><a href="../../de/">Deutsch</a></li>
                             <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
                             <li><a href="../../nl/">Nederlands</a></li>
                             <li><a href="../../it/">Italiano</a></li>
                             <li><a href="../../pl/">Polski</a></li>
@@ -395,319 +315,222 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <li><a href="../../he/">עִברִית</a></li>
                             <li><a href="../../ja/">日本語</a></li>
                         </ul>
-                    </li>
-                    <!-- Mobile-only secondary menu items -->
-                    <li class="mobile-secondary-menu-divider d-md-none">
-                        <hr>
-                    </li>
-                    <li class="mobile-secondary-header d-md-none" style="color: #028a8c;"><i
-                            class="bi bi-bus-front-fill product-icon"></i>&nbsp<span>NUBART MOTION</span></li>
-
-                    <li class="d-md-none">
-                        <a href="../tours-barcos-buses.html#samples"
-                           class="scrollto">Solicita una demo</a>
-                    </li>
-
-
-                </ul>
-                <i class="bi bi-list mobile-nav-toggle"></i>
-            </nav>
-        </div>
-    </div>
-</header><!-- End Header -->
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #333333">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="../tours-barcos-buses.html" style="font-size: 20px;">
-                        <i class="bi bi-bus-front-fill product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart MOTION</b>
-                    </a>
-                </div>
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-                    <li style="margin-right: 22px;"><a href="../tours-barcos-buses.html#pricing-context">Precios</a></li>
-                    <li style="margin-right: 22px;"><a href="../tours-barcos-buses.html#faq">Preguntas frecuentes</a></li>
-                    <li style="margin-right: 22px;">
-                        <a class="getstarted scrollto" href="../tours-barcos-buses.html#samples">Solicita una demo</a>
-                    </li>
-
-                </ul>
-            </div>
+                    </details>
+                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart MOTION</li>
+                <li class="nb-site-nav__mobile"><a href="../tours-barcos-buses.html#samples">Solicita una demo</a></li>
+<!-- nubart:mobile-items:end -->
+            </ul>
         </nav>
     </div>
+</div>
 </header>
-
-<!-- Breadcrumbs -->
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">Inicio</a></li>
-            <li><a href="../tours-barcos-buses.html">Nubart MOTION</a></li>
-            <li>Audioguías GPS para vehículos turísticos</li>
-        </ol>
-    </div>
-</section>
-<!-- End Breadcrumbs -->
-
-<main id="main">
-
-    <!-- ======= Portfolio Details Section ======= -->
-    <section class="inner-page services">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-right:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO de Nubart</p>
-
-                    </div>
-                </div>
-
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>Por qué fallan las audioguías con GPS para excursiones en barco, y cómo hacerlas mejor</h1>
-                    <img src="../../assets/img/motion/cover-motion-gps.webp"
-
-                         class="img-fluid"
-                         alt="Un pasajero de un barco turístico que utiliza el smartphone para escuchar la audioguía y disfruta del paisaje, sin prestar atención al sistema de megafonía.">
-                    <br><br>
-                    <p class="lead">Si gestionas barcos turísticos, autobuses hop-on hop-off o trenes turísticos, probablemente ya hayas llegado a la conclusión de que las audioguías por código QR son la solución ideal. No hay dispositivos que repartir ni apps que descargar y no hay un ruidoso sistema de megafonía anunciando la misma frase en seis idiomas mientras los pasajeros se preguntan si no sería mejor lanzarse por la borda.</p>
-
-                    <p class="lead">Pero en cuanto empiezas a analizar seriamente a los distintos proveedores, aparece una cuestión técnica a la que casi nadie parece dar una respuesta convincente: ¿cómo hacer para que el audio se active automáticamente, en el momento preciso, sin depender de permisos GPS que muchos pasajeros no sabrán conceder correctamente?</p>
-
-                    <p>Este artículo explica por qué este asunto es más complejo de lo que parece, por qué muchas soluciones actuales no son más que un parche y qué implica realmente una arquitectura fiable.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <h2 id="loudspeakers">El problema de la megafonía en un vehículo turístico</h2>
-
-                    <p>El enfoque tradicional para ofrecer comentarios multilingües en vehículos turísticos es la megafonía a bordo. Funciona, en el sentido de que sale sonido por los altavoces. Pero impone la misma experiencia a todos los pasajeros: a un volumen preestablecido de manera unilateral y en un idioma que quizá ni siquiera entiendan.</p>
-
-                    <p>La versión multilingüe es todavía peor. Cualquiera que haya hecho un crucero fluvial en una ciudad europea reconocerá la escena: “A su izquierda pueden ver la antigua catedral”. Pausa. “What you can see here on the left is the old cathedral”. Pausa. “Ce que vous pouvez voir ici à gauche, c'est la cathédrale”. Y así sucesivamente, en cinco o seis idiomas distintos. Para cuando se completa la locución, el punto de interés ya ha quedado atrás.</p>
-
-                    <p>Además, hay un tipo de pasajero en el que pocos operadores piensan: la población local. Los residentes de una ciudad podrían disfrutar de sus propios puertos, rías o rutas costeras un fin de semana, sentados tranquilamente en el barco con una cerveza y disfrutando de las vistas con amigos. Pero una megafonía estridente explicándoles cosas que ya conocen arruina completamente la atmósfera y los mantiene alejados.</p>
-
-                    <p>Y hay otro aspecto que rara vez aparece en las conversaciones sobre sistemas de audio turístico: la <a href="audioguia-nubart-accesible.html">accesibilidad</a>. Al finalizar la experiencia, un pasajero que utilizó nuestra audioguía en uno de los barcos de nuestros clientes dejó este comentario en nuestro formulario de feedback:</p>
-                    <p>«Esta audioguía es una idea brillante. En realidad, no queríamos llevar a nuestro hijo, ya que sabíamos que el volumen suele ser muy alto. Habría sido demasiado para él, dados sus problemas sensoriales. Pero así resulta ser una forma excelente de aprender algo sin que resulte intrusiva.»</p>
-                    <figure class="figure">
-                        <img src="../../assets/img/motion/motion-feedback.webp"
-                             class="figure-img img-fluid rounded" alt="Comentario de un pasajero elogiando la audioguía de Nubart por permitir que un niño con sensibilidad sensorial pudiera disfrutar de una excursión turística sin el ruido invasivo de la megafonía"/>
-                    </figure>
-
-                    <p>Para algunos pasajeros, el hecho de que el audio sea opcional marca la diferencia entre participar en la excursión o quedarse en casa. Esto incluye personas con sensibilidades sensoriales, pero también usuarios de audífonos Bluetooth, capaces de recibir el audio directamente desde el smartphone sin hardware adicional ni configuraciones complicadas. Un sistema de megafonía tradicional simplemente no puede ofrecer eso.</p>
-
-                    <h2 id="native-apps">Por qué las apps nativas no son la solución adecuada</h2>
-
-                    <p>La alternativa más evidente a la megafonía es una app nativa. Varios proveedores las ofrecen y, efectivamente, resuelven algunos problemas técnicos, especialmente en lo relacionado con el GPS en segundo plano y el funcionamiento offline.</p>
-
-                    <p>Pero en el contexto de los vehículos turísticos y city tours, las apps nativas tienen un problema comercial fundamental: demasiada fricción en la operativa de embarque. Un turista que llega al muelle para una excursión de 60 minutos no quiere abrir Google Play o la App Store, buscar la aplicación del operador, descargarla, crear una cuenta, conceder permisos y averiguar cómo iniciar la visita. Parte de ese proceso ocurre mientras el barco ya se está alejando del puerto. Muchísimos pasajeros simplemente abandonan antes de terminar.</p>
-
-                    <p>Las <a href="tasa-adopcion-app-audioguia-para-museos.html">tasas de adopción de las apps dedicadas</a> son muy bajas en las experiencias turísticas de poca duración. Y precisamente los usuarios menos propensos a completar el proceso suelen ser los visitantes internacionales de mayor edad, que además representan una parte muy importante del público en muchos cruceros fluviales europeos. Los sistemas basados en navegador y códigos QR eliminan por completo este problema. El pasajero escanea, elige idioma y escucha. Sin descargas, sin cuentas y sin configuración. Desde el punto de vista operativo y comercial, la diferencia es enorme.</p>
-
-                    <h2 id="browser-gps">El verdadero problema del GPS en el navegador</h2>
-
-                    <p>Aquí es donde la conversación se vuelve técnicamente más interesante… y donde muchos proveedores empiezan a mostrarse vagos o a ofrecer explicaciones que no terminan de sostenerse en entornos operativos reales.</p>
-
-                    <p>Las audioguías basadas en navegador pueden solicitar acceso al GPS mediante la Geolocation API estándar. Sobre el papel, esto permite activar automáticamente el audio: el smartphone del pasajero detecta su propia posición y, cuando se aproxima a un punto de interés, se reproduce el contenido correspondiente. En la práctica, este enfoque presenta varios puntos críticos cuando hablamos de vehículos reales con pasajeros de verdad.</p>
-
-                    <p><strong>Las múltiples capas de permisos en iPhone.</strong> En iOS, los permisos de ubicación pueden fallar en distintos niveles: en la configuración del sistema, en la configuración del navegador o en los permisos específicos del sitio web. Un pasajero puede haber pulsado “Permitir” una vez y aun así tener el GPS bloqueado silenciosamente en otro nivel que ni siquiera sabe que existe. Desde el punto de vista del usuario, esos fallos prácticamente no se pueden diferenciar de un sistema que funciona correctamente, lo que hace muy difícil diagnosticar el problema en pleno recorrido.</p>
-
-                    <p><strong>Suspensión de pestañas en segundo plano.</strong> Cuando un pasajero cambia del navegador a la cámara para fotografiar un monumento, la pestaña del navegador entra en suspensión y las actualizaciones de geolocalización se detienen. El triggering del audio también se detiene. El pasajero hace la foto, vuelve al navegador… y descubre que se ha perdido precisamente el comentario sobre el monumento que acaba de fotografiar.</p>
-
-                    <p><strong>Diferencias entre dispositivos.</strong> Un grupo de 40 pasajeros sube a bordo con 40 smartphones distintos. Algunos tienen modelos recientes de gama alta con excelentes chipsets. Otros utilizan móviles económicos de hace cuatro años. Además, la precisión de la geolocalización varía enormemente entre navegadores y no existe ninguna forma real de controlarlo.</p>
-
-                    <p><strong>La ansiedad por la batería.</strong> Durante una jornada completa de turismo, la mayoría de los viajeros vigilan obsesivamente el porcentaje de batería de su teléfono. Mucha gente desactiva el GPS, rechaza permisos de ubicación, cierra pestañas en segundo plano o activa el modo ahorro de energía incluso antes de embarcar. Son decisiones perfectamente racionales a nivel individual, pero colectivamente convierten la activación automática que depende del GPS en algo inherentemente poco fiable. Un sistema que necesita la colaboración activa del pasajero para funcionar es un sistema que fallará de manera impredecible.</p>
-
-                    <p>Y estos no son problemas teóricos. Son la realidad operativa de ejecutar sistemas de audio GPS a gran escala en vehículos en los que el operador no tiene ningún control sobre los dispositivos de los pasajeros.</p>
-
-                    <p>Los mismos problemas existen también en tierra firme. Un autobús hop-on hop-off que atraviesa el centro de una ciudad puede sufrir efectos de “cañón urbano”, donde los edificios altos bloquean la señal GPS durante partes del recorrido. Un tren turístico que pasa por un túnel de montaña puede perder completamente la posición durante minutos. En todos estos casos, repartir el problema del GPS entre decenas de smartphones distintos no elimina los puntos de fallo: simplemente los multiplica.</p>
-
-                    <h2 id="wifi-server">¿Y qué pasa con un servidor Wi-Fi a bordo?</h2>
-
-                    <p>Existe otra categoría de proveedores que apuesta por un enfoque centrado en el hardware: una caja instalada en el vehículo crea una red Wi-Fi local, sirve los contenidos de audio desde almacenamiento interno y utiliza su propio receptor GPS para activar automáticamente los comentarios. Los pasajeros se conectan al Wi-Fi del barco o del vehículo en lugar de utilizar datos móviles.</p>
-
-                    <p>Este enfoque resuelve correctamente el problema del GPS. La geolocalización funciona en un hardware controlado por el operador, no en los teléfonos de los pasajeros, lo que elimina problemas de permisos y evita depender de la calidad del chipset de cada smartphone. Para rutas sin absolutamente ninguna cobertura móvil —como un fiordo, un río subterráneo o un puerto de montaña aislado— puede ser una solución perfectamente válida.</p>
-
-                    <p>Sin embargo, también implica una serie de compromisos importantes para la mayoría de operadores urbanos y portuarios.</p>
-
-                    <p><strong>Cada vehículo necesita su propio hardware.</strong> Una flota de diez barcos implica diez cajas que hay que comprar, instalar y mantener. Y además de la propia unidad, hay cables de antena GPS, alimentación eléctrica y posibles routers o módems 4G/5G a bordo cuyos conectores terminan aflojándose por las vibraciones de los motores diésel. Una antena GPS averiada significa que deja de haber triggering hasta que alguien localiza físicamente el fallo. Los costes de hardware en esta categoría suelen situarse fácilmente en varios miles de euros por unidad, eso sin contar la instalación, la configuración de contenidos y los contratos anuales de mantenimiento. Es una inversión considerable desde el primer día, y que además se incrementa linealmente con el tamaño de la flota.</p>
-
-                    <p><strong>Los pasajeros tienen que renunciar a los datos móviles.</strong> Cuando un smartphone se conecta a una red Wi-Fi, normalmente abandona la conexión celular. A menos que la caja a bordo esté conectada además a un enlace externo de internet —lo que añade complejidad y costes— los pasajeros pierden acceso a WhatsApp, Google Maps, Instagram y cualquier otro servicio online durante todo el recorrido. En los iPhones se complica todavía más la situación: cuando el teléfono detecta una red local sin internet, muestra un aviso preguntando si deseas “Usar sin internet” o volver a la red móvil. Mucha gente pulsa la opción equivocada y nunca llega a conectarse correctamente. Otros sí se conectan, pero abandonan el Wi-Fi a mitad del trayecto cuando quieren enviar una foto.</p>
-
-                    <p><strong>Conectarse a la red es un paso manual… y con mucho abandono.</strong> Incluso cuando estos sistemas evitan los portales cautivos más restrictivos utilizando simplemente una contraseña y un código QR que abre directamente el navegador normal, los pasajeros siguen teniendo que entrar manualmente en los ajustes Wi-Fi del teléfono y seleccionar la red correcta antes de que ocurra nada. Sólo ese paso —buscar el nombre de la red, pulsarlo, esperar la conexión y cerrar la advertencia de iOS— basta para que una parte significativa de los usuarios abandone el proceso. Especialmente las personas mayores o quienes no se sienten cómodos navegando por interfaces móviles poco familiares.</p>
-
-                    <p><strong>Actualizar contenidos requiere gestión activa.</strong> Modificar audios o rutas en una flota de dispositivos físicos implica acceder individualmente a cada unidad o disponer de una infraestructura específica de gestión remota. Un cambio de ruta que podría desplegarse en cuestión de minutos en un sistema basado en servidores puede significar tener que visitar físicamente todos los barcos de la flota.</p>
-
-                    <p><strong>Los entornos marinos son especialmente duros para el hardware.</strong> Humedad, salitre, vibraciones y cambios de temperatura degradan la electrónica de consumo de formas difíciles de prever y muy costosas de reparar en plena temporada turística. Una caja instalada en un barco no vive sometida a las mismas condiciones que un centro de datos.</p>
-
-                    <p>Para el típico tour urbano, crucero fluvial o autobús hop-on hop-off que opera en zonas con al menos cierta cobertura móvil, el enfoque basado en hardware introduce costes importantes y complejidad operativa continua sin aportar las ventajas que una arquitectura software bien diseñada puede ofrecer. La forma más clara de resumir la diferencia es esta: los sistemas basados en hardware colocan la infraestructura en los vehículos del operador. Los sistemas basados en software la colocan en los servidores del proveedor. Y en una solución de software, cuando algo falla o necesita actualizarse muchas veces el operador ni siquiera se entera.</p>
-
-                    <h2 id="solution">Sacar el GPS completamente de los smartphones de los pasajeros</h2>
-
-                    <p>La idea arquitectónica que resuelve la mayoría de estos problemas es sorprendentemente simple: dejar de pedir a cada smartphone de los pasajeros que gestione individualmente la geolocalización.</p>
-
-                    <p>En lugar de eso, la posición puede centralizarse del lado del operador y sincronizarse con todos los dispositivos conectados. Así desaparece la necesidad de que los pasajeros concedan permisos de ubicación, gestionen ajustes GPS o mantengan pestañas activas en primer plano. La complejidad técnica permanece donde realmente puede controlarse y monitorizarse: en el lado del operador.</p>
-
-                    <p>Los pasajeros no reciben solicitudes de GPS, no conceden permisos y no necesitan ningún dispositivo o navegador específico. Escanean el código QR, eligen idioma y el audio se reproduce automáticamente en el momento adecuado.</p>
-
-                    <p>Un pasajero que experimentó este sistema durante una visita portuaria en Bilbao lo describió con cinco palabras que probablemente constituyen la mejor reseña de producto que hemos recibido jamás: <em>“No sé cómo funciona. Pero funciona.”</em></p>
-
-                    <p>Y precisamente esa invisibilidad es el objetivo. Toda la complejidad queda oculta en el lado del operador, donde puede controlarse. Para el pasajero, la experiencia resulta completamente fluida.</p>
-                    <div class="alert" style="background-color:#e8f7f6; border-left: 4px solid #6ec7ba; padding: 1.2rem 1.5rem; margin: 2rem 0;">
-                        <p class="mb-1"><strong>En qué se diferencia Nubart MOTION de otros sistemas de comentarios GPS:</strong></p>
-                        <ol class="mb-0">
-                            <li>El GPS funciona en un único dispositivo controlado por el operador a bordo, no en los smartphones de los pasajeros.</li>
-                            <li>Las zonas de activación son líneas direccionales, no círculos de radio, lo que elimina las activaciones fallidas y repetidas en rutas fijas.</li>
-                            <li>Un sistema de respaldo basado en el tiempo cubre automáticamente túneles, puentes y otras zonas sin señal GPS.</li>
-                        </ol>
-                    </div>
-
-                    <p>Además, hay una dimensión social interesante. Como la activación automática está centralizada, todos los pasajeros escuchan el comentario sobre la antigua catedral exactamente al mismo tiempo. Todo el mundo mira hacia la izquierda simultáneamente. Esa pequeña sincronización crea una experiencia compartida que los sistemas de megafonía consiguen mediante imposición y que los sistemas basados en GPS individual de cada smartphone, donde cada teléfono activa el audio con ligeras diferencias temporales, difícilmente logran reproducir.</p>
-
-                    <p>La distribución del contenido funciona independientemente de la activación automática. Los audios se precargan en los smartphones cuando el pasajero escanea el código QR por primera vez, de modo que la reproducción continúa sin problemas incluso si el barco pasa bajo un puente, entra en un túnel o atraviesa una zona sin cobertura móvil. Cuando desaparece la conexión, el contenido ya está almacenado localmente. El <a href="audioguia-streaming-versus-offline.html">enfoque offline de Nubart</a> está diseñado precisamente para este tipo de entornos, donde la conectividad es intermitente y no completamente inexistente.</p>
-
-                    <h2 id="trigger-lines">Cómo funcionan las zonas de triggering: líneas, no sólo círculos</h2>
-
-                    <p>La mayoría de sistemas GPS definen las zonas de activación como círculos de radio alrededor de un punto de interés. Cuando el vehículo entra en ese círculo, el audio se reproduce automáticamente. Este enfoque funciona razonablemente bien en visitas a pie, donde la dirección desde la que se aproxima el visitante es impredecible. Pero para vehículos que siguen una ruta fija resulta una herramienta bastante imprecisa.</p>
-
-                    <p>Una alternativa mucho más adecuada es una línea de triggering direccional: una línea virtual trazada en un punto concreto a través de una vía fluvial o una carretera. Cuando el barco o vehículo cruza esa línea, se activa el comentario correspondiente. Y como la línea tiene una dirección definida, el sistema sabe además desde qué lado se está cruzando.</p>
-
-                    <figure class="figure">
-                        <img src="../../assets/img/motion/trigger-lines.webp"
-                             class="figure-img img-fluid rounded"
-                             alt="Mapa con líneas de triggering direccionales sobre una ruta portuaria utilizadas para activar automáticamente comentarios de audio cuando el barco cruza cada línea"/>
-                    </figure>
-
-                    <p>Esto tiene consecuencias muy prácticas en rutas con trayecto de ida y vuelta. Una línea de triggering puede configurarse para activarse únicamente cuando el barco la cruza en la dirección de ida, evitando así que el mismo comentario vuelva a reproducirse en el regreso. O bien, si el operador quiere que los pasajeros escuchen un audio diferente al contemplar el monumento desde el otro lado durante la vuelta, la línea puede disparar contenidos distintos según la dirección del cruce. Los círculos de radio simplemente no permiten este nivel de precisión.</p>
-
-                    <h2 id="fallback">Cuando el GPS no basta: temporizador como opción B</h2>
-
-                    <p>Incluso utilizando un dispositivo GPS dedicado y bien instalado, suele haber zonas en las que la señal GPS es genuinamente poco fiable. Cañones urbanos, puentes, túneles o determinadas áreas portuarias cerradas pueden interrumpir la geolocalización durante el tiempo suficiente para perder una activación importante.</p>
-
-                    <p>La solución práctica es el triggering híbrido: activación basada en GPS durante la mayor parte del recorrido y secuencias temporizadas como segunda opción en zonas problemáticas. El operador define qué segmentos de la ruta presentan dificultades y, dentro de esas zonas, el sistema avanza siguiendo una programación temporal en lugar de esperar un evento GPS que quizá nunca llegue. Combinado con <a href="audioguia-streaming-versus-offline.html">contenido offline precargado</a>, este enfoque permite garantizar que los comentarios se reproducirán correctamente incluso en condiciones de conectividad deficientes, sin necesidad de intervención manual por parte del capitán o de la tripulación.</p>
-
-                    <h2 id="checklist">Qué deberías preguntar a cualquier proveedor antes de firmar</h2>
-
-                    <p>El mercado de los sistemas de comentarios de audio para vehículos turísticos está creciendo rápidamente. Y el lenguaje de marketing utilizado por muchos proveedores no facilita precisamente distinguir entre soluciones robustas y soluciones que dependen de factores que están fuera del control del operador. Antes de comprometerte con un sistema, merece la pena hacer determinadas preguntas:</p>
-
-                    <p><strong>¿En qué aparato funciona el GPS?</strong> Si la respuesta es “en el smartphone de cada pasajero”, pregunta qué ocurre cuando un iPhone tiene los permisos de ubicación parcialmente activados o cuando el usuario abre la cámara para hacer fotos. Las respuestas revelarán hasta qué punto el proveedor es consciente de las dificultades en condiciones operativas reales.</p>
-
-                    <p><strong>¿Cómo se definen las zonas de activación automática?</strong> Los círculos son más fáciles de implementar. Las líneas direccionales son más precisas. Para rutas fijas en barcos y autobuses, las líneas con lógica direccional suelen ser claramente superiores.</p>
-
-                    <p><strong>¿Qué opción alternativa existe para zonas con mala conectividad?</strong> Cualquier proveedor de audioguías que afirme que un GPS funciona sin problema en cualquier entorno acuático no puede tener mucha experiencia en ríos, costas o puertos.</p>
-
-                    <p><strong>¿El pasajero tiene que hacer algo para que el sistema funcione?</strong> La respuesta correcta debería ser no. Si el usuario necesita mantener abierta una pestaña determinada, conceder permisos GPS, evitar cambiar de aplicación o impedir que la pantalla entre en reposo, eso no son funcionalidades: son riesgos operativos que producirán resultados inconsistentes en decenas de dispositivos distintos.</p>
-
-                    <p><strong>¿Tenéis operadores que estén utilizando vuestro sistema desde hace más de dos años?</strong> Es relativamente fácil hacer una demostración. Pero el funcionamiento continuado en rutas de verdad y con pasajeros de carne y hueso es la única prueba que importa.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <p><a href="../tours-barcos-buses.html">Nubart MOTION</a> utiliza el enfoque descrito en este artículo: un dispositivo maestro controlado por el operador gestiona toda la geolocalización, las líneas de triggering direccionales sustituyen a los imprecisos círculos de radio y el triggering híbrido GPS + tiempo garantiza un funcionamiento fiable incluso en zonas con mala cobertura. Para el pasajero, la experiencia no requiere descargar apps, conceder permisos de ubicación ni realizar ninguna configuración activa. Diversos operadores europeos llevan ya varias temporadas utilizándolo en operación comercial real.</p>
-
-                    <p>Si estás evaluando opciones para tu flota de barcos o vehículos turísticos, estaremos encantados de configurar una demo personalizada completa en base a tu ruta real antes de que tengas que tomar ninguna decisión. <a href="../tours-barcos-buses.html#samples">Puedes solicitarla aquí.</a></p>
-                    </div>
-                </div>
-
-        </div>
-    </section>
-</main><!-- End #main -->
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            Barcelona - Berlín<br>
-
-                            <strong>E-mail:</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i
-                                    class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nub_art" class="twitter" target="_blank"><i
-                                    class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i
-                                    class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 footer-links">
-                    <p class="fs-4">Enlaces útiles</p>
-                    <ul>
-
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contacto.html">Contacto</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../aviso-legal.html" rel="nofollow">Aviso
-                            legal</a></li>
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="../condiciones-generales-servicio.html" rel="nofollow">Condiciones generales de
-                                servicio</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../politica-privacidad.html" rel="nofollow">Política
-                            de privacidad</a>
-                        <li><i class="bi bi-chevron-right"></i> <a data-cc="show-consentModal">Preferencias de
-                            cookies</a></li>
-
-                        <li><i class="bi bi-chevron-right"></i>
-                            <a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a
-                                nuestro boletín de noticias</a>
-                        </li>
-
-                    </ul>
-                </div>
-
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--motion" aria-label="Nubart MOTION">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="../tours-barcos-buses.html"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#bus-front-fill"/></svg>Nubart MOTION</a>
+            <div class="nb-product-nav__links">
+                <a href="../tours-barcos-buses.html#pricing-context">Precios</a>
+                <a href="../tours-barcos-buses.html#faq">Preguntas frecuentes</a>
+                <a class="nb-button nb-button--outline" href="../tours-barcos-buses.html#samples">Solicita una demo</a>
             </div>
         </div>
-    </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Ruta de navegación">
+                    <a class="nb-link" href="../">Inicio</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../tours-barcos-buses.html">Nubart MOTION</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">Audioguías GPS para vehículos turísticos</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">Por qué fallan las audioguías con GPS para excursiones en barco, y cómo hacerlas mejor</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Rosa Sala</strong><br>CEO de Nubart</p>
+                </div>
+            </div>
+        </header>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+    <img src="../../assets/img/motion/cover-motion-gps.webp" width="1000" height="500" alt="Un pasajero de un barco turístico que utiliza el smartphone para escuchar la audioguía y disfruta del paisaje, sin prestar atención al sistema de megafonía." fetchpriority="high">
+</figure>
+                <p class="nb-lede nb-article__intro">Si gestionas barcos turísticos, autobuses hop-on hop-off o trenes turísticos, probablemente ya hayas llegado a la conclusión de que las audioguías por código QR son la solución ideal. No hay dispositivos que repartir ni apps que descargar y no hay un ruidoso sistema de megafonía anunciando la misma frase en seis idiomas mientras los pasajeros se preguntan si no sería mejor lanzarse por la borda.</p>
+                <p class="nb-lede nb-article__intro">Pero en cuanto empiezas a analizar seriamente a los distintos proveedores, aparece una cuestión técnica a la que casi nadie parece dar una respuesta convincente: ¿cómo hacer para que el audio se active automáticamente, en el momento preciso, sin depender de permisos GPS que muchos pasajeros no sabrán conceder correctamente?</p>
+            </div>
+            <div class="nb-article__body">
+                <p>Este artículo explica por qué este asunto es más complejo de lo que parece, por qué muchas soluciones actuales no son más que un parche y qué implica realmente una arquitectura fiable.</p>
 
-    <div class="container">
-        <div class="copyright">
-            &copy; Copyright <strong><span>Nubart 2026</span></strong>. Todos los derechos reservados
+                <h2 id="loudspeakers">El problema de la megafonía en un vehículo turístico</h2>
+
+                <p>El enfoque tradicional para ofrecer comentarios multilingües en vehículos turísticos es la megafonía a bordo. Funciona, en el sentido de que sale sonido por los altavoces. Pero impone la misma experiencia a todos los pasajeros: a un volumen preestablecido de manera unilateral y en un idioma que quizá ni siquiera entiendan.</p>
+
+                <p>La versión multilingüe es todavía peor. Cualquiera que haya hecho un crucero fluvial en una ciudad europea reconocerá la escena: “A su izquierda pueden ver la antigua catedral”. Pausa. “What you can see here on the left is the old cathedral”. Pausa. “Ce que vous pouvez voir ici à gauche, c'est la cathédrale”. Y así sucesivamente, en cinco o seis idiomas distintos. Para cuando se completa la locución, el punto de interés ya ha quedado atrás.</p>
+
+                <p>Además, hay un tipo de pasajero en el que pocos operadores piensan: la población local. Los residentes de una ciudad podrían disfrutar de sus propios puertos, rías o rutas costeras un fin de semana, sentados tranquilamente en el barco con una cerveza y disfrutando de las vistas con amigos. Pero una megafonía estridente explicándoles cosas que ya conocen arruina completamente la atmósfera y los mantiene alejados.</p>
+
+                <p>Y hay otro aspecto que rara vez aparece en las conversaciones sobre sistemas de audio turístico: la <a class="nb-link" href="audioguia-nubart-accesible.html">accesibilidad</a>. Al finalizar la experiencia, un pasajero que utilizó nuestra audioguía en uno de los barcos de nuestros clientes dejó este comentario en nuestro formulario de feedback:</p>
+
+                <p>«Esta audioguía es una idea brillante. En realidad, no queríamos llevar a nuestro hijo, ya que sabíamos que el volumen suele ser muy alto. Habría sido demasiado para él, dados sus problemas sensoriales. Pero así resulta ser una forma excelente de aprender algo sin que resulte intrusiva.»</p>
+
+                <figure class="nb-article__figure">
+                <img src="../../assets/img/motion/motion-feedback.webp" width="930" height="392" alt="Comentario de un pasajero elogiando la audioguía de Nubart por permitir que un niño con sensibilidad sensorial pudiera disfrutar de una excursión turística sin el ruido invasivo de la megafonía" loading="lazy" decoding="async">
+                </figure>
+
+                <p>Para algunos pasajeros, el hecho de que el audio sea opcional marca la diferencia entre participar en la excursión o quedarse en casa. Esto incluye personas con sensibilidades sensoriales, pero también usuarios de audífonos Bluetooth, capaces de recibir el audio directamente desde el smartphone sin hardware adicional ni configuraciones complicadas. Un sistema de megafonía tradicional simplemente no puede ofrecer eso.</p>
+
+                <h2 id="native-apps">Por qué las apps nativas no son la solución adecuada</h2>
+
+                <p>La alternativa más evidente a la megafonía es una app nativa. Varios proveedores las ofrecen y, efectivamente, resuelven algunos problemas técnicos, especialmente en lo relacionado con el GPS en segundo plano y el funcionamiento offline.</p>
+
+                <p>Pero en el contexto de los vehículos turísticos y city tours, las apps nativas tienen un problema comercial fundamental: demasiada fricción en la operativa de embarque. Un turista que llega al muelle para una excursión de 60 minutos no quiere abrir Google Play o la App Store, buscar la aplicación del operador, descargarla, crear una cuenta, conceder permisos y averiguar cómo iniciar la visita. Parte de ese proceso ocurre mientras el barco ya se está alejando del puerto. Muchísimos pasajeros simplemente abandonan antes de terminar.</p>
+
+                <p>Las <a class="nb-link" href="tasa-adopcion-app-audioguia-para-museos.html">tasas de adopción de las apps dedicadas</a> son muy bajas en las experiencias turísticas de poca duración. Y precisamente los usuarios menos propensos a completar el proceso suelen ser los visitantes internacionales de mayor edad, que además representan una parte muy importante del público en muchos cruceros fluviales europeos. Los sistemas basados en navegador y códigos QR eliminan por completo este problema. El pasajero escanea, elige idioma y escucha. Sin descargas, sin cuentas y sin configuración. Desde el punto de vista operativo y comercial, la diferencia es enorme.</p>
+
+                <h2 id="browser-gps">El verdadero problema del GPS en el navegador</h2>
+
+                <p>Aquí es donde la conversación se vuelve técnicamente más interesante… y donde muchos proveedores empiezan a mostrarse vagos o a ofrecer explicaciones que no terminan de sostenerse en entornos operativos reales.</p>
+
+                <p>Las audioguías basadas en navegador pueden solicitar acceso al GPS mediante la Geolocation API estándar. Sobre el papel, esto permite activar automáticamente el audio: el smartphone del pasajero detecta su propia posición y, cuando se aproxima a un punto de interés, se reproduce el contenido correspondiente. En la práctica, este enfoque presenta varios puntos críticos cuando hablamos de vehículos reales con pasajeros de verdad.</p>
+
+                <p><strong>Las múltiples capas de permisos en iPhone.</strong> En iOS, los permisos de ubicación pueden fallar en distintos niveles: en la configuración del sistema, en la configuración del navegador o en los permisos específicos del sitio web. Un pasajero puede haber pulsado “Permitir” una vez y aun así tener el GPS bloqueado silenciosamente en otro nivel que ni siquiera sabe que existe. Desde el punto de vista del usuario, esos fallos prácticamente no se pueden diferenciar de un sistema que funciona correctamente, lo que hace muy difícil diagnosticar el problema en pleno recorrido.</p>
+
+                <p><strong>Suspensión de pestañas en segundo plano.</strong> Cuando un pasajero cambia del navegador a la cámara para fotografiar un monumento, la pestaña del navegador entra en suspensión y las actualizaciones de geolocalización se detienen. El triggering del audio también se detiene. El pasajero hace la foto, vuelve al navegador… y descubre que se ha perdido precisamente el comentario sobre el monumento que acaba de fotografiar.</p>
+
+                <p><strong>Diferencias entre dispositivos.</strong> Un grupo de 40 pasajeros sube a bordo con 40 smartphones distintos. Algunos tienen modelos recientes de gama alta con excelentes chipsets. Otros utilizan móviles económicos de hace cuatro años. Además, la precisión de la geolocalización varía enormemente entre navegadores y no existe ninguna forma real de controlarlo.</p>
+
+                <p><strong>La ansiedad por la batería.</strong> Durante una jornada completa de turismo, la mayoría de los viajeros vigilan obsesivamente el porcentaje de batería de su teléfono. Mucha gente desactiva el GPS, rechaza permisos de ubicación, cierra pestañas en segundo plano o activa el modo ahorro de energía incluso antes de embarcar. Son decisiones perfectamente racionales a nivel individual, pero colectivamente convierten la activación automática que depende del GPS en algo inherentemente poco fiable. Un sistema que necesita la colaboración activa del pasajero para funcionar es un sistema que fallará de manera impredecible.</p>
+
+                <p>Y estos no son problemas teóricos. Son la realidad operativa de ejecutar sistemas de audio GPS a gran escala en vehículos en los que el operador no tiene ningún control sobre los dispositivos de los pasajeros.</p>
+
+                <p>Los mismos problemas existen también en tierra firme. Un autobús hop-on hop-off que atraviesa el centro de una ciudad puede sufrir efectos de “cañón urbano”, donde los edificios altos bloquean la señal GPS durante partes del recorrido. Un tren turístico que pasa por un túnel de montaña puede perder completamente la posición durante minutos. En todos estos casos, repartir el problema del GPS entre decenas de smartphones distintos no elimina los puntos de fallo: simplemente los multiplica.</p>
+
+                <h2 id="wifi-server">¿Y qué pasa con un servidor Wi-Fi a bordo?</h2>
+
+                <p>Existe otra categoría de proveedores que apuesta por un enfoque centrado en el hardware: una caja instalada en el vehículo crea una red Wi-Fi local, sirve los contenidos de audio desde almacenamiento interno y utiliza su propio receptor GPS para activar automáticamente los comentarios. Los pasajeros se conectan al Wi-Fi del barco o del vehículo en lugar de utilizar datos móviles.</p>
+
+                <p>Este enfoque resuelve correctamente el problema del GPS. La geolocalización funciona en un hardware controlado por el operador, no en los teléfonos de los pasajeros, lo que elimina problemas de permisos y evita depender de la calidad del chipset de cada smartphone. Para rutas sin absolutamente ninguna cobertura móvil – como un fiordo, un río subterráneo o un puerto de montaña aislado – puede ser una solución perfectamente válida.</p>
+
+                <p>Sin embargo, también implica una serie de compromisos importantes para la mayoría de operadores urbanos y portuarios.</p>
+
+                <p><strong>Cada vehículo necesita su propio hardware.</strong> Una flota de diez barcos implica diez cajas que hay que comprar, instalar y mantener. Y además de la propia unidad, hay cables de antena GPS, alimentación eléctrica y posibles routers o módems 4G/5G a bordo cuyos conectores terminan aflojándose por las vibraciones de los motores diésel. Una antena GPS averiada significa que deja de haber triggering hasta que alguien localiza físicamente el fallo. Los costes de hardware en esta categoría suelen situarse fácilmente en varios miles de euros por unidad, eso sin contar la instalación, la configuración de contenidos y los contratos anuales de mantenimiento. Es una inversión considerable desde el primer día, y que además se incrementa linealmente con el tamaño de la flota.</p>
+
+                <p><strong>Los pasajeros tienen que renunciar a los datos móviles.</strong> Cuando un smartphone se conecta a una red Wi-Fi, normalmente abandona la conexión celular. A menos que la caja a bordo esté conectada además a un enlace externo de internet – lo que añade complejidad y costes – los pasajeros pierden acceso a WhatsApp, Google Maps, Instagram y cualquier otro servicio online durante todo el recorrido. En los iPhones se complica todavía más la situación: cuando el teléfono detecta una red local sin internet, muestra un aviso preguntando si deseas “Usar sin internet” o volver a la red móvil. Mucha gente pulsa la opción equivocada y nunca llega a conectarse correctamente. Otros sí se conectan, pero abandonan el Wi-Fi a mitad del trayecto cuando quieren enviar una foto.</p>
+
+                <p><strong>Conectarse a la red es un paso manual… y con mucho abandono.</strong> Incluso cuando estos sistemas evitan los portales cautivos más restrictivos utilizando simplemente una contraseña y un código QR que abre directamente el navegador normal, los pasajeros siguen teniendo que entrar manualmente en los ajustes Wi-Fi del teléfono y seleccionar la red correcta antes de que ocurra nada. Sólo ese paso – buscar el nombre de la red, pulsarlo, esperar la conexión y cerrar la advertencia de iOS – basta para que una parte significativa de los usuarios abandone el proceso. Especialmente las personas mayores o quienes no se sienten cómodos navegando por interfaces móviles poco familiares.</p>
+
+                <p><strong>Actualizar contenidos requiere gestión activa.</strong> Modificar audios o rutas en una flota de dispositivos físicos implica acceder individualmente a cada unidad o disponer de una infraestructura específica de gestión remota. Un cambio de ruta que podría desplegarse en cuestión de minutos en un sistema basado en servidores puede significar tener que visitar físicamente todos los barcos de la flota.</p>
+
+                <p><strong>Los entornos marinos son especialmente duros para el hardware.</strong> Humedad, salitre, vibraciones y cambios de temperatura degradan la electrónica de consumo de formas difíciles de prever y muy costosas de reparar en plena temporada turística. Una caja instalada en un barco no vive sometida a las mismas condiciones que un centro de datos.</p>
+
+                <p>Para el típico tour urbano, crucero fluvial o autobús hop-on hop-off que opera en zonas con al menos cierta cobertura móvil, el enfoque basado en hardware introduce costes importantes y complejidad operativa continua sin aportar las ventajas que una arquitectura software bien diseñada puede ofrecer. La forma más clara de resumir la diferencia es esta: los sistemas basados en hardware colocan la infraestructura en los vehículos del operador. Los sistemas basados en software la colocan en los servidores del proveedor. Y en una solución de software, cuando algo falla o necesita actualizarse muchas veces el operador ni siquiera se entera.</p>
+
+                <h2 id="solution">Sacar el GPS completamente de los smartphones de los pasajeros</h2>
+
+                <p>La idea arquitectónica que resuelve la mayoría de estos problemas es sorprendentemente simple: dejar de pedir a cada smartphone de los pasajeros que gestione individualmente la geolocalización.</p>
+
+                <p>En lugar de eso, la posición puede centralizarse del lado del operador y sincronizarse con todos los dispositivos conectados. Así desaparece la necesidad de que los pasajeros concedan permisos de ubicación, gestionen ajustes GPS o mantengan pestañas activas en primer plano. La complejidad técnica permanece donde realmente puede controlarse y monitorizarse: en el lado del operador.</p>
+
+                <p>Los pasajeros no reciben solicitudes de GPS, no conceden permisos y no necesitan ningún dispositivo o navegador específico. Escanean el código QR, eligen idioma y el audio se reproduce automáticamente en el momento adecuado.</p>
+
+                <p>Un pasajero que experimentó este sistema durante una visita portuaria en Bilbao lo describió con cinco palabras que probablemente constituyen la mejor reseña de producto que hemos recibido jamás: <em>“No sé cómo funciona. Pero funciona.”</em></p>
+
+                <p>Y precisamente esa invisibilidad es el objetivo. Toda la complejidad queda oculta en el lado del operador, donde puede controlarse. Para el pasajero, la experiencia resulta completamente fluida.</p>
+
+                <div class="nb-card nb-article__callout">
+                <p class="nb-article__callout-lead"><strong>En qué se diferencia Nubart MOTION de otros sistemas de comentarios GPS:</strong></p>
+
+                <ol>
+                <li>El GPS funciona en un único dispositivo controlado por el operador a bordo, no en los smartphones de los pasajeros.</li>
+                <li>Las zonas de activación son líneas direccionales, no círculos de radio, lo que elimina las activaciones fallidas y repetidas en rutas fijas.</li>
+                <li>Un sistema de respaldo basado en el tiempo cubre automáticamente túneles, puentes y otras zonas sin señal GPS.</li>
+                </ol>
+                </div>
+
+                <p>Además, hay una dimensión social interesante. Como la activación automática está centralizada, todos los pasajeros escuchan el comentario sobre la antigua catedral exactamente al mismo tiempo. Todo el mundo mira hacia la izquierda simultáneamente. Esa pequeña sincronización crea una experiencia compartida que los sistemas de megafonía consiguen mediante imposición y que los sistemas basados en GPS individual de cada smartphone, donde cada teléfono activa el audio con ligeras diferencias temporales, difícilmente logran reproducir.</p>
+
+                <p>La distribución del contenido funciona independientemente de la activación automática. Los audios se precargan en los smartphones cuando el pasajero escanea el código QR por primera vez, de modo que la reproducción continúa sin problemas incluso si el barco pasa bajo un puente, entra en un túnel o atraviesa una zona sin cobertura móvil. Cuando desaparece la conexión, el contenido ya está almacenado localmente. El <a class="nb-link" href="audioguia-streaming-versus-offline.html">enfoque offline de Nubart</a> está diseñado precisamente para este tipo de entornos, donde la conectividad es intermitente y no completamente inexistente.</p>
+
+                <h2 id="trigger-lines">Cómo funcionan las zonas de triggering: líneas, no sólo círculos</h2>
+
+                <p>La mayoría de sistemas GPS definen las zonas de activación como círculos de radio alrededor de un punto de interés. Cuando el vehículo entra en ese círculo, el audio se reproduce automáticamente. Este enfoque funciona razonablemente bien en visitas a pie, donde la dirección desde la que se aproxima el visitante es impredecible. Pero para vehículos que siguen una ruta fija resulta una herramienta bastante imprecisa.</p>
+
+                <p>Una alternativa mucho más adecuada es una línea de triggering direccional: una línea virtual trazada en un punto concreto a través de una vía fluvial o una carretera. Cuando el barco o vehículo cruza esa línea, se activa el comentario correspondiente. Y como la línea tiene una dirección definida, el sistema sabe además desde qué lado se está cruzando.</p>
+
+                <figure class="nb-article__figure">
+                <img src="../../assets/img/motion/trigger-lines.webp" width="850" height="418" alt="Mapa con líneas de triggering direccionales sobre una ruta portuaria utilizadas para activar automáticamente comentarios de audio cuando el barco cruza cada línea" loading="lazy" decoding="async">
+                </figure>
+
+                <p>Esto tiene consecuencias muy prácticas en rutas con trayecto de ida y vuelta. Una línea de triggering puede configurarse para activarse únicamente cuando el barco la cruza en la dirección de ida, evitando así que el mismo comentario vuelva a reproducirse en el regreso. O bien, si el operador quiere que los pasajeros escuchen un audio diferente al contemplar el monumento desde el otro lado durante la vuelta, la línea puede disparar contenidos distintos según la dirección del cruce. Los círculos de radio simplemente no permiten este nivel de precisión.</p>
+
+                <h2 id="fallback">Cuando el GPS no basta: temporizador como opción B</h2>
+
+                <p>Incluso utilizando un dispositivo GPS dedicado y bien instalado, suele haber zonas en las que la señal GPS es genuinamente poco fiable. Cañones urbanos, puentes, túneles o determinadas áreas portuarias cerradas pueden interrumpir la geolocalización durante el tiempo suficiente para perder una activación importante.</p>
+
+                <p>La solución práctica es el triggering híbrido: activación basada en GPS durante la mayor parte del recorrido y secuencias temporizadas como segunda opción en zonas problemáticas. El operador define qué segmentos de la ruta presentan dificultades y, dentro de esas zonas, el sistema avanza siguiendo una programación temporal en lugar de esperar un evento GPS que quizá nunca llegue. Combinado con <a class="nb-link" href="audioguia-streaming-versus-offline.html">contenido offline precargado</a>, este enfoque permite garantizar que los comentarios se reproducirán correctamente incluso en condiciones de conectividad deficientes, sin necesidad de intervención manual por parte del capitán o de la tripulación.</p>
+
+                <h2 id="checklist">Qué deberías preguntar a cualquier proveedor antes de firmar</h2>
+
+                <p>El mercado de los sistemas de comentarios de audio para vehículos turísticos está creciendo rápidamente. Y el lenguaje de marketing utilizado por muchos proveedores no facilita precisamente distinguir entre soluciones robustas y soluciones que dependen de factores que están fuera del control del operador. Antes de comprometerte con un sistema, merece la pena hacer determinadas preguntas:</p>
+
+                <p><strong>¿En qué aparato funciona el GPS?</strong> Si la respuesta es “en el smartphone de cada pasajero”, pregunta qué ocurre cuando un iPhone tiene los permisos de ubicación parcialmente activados o cuando el usuario abre la cámara para hacer fotos. Las respuestas revelarán hasta qué punto el proveedor es consciente de las dificultades en condiciones operativas reales.</p>
+
+                <p><strong>¿Cómo se definen las zonas de activación automática?</strong> Los círculos son más fáciles de implementar. Las líneas direccionales son más precisas. Para rutas fijas en barcos y autobuses, las líneas con lógica direccional suelen ser claramente superiores.</p>
+
+                <p><strong>¿Qué opción alternativa existe para zonas con mala conectividad?</strong> Cualquier proveedor de audioguías que afirme que un GPS funciona sin problema en cualquier entorno acuático no puede tener mucha experiencia en ríos, costas o puertos.</p>
+
+                <p><strong>¿El pasajero tiene que hacer algo para que el sistema funcione?</strong> La respuesta correcta debería ser no. Si el usuario necesita mantener abierta una pestaña determinada, conceder permisos GPS, evitar cambiar de aplicación o impedir que la pantalla entre en reposo, eso no son funcionalidades: son riesgos operativos que producirán resultados inconsistentes en decenas de dispositivos distintos.</p>
+
+                <p><strong>¿Tenéis operadores que estén utilizando vuestro sistema desde hace más de dos años?</strong> Es relativamente fácil hacer una demostración. Pero el funcionamiento continuado en rutas de verdad y con pasajeros de carne y hueso es la única prueba que importa.</p>
+
+                <p><a class="nb-link" href="../tours-barcos-buses.html">Nubart MOTION</a> utiliza el enfoque descrito en este artículo: un dispositivo maestro controlado por el operador gestiona toda la geolocalización, las líneas de triggering direccionales sustituyen a los imprecisos círculos de radio y el triggering híbrido GPS + tiempo garantiza un funcionamiento fiable incluso en zonas con mala cobertura. Para el pasajero, la experiencia no requiere descargar apps, conceder permisos de ubicación ni realizar ninguna configuración activa. Diversos operadores europeos llevan ya varias temporadas utilizándolo en operación comercial real.</p>
+
+                <p>Si estás evaluando opciones para tu flota de barcos o vehículos turísticos, estaremos encantados de configurar una demo personalizada completa en base a tu ruta real antes de que tengas que tomar ninguna decisión. <a class="nb-link" href="../tours-barcos-buses.html#samples">Puedes solicitarla aquí.</a></p>
+            </div>
         </div>
-
+    </article>
+</main>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>Barcelona – Berlin<br><strong>Email:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nub_art" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
+                </div>
+            </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">Enlaces útiles</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../es/contacto.html">Contacto</a></li>
+                    <li><a href="../../es/aviso-legal.html" rel="nofollow">Aviso legal</a></li>
+                    <li><a href="../condiciones-generales-servicio.html" rel="nofollow">Condiciones generales de servicio</a></li>
+                    <li><a href="../../es/politica-privacidad.html" rel="nofollow">Política de privacidad</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">Preferencias de cookies</button></li>
+                    <li><a href="https://share.hsforms.com/1qnT5HOkyQnuyCe83QMqP7Q1g33q" rel="nofollow">Suscríbete a nuestro boletín de noticias</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="nb-footer__copyright">&copy; Copyright <strong>Nubart 2026</strong>. Todos los derechos reservados</p>
     </div>
-</footer><!-- End Footer -->
+    <a href="#top" class="nb-back-top" aria-label="Volver arriba" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-        class="bi bi-arrow-up-short"></i></a>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=18" defer></script>
 
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files - Still deferred but loaded directly -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
-
-<!-- Hubspot Analytics scripts with proper async loading -->
-<script type="text/plain" data-category="analytics" id="hs-script-loader" async
-        src="//js.hs-scripts.com/2430134.js"></script>
-
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
+<!-- HubSpot analytics -->
+<script type="text/plain" data-category="analytics" id="hs-script-loader" async src="//js.hs-scripts.com/2430134.js"></script>
 </body>
 </html>
-

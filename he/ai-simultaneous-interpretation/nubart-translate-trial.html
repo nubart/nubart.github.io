@@ -21,6 +21,7 @@
 
     <!-- Shared demos/trials stylesheet -->
     <link href="../../assets/css/demos-trials.css" rel="stylesheet" />
+    <link href="../../assets/css/nubart.css" rel="stylesheet" />
 
     <!-- QR Code generator library -->
     <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
@@ -29,12 +30,12 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="../../favicon.svg">
 </head>
 
-<body>
+<body class="nb-theme nb-article-page">
 <main id="main">
 <div class="demo-wrap">
 
-    <button onclick="window.print()" class="btn btn-primary mb-3 no-print">
-        🖨️ הדפסת הוראות (A4, לאורך)
+    <button onclick="window.print()" class="btn nb-button mb-3 no-print">
+        <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#printer"/></svg> הדפסת הוראות (A4, לאורך)
     </button>
 
     <!-- Header -->
@@ -42,7 +43,7 @@
     <div class="page-header">
         <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart" class="nubart-logo" />
         <h1>Nubart TRANSLATE – ניסיון חינם</h1>
-        <p class="subtitle">תרגום בזמן אמת באמצעות בינה מלאכותית — עד 30 דקות ללא תשלום</p>
+        <p class="subtitle">תרגום בזמן אמת באמצעות בינה מלאכותית – עד 30 דקות ללא תשלום</p>
     </div>
 
     <!-- Welcome -->
@@ -68,7 +69,7 @@
                 התחברו כאן כדי להפעיל את התרגום ולהתחיל לדבר.
             </p>
 
-            <p class="login-label"><strong>שלב 1 — רק בפעם הראשונה: יצירת חשבון</strong></p>
+            <p class="login-label"><strong>שלב 1 – רק בפעם הראשונה: יצירת חשבון</strong></p>
             <div class="login-link-block">
                 <a id="invite-link" href="#" target="_blank" rel="noopener"></a>
             </div>
@@ -87,9 +88,9 @@
             <hr style="border-color:#ddd; margin: 12px 0;" />
 
 
-            <p class="login-label"><strong>שלב 2 — בכל שימוש: התחברות</strong></p>
+            <p class="login-label"><strong>שלב 2 – בכל שימוש: התחברות</strong></p>
             <div class="login-link-block">
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">
                     www.nub.art/customer/login
                 </a>
             </div>
@@ -173,7 +174,7 @@
             <i class="bi bi-translate tip-icon"></i>
             <div>
                 <strong>מכשיר המאזין משתמש כברירת מחדל בשפה המוגדרת בדפדפן שלו.</strong>
-                אם הדובר והמאזין משתמשים בדפדפנים המוגדרים לאותה שפה — מצב נפוץ מאוד במהלך הבדיקה —
+                אם הדובר והמאזין משתמשים בדפדפנים המוגדרים לאותה שפה – מצב נפוץ מאוד במהלך הבדיקה –
                 מכשיר המאזין לא יתרגם את דברי הדובר, אלא ישמיע אותם בקול סינתטי.
                 בקשו מהמאזין לבחור שפה אחרת באמצעות כפתור בחירת השפה <i class="bi bi-translate"></i>.
                 בשימוש בפועל עם מאזינים מחו״ל, בעיה זו בדרך כלל אינה מתרחשת,
@@ -205,7 +206,7 @@
             <p>
                 <span class="role-label role-speaker">במכשיר הדובר</span>,
                 היכנסו אל
-                <a href="https://www.nub.art/customer/login" target="_blank" rel="noopener">www.nub.art/customer/login</a>
+                <a class="nb-link" href="https://www.nub.art/customer/login" target="_blank" rel="noopener">www.nub.art/customer/login</a>
                 והתחברו. אם זו הפעם הראשונה שאתם משתמשים במערכת, השתמשו בקישור ההרשמה שלמעלה כדי ליצור חשבון.
             </p>
             <ol>
@@ -277,7 +278,7 @@
         <div>
             <strong>מדריך תפעול מלא</strong><br>
             <span style="font-size:0.88rem; color:#555;">להנחיות מפורטות בנושא הגדרות שמע, אפשרויות מיקרופון ושיטות עבודה מומלצות, עיינו במדריך המלא:</span><br>
-            <a href="https://www.nubart.eu/he/ai-simultaneous-interpretation/nubart-translate-instructions.html" target="_blank" rel="noopener">
+            <a class="nb-link" href="https://www.nubart.eu/he/ai-simultaneous-interpretation/nubart-translate-instructions.html" target="_blank" rel="noopener">
                 nubart.eu → הוראות Nubart TRANSLATE
             </a>
         </div>
@@ -297,7 +298,7 @@
             <p class="rep-title">מפיץ בלעדי בישראל</p>
             <div class="rep-contact">
                 <i class="bi bi-envelope me-1"></i>
-                <a href="mailto:udi.landau@nubart.eu">udi.landau@nubart.eu</a><br>
+                <a class="nb-link" href="mailto:udi.landau@nubart.eu">udi.landau@nubart.eu</a><br>
                 <i class="bi bi-telephone me-1"></i>
                 <span dir="ltr">+972-54-4697447</span>
             </div>
@@ -318,8 +319,8 @@
     <div class="instructions-footer">
         <p>
             יש לכם שאלות? כתבו לנו לכתובת
-            <a href="mailto:info@nubart.eu">info@nubart.eu</a>
-            — <a href="https://www.nubart.eu">www.nubart.eu</a>
+            <a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a>
+            – <a class="nb-link" href="https://www.nubart.eu">www.nubart.eu</a>
         </p>
     </div>
 

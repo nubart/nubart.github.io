@@ -84,7 +84,7 @@
             "wordCount": 1330,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".lead", "h1", "h2"]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -222,198 +222,106 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-    <link href="../../assets/css/translate-calculator.css" rel="stylesheet">
-
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- ======= Header ======= -->
-<!-- First Navbar -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">דלגו לתוכן</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>מוצרים</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="../audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">סיורים אודיו עצמאיים מבוססי QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="./">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">תרגום סימולטני באמצעות בינה מלאכותית בזמן אמת לאירועים שלכם</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם.</span>
-                                </div>
-                            </a>
-                        </li>
-
-                    </ul>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../he/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – דף הבית"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="תפריט ראשי" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="ניווט ראשי">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>מוצרים <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../he/audio-guides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>סיורי אודיו עצמאיים מבוססי QR (PWA)</small></span></a></li>
+                            <li><a href="../../he/ai-simultaneous-interpretation/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>תרגום סימולטני באמצעות בינה מלאכותית בזמן אמת לאירועים שלכם</small></span></a></li>
+                            <li><a href="../../sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם.</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li><a class="nav-link scrollto" href="../blog/">בלוג</a></li>
-
-                <li><a class="nav-link scrollto" href="../contact.html">צור קשר</a></li>
-
-                <li class="d-flex d-none d-md-block">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; כניסה </a>
+                <li><a href="../../he/blog/">בלוג</a></li>
+                <li><a href="../../he/contact.html">צור קשר</a></li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>כניסה</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">שפות</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../de/">Deutsch</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../de/">Deutsch</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none"><span>Nubart TRANSLATE</span></li>
-
-                <li class="d-md-none"><a href="./nubart-translate-instructions.html" target="_blank">
-                    הוראות</a>
-                </li>
-
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" onclick="ZohoLightbox.open(); return false;">בקש ערכת התנסות חינם</a>
-                </li>
-                <li class="d-flex d-md-none">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; כניסה </a>
-                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="nubart-translate-instructions.html" target="_blank" rel="noopener">הוראות</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">בקש ערכת התנסות חינם</a></li>
+                <!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="./" style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
-                </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-
-                    <li style="margin-right: 22px;"><a target="_blank"
-                                                       href="./nubart-translate-instructions.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;הוראות</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="./#faq">שאלות נפוצות</a></li>
-                    <li style="margin-right: 22px;"><a href="./#pricing">תמחור</a></li>
-                    <li style="margin-right: 22px;"><a href="./terms-and-conditions.html">תנאים</a></li>
-                    <li>
-                        <a class="getstarted scrollto"
-                           href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" onclick="ZohoLightbox.open(); return false;">להזמנת ערכת הדגמה ללא תשלום</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
+</div>
 </header>
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">דף הבית</a></li>
-            <li><a href="../blog/">בלוג</a></li>
-            <li>תרגום סימולטני AI כגיבוי לאירועים</li>
-        </ol>
-    </div>
-</section>
-
-<main id="main">
-
-    <section class="inner-page services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-left:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO, Nubart</p>
-                    </div>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="nubart-translate-instructions.html" target="_blank" rel="noopener">הוראות</a>
+                <a href="./#faq">שאלות נפוצות</a>
+                <a href="./#pricing">תמחור</a>
+                <a class="nb-product-nav__extra" href="terms-and-conditions.html">תנאים</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">להזמנת ערכת הדגמה ללא תשלום</a>
+            </div>
+        </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Breadcrumb">
+                    <a class="nb-link" href="../">דף הבית</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">בלוג</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">תרגום סימולטני AI כגיבוי לאירועים</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">מה עושים כשהמתורגמנים לא מגיעים לאירוע? תרגום סימולטני מבוסס AI כתוכנית גיבוי</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Rosa Sala</strong><br>CEO, Nubart</p>
                 </div>
+            </div>
+        </header>
 
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>מה עושים כשהמתורגמנים לא מגיעים לאירוע? תרגום סימולטני מבוסס AI כתוכנית גיבוי</h1>
-                    <img src="../../assets/img/blog/cover-interpreter-shortage-backup.webp" class="img-fluid"
-                         alt="אולם כנסים ריק עם ציוד לתרגום סימולטני, הממחיש את הסיכון שהמתורגמנים לא יגיעו."><br><br>
-
-                    <p class="lead">למצוא מתורגמן סימולטני זו משימה קשה. למצוא מתורגמן לצירוף שפות נדיר, כמו עברית ויפנית, זה כבר אתגר. למצוא מתורגמן בהתראה קצרה זה כמעט בלתי אפשרי. ואז, בגלל מחלה, שביתה או פקק תנועה, ייתכן שהוא לא יגיע לאירוע בזמן. המאמר מסביר מה תרגום סימולטני מבוסס AI, כמו <a href="./">Nubart TRANSLATE</a>, יכול לעשות בשבילכם כשהתרגום האנושי אינו זמין, ולמה לא כל מערכות ה-AI מתאימות באותה מידה לשמש גיבוי.</p>
-
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <h2 id="shortage">המחסור במתורגמנים אינו מקרה קצה</h2>
+        <div class="nb-wrap nb-article__layout nb-article__layout--single">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                    <img src="../../assets/img/blog/cover-interpreter-shortage-backup.webp" width="1000" height="500" alt="אולם כנסים ריק עם ציוד לתרגום סימולטני, הממחיש את הסיכון שהמתורגמנים לא יגיעו." fetchpriority="high">
+                </figure>
+                <p class="nb-lede nb-article__intro">למצוא מתורגמן סימולטני זו משימה קשה. למצוא מתורגמן לצירוף שפות נדיר, כמו עברית ויפנית, זה כבר אתגר. למצוא מתורגמן בהתראה קצרה זה כמעט בלתי אפשרי. ואז, בגלל מחלה, שביתה או פקק תנועה, ייתכן שהוא לא יגיע לאירוע בזמן. המאמר מסביר מה תרגום סימולטני מבוסס AI, כמו <a class="nb-link" href="./">Nubart TRANSLATE</a>, יכול לעשות בשבילכם כשהתרגום האנושי אינו זמין, ולמה לא כל מערכות ה-AI מתאימות באותה מידה לשמש גיבוי.</p>
+            </div>
+            <div class="nb-article__body">
+                <h2 id="shortage">המחסור במתורגמנים אינו מקרה קצה</h2>
 
                     <p>כל מי שארגן כנס רב-לשוני יודע שלמצוא מתורגמנים סימולטניים, במיוחד לצירופי שפות פחות נפוצים, זו לא משימה פשוטה. מדובר באנשי מקצוע מתמחים מאוד, שהיומן שלהם מתמלא חודשים מראש. לצירופי שפות נדירים, למשל עברית-יפנית או עברית-הונגרית, מאגר המתורגמנים הזמינים והמוסמכים קטן באמת.</p>
 
@@ -424,7 +332,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>גם אופי הסיכון הכרוך בנסיעות השתנה בשנים האחרונות. מתורגמנים סימולטניים רבים עובדים היום מרחוק, מהבית או מאולפן, ומזרימים את התרגום שלהם ישירות למערכת השמע של האירוע. המודל הזה, תרגום סימולטני מרחוק (RSI), חוסך טיסות ולוגיסטיקה של בתי מלון. אבל הוא יוצר שבריריות מסוג אחר: תקלת אינטרנט אצל המתורגמן, נתב שהתקלקל או הפסקת חשמל פתאומית עלולים לנתק את התרגום בדיוק כמו טיסת המשך שהוחמצה. נקודת הכשל הבודדת עברה משער העלייה למטוס לנתב הביתי.</p>
                 <h2 id="when-things-go-wrong">כשמשהו משתבש: הסיכון האמיתי לאירוע שלכם</h2>
 
-                <p>שביתה בשדה התעופה. סערה. תאונה. מחלה פתאומית בלילה שלפני... או סתם מתורגמן <a href="https://untoday.org/lost-in-interpretation-2/" rel="nofollow">שהולך לאיבוד במסדרונות האו"ם</a>. אלה לא תרחישים אקזוטיים. הם קורים, וכשהם קורים, מארגן האירוע ניצב בפני מצב שקשה להיערך אליו מראש: אירוע שמתחיל בעוד כמה שעות, קהל שמצפה לנגישות רב-לשונית, ואין מתורגמן.</p>
+                <p>שביתה בשדה התעופה. סערה. תאונה. מחלה פתאומית בלילה שלפני... או סתם מתורגמן <a class="nb-link" href="https://untoday.org/lost-in-interpretation-2/" rel="nofollow">שהולך לאיבוד במסדרונות האו"ם</a>. אלה לא תרחישים אקזוטיים. הם קורים, וכשהם קורים, מארגן האירוע ניצב בפני מצב שקשה להיערך אליו מראש: אירוע שמתחיל בעוד כמה שעות, קהל שמצפה לנגישות רב-לשונית, ואין מתורגמן.</p>
 
                 <p>מי שמארגן אירועים בישראל מכיר את הסיכון הזה היטב. בשנים האחרונות, ביטולי טיסות לישראל ומישראל בהתראה קצרה לא היו נדירים, ודוברים ומתורגמנים מחו"ל עלולים שלא להגיע.</p>
 
@@ -434,9 +342,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <h2 id="ai-backup">האם תרגום סימולטני מבוסס AI באמת יכול לשמש גיבוי?</h2>
 
-                <p>כן. תרגום סימולטני מבוסס AI הבשיל מאוד בשנים האחרונות. <a href="ai-vs-human-interpretation.html">האיכות אינה זהה לזו של מתורגמן אנושי מיומן</a> שעובד בתחום המומחיות שלו, אבל היא מקצועית, בזמן אמת, ולעיתים קרובות מספיקה כדי להבטיח שקהל רב-לשוני יוכל לעקוב אחרי האירוע במקום לשבת בו בדממה. זה בדיוק מה שגיבוי צריך לעשות.</p>
+                <p>כן. תרגום סימולטני מבוסס AI הבשיל מאוד בשנים האחרונות. <a class="nb-link" href="ai-vs-human-interpretation.html">האיכות אינה זהה לזו של מתורגמן אנושי מיומן</a> שעובד בתחום המומחיות שלו, אבל היא מקצועית, בזמן אמת, ולעיתים קרובות מספיקה כדי להבטיח שקהל רב-לשוני יוכל לעקוב אחרי האירוע במקום לשבת בו בדממה. זה בדיוק מה שגיבוי צריך לעשות.</p>
 
-                <p>יש בדיקה מעשית אחת שכדאי לבצע מוקדם ככל האפשר: לא כל השפות זמינות עדיין לתרגום חי מבוסס AI. <a href="./">Nubart TRANSLATE</a> תומכת כיום ביותר מ-35 שפות, כולל עברית, והרשימה ממשיכה לגדול ככל שהטכנולוגיה מבשילה. בשפות הכנסים הנפוצות זו כמעט אף פעם לא בעיה, אבל אם באירוע שלכם יש שפת מיעוט, כדאי לוודא שיש לה כיסוי לפני שסומכים עליה כתוכנית גיבוי.</p>
+                <p>יש בדיקה מעשית אחת שכדאי לבצע מוקדם ככל האפשר: לא כל השפות זמינות עדיין לתרגום חי מבוסס AI. <a class="nb-link" href="./">Nubart TRANSLATE</a> תומכת כיום ביותר מ-35 שפות, כולל עברית, והרשימה ממשיכה לגדול ככל שהטכנולוגיה מבשילה. בשפות הכנסים הנפוצות זו כמעט אף פעם לא בעיה, אבל אם באירוע שלכם יש שפת מיעוט, כדאי לוודא שיש לה כיסוי לפני שסומכים עליה כתוכנית גיבוי.</p>
 
                 <p>אם יש לכם זמן לשתף מסמכי רקע לפני האירוע, כמו סדר יום, הערות דוברים או חומרים טכניים, ה-AI יתאים את עצמו טוב יותר לאוצר המילים הספציפי שלכם. אבל זה ההבדל בין טוב לטוב מאוד, לא בין עובד ללא עובד. במצב חירום, מפעילים את המערכת והיא פועלת מיד.</p>
 
@@ -454,7 +362,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <h2 id="nubart-approach">גישה אחרת: בודקים היום, משתמשים הערב</h2>
 
-                <p><a href="./">Nubart TRANSLATE</a> ניגשת לבעיה אחרת. בלי חומרה. בלי טכנאי באתר. בלי מנהל פרויקט שמוצמד לאירוע. הדובר משתמש בדפדפן בכל מכשיר ומתחבר עם פרטי הגישה שלו. הקהל סורק קוד QR בטלפון. זו כל ההקמה.</p>
+                <p><a class="nb-link" href="./">Nubart TRANSLATE</a> ניגשת לבעיה אחרת. בלי חומרה. בלי טכנאי באתר. בלי מנהל פרויקט שמוצמד לאירוע. הדובר משתמש בדפדפן בכל מכשיר ומתחבר עם פרטי הגישה שלו. הקהל סורק קוד QR בטלפון. זו כל ההקמה.</p>
 
                 <p>הניסיון החינמי נותן לכם את הדבר האמיתי, לא סביבת הדגמה. קוד ה-QR ופרטי הגישה של הדובר שבהם אתם משתמשים במהלך הניסיון הם אותם קוד ופרטים שישמשו אתכם גם לאחר ההזמנה. אפשר להדפיס את הקוד מראש. אין צורך להגדיר את המערכת מחדש, להקים סשן חדש או להתקין דבר מחדש. בפועל, התצורה שאתם בודקים היא התצורה שתשתמשו בה ביום האירוע, ואין שום דבר חדש ללמוד או להגדיר מחדש.</p>
 
@@ -465,85 +373,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <p>אם אתם מארגנים אירוע שתלוי במתורגמנים אנושיים, במיוחד לצירופי שפות נדירים או כשהמתורגמנים צריכים לטוס מחו"ל, הנה דרך שקולה להגן על עצמכם.</p>
 
-                <p>בקשו את <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" onclick="ZohoLightbox.open(); return false;">הניסיון של Nubart TRANSLATE</a> זמן רב לפני האירוע. השתמשו ב-30 הדקות כדי לבדוק את צירוף השפות שאתם צריכים בפועל. ודאו שמערך השמע פועל כראוי במקום האירוע, או בתצורת המיקרופונים שבה תשתמשו. אם התוצאה עומדת בסטנדרט שלכם, תמצאו את כפתור ההזמנה ממש בקישור שתקבלו לניסיון. בצעו הזמנה מיד, ואם החומרים זמינים, שתפו את חומרי האירוע: סדר יום, ביוגרפיות של הדוברים ותקצירי נושאים. זה נותן ל-AI את ההקשר שהוא צריך כדי להיות מוכן היטב. אם החומרים עדיין אינם זמינים, תוכלו להעלות אותם מאוחר יותר באזור הלקוח שלכם, תחת Assets: הצוות שלנו מקבל התראה ומכין אותם עבור האירוע שלכם. שלחו אותם מוקדם ככל האפשר. איננו יכולים להבטיח שחומרים שיתקבלו פחות מ-12 שעות לפני תחילת האירוע ייכללו. לאירועים שמתחילים בשבת, ביום ראשון או בחג, או בבוקר שאחרי אחד מהם, המגבלה היא 36 שעות (לפי השעה המקומית של האירוע).</p>
+                <p>בקשו את <a class="nb-link" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">הניסיון של Nubart TRANSLATE</a> זמן רב לפני האירוע. השתמשו ב-30 הדקות כדי לבדוק את צירוף השפות שאתם צריכים בפועל. ודאו שמערך השמע פועל כראוי במקום האירוע, או בתצורת המיקרופונים שבה תשתמשו. אם התוצאה עומדת בסטנדרט שלכם, תמצאו את כפתור ההזמנה ממש בקישור שתקבלו לניסיון. בצעו הזמנה מיד, ואם החומרים זמינים, שתפו את חומרי האירוע: סדר יום, ביוגרפיות של הדוברים ותקצירי נושאים. זה נותן ל-AI את ההקשר שהוא צריך כדי להיות מוכן היטב. אם החומרים עדיין אינם זמינים, תוכלו להעלות אותם מאוחר יותר באזור הלקוח שלכם, תחת Assets: הצוות שלנו מקבל התראה ומכין אותם עבור האירוע שלכם. שלחו אותם מוקדם ככל האפשר. איננו יכולים להבטיח שחומרים שיתקבלו פחות מ-12 שעות לפני תחילת האירוע ייכללו. לאירועים שמתחילים בשבת, ביום ראשון או בחג, או בבוקר שאחרי אחד מהם, המגבלה היא 36 שעות (לפי השעה המקומית של האירוע).</p>
 
                 <p>ואז הניחו את זה בצד. סביר להניח שלא תצטרכו את זה. אבל אם כן, המערכת כבר מוגדרת, קוד ה-QR כבר מודפס או מוכן לשיתוף, והדוברים שלכם כבר יודעים איך להתחבר. ההפעלה ביום האירוע היא עניין של דקות.</p>
 
                 <p>המחסור במתורגמנים הוא אילוץ אמיתי. שיבושי נסיעות הם בלתי צפויים. תוכנית גיבוי לתרגום היא חלק מהמקצועיות שהקהל הבינלאומי שלכם ראוי לה. בתחום ה-IT ובניהול אירועים ארגוניים, תכנון מסוג זה נדון בדרך כלל במונחים של יתירות (redundancy), מעבר למערכת חלופית במקרה של כשל (failover) או המשכיות עסקית: להבטיח ששירות קריטי נשאר זמין כשרכיב אחד נכשל. אותו היגיון חל גם על תרגום.</p>
-                </div>
             </div>
         </div>
-    </section>
+    </article>
 </main>
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            ברצלונה - ברלין<br>
-
-                            <strong>דוא"ל :</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>ברצלונה – ברלין<br><strong>דוא״ל:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
-
-                <div class="col-lg-3 col-md-6 footer-links">
-                    <p class="fs-5">קישורים שימושיים</p>
-                    <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contact.html">צור קשר</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="./terms-and-conditions.html" rel="nofollow">תנאי שימוש - Nubart TRANSLATE</a></li>
-                    </ul>
-                </div>
-
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">קישורים שימושיים</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../he/contact.html">צור קשר</a></li>
+                    <li><a href="terms-and-conditions.html" rel="nofollow">תנאי שימוש - Nubart TRANSLATE</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">העדפות עוגיות</button></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; <strong>Nubart 2026</strong>. כל הזכויות שמורות</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="חזרה לראש העמוד" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            © כל הזכויות שמורות ל-<strong><span>Nubart 2026</span></strong>
-        </div>
-
-    </div>
-</footer><!-- End Footer -->
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=19" defer></script>
 
 <!-- Hubspot Analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he');
-    });
-</script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
 </html>

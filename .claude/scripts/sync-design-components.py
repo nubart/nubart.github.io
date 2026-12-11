@@ -64,7 +64,7 @@ def render(page, settings, text):
     for block in BLOCKS:
         _, a, b, _ = inside(text, block)
         template = (DESIGN / 'partials' / language / f'{block}.html.inc').read_text()
-        if settings['terms_path'] == 'unused':
+        if 'unused' in (settings['terms_path'], settings['terms_label']):
             template = ''.join(line for line in template.splitlines(True) if '{{terms_path}}' not in line)
         markup = re.sub(r'\{\{([a-z_]+)\}\}', lambda match: values[match[1]], template)
         if '{{' in markup or '}}' in markup:

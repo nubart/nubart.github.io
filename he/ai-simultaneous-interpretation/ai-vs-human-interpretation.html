@@ -74,11 +74,7 @@
             "wordCount": 1800,
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [
-                    ".lead",
-                    "h1",
-                    "h2"
-                ]
+                "cssSelector": [".nb-article__intro", "#nb-article-title", ".nb-article__body > h2"]
             }
         }
     </script>
@@ -246,242 +242,133 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#ffffff">
     <!-- ./Icons -->
 
-    <!-- Vendor CSS Files -->
-    <link href="../../assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="../../assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-    <link href="../../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-    <!-- Lazy-load JS -->
-    <script src="../../assets/vendor/lazysizes/lazysizes.min.js" async=""></script>
-
-    <!-- Template Main CSS File -->
-    <link href="../../assets/css/style.css" rel="stylesheet">
-    <link href="../../assets/css/custom.css" rel="stylesheet">
     <link href="../../assets/css/zoho-lightbox.css" rel="stylesheet">
-    <link href="../../assets/css/translate-calculator.css" rel="stylesheet">
-
+    <link href="../../assets/css/nubart.css?v=19" rel="stylesheet">
+    <link href="../../assets/css/nubart-chrome.css?v=34" rel="stylesheet">
+    <link href="../../assets/css/nubart-article.css?v=10" rel="stylesheet">
 </head>
 
-<body>
-
-<!-- ======= Header ======= -->
-<!-- First Navbar -->
+<body class="nb-theme nb-chrome nb-article-page" id="top">
+<a class="nb-skip nb-button" href="#main">דלגו לתוכן</a>
+<!-- nubart:header:start -->
 <header id="header" class="fixed-top header-inner-pages">
-    <div class="container d-flex align-items-center justify-content-between">
-        <a href="../" class="logo">
-            <img src="../../assets/img/brand/nubart-horizontal-white.svg" alt="Nubart's logo" class="img-fluid">
-        </a>
-        <nav id="navbar" class="navbar">
-            <ul>
-                <li class="dropdown">
-                    <a href="#"><span>מוצרים</span> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li>
-                            <a href="../audio-guides/">
-                                <i class="bi bi-headphones product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART GUIDE</span>
-                                    <span class="product-description">סיורים אודיו עצמאיים מבוססי QR (PWA)</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-
-                        <li>
-                            <a href="./">
-                                <i class="bi bi-translate product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART TRANSLATE</span>
-                                    <span class="product-description">תרגום סימולטני באמצעות בינה מלאכותית בזמן אמת לאירועים שלכם</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li>
-                            <a href="https://www.nubart.eu/sync/">
-                                <i class="bi bi-person-video3 product-icon"></i>
-                                <div class="product-text">
-                                    <span class="product-name">NUBART SYNC</span>
-                                    <span class="product-description">קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם.</span>
-                                </div>
-                            </a>
-                        </li>
-
-                    </ul>
+<div class="nb-site-header nb-site-header--inner">
+    <div class="nb-wrap nb-site-header__bar">
+        <a href="../../he/" class="nb-site-header__brand"><img src="../../assets/img/brand/nubart-horizontal-white.svg" width="408" height="72" alt="Nubart – דף הבית"></a>
+        <button type="button" class="nb-menu-toggle" aria-controls="nb-site-nav" aria-expanded="false" aria-label="תפריט ראשי" hidden>
+            <svg class="nb-icon" data-menu-icon aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#list"/></svg><svg class="nb-icon" data-close-icon hidden aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#x-lg"/></svg>
+        </button>
+        <nav id="nb-site-nav" class="nb-site-nav" aria-label="ניווט ראשי">
+            <ul class="nb-site-nav__links" role="list">
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary>מוצרים <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../he/audio-guides/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>סיורי אודיו עצמאיים מבוססי QR (PWA)</small></span></a></li>
+                            <li><a href="../../he/ai-simultaneous-interpretation/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>תרגום סימולטני באמצעות בינה מלאכותית בזמן אמת לאירועים שלכם</small></span></a></li>
+                            <li><a href="../../sync/"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם.</small></span></a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li><a class="nav-link scrollto" href="../blog/">בלוג</a></li>
-
-                <li><a class="nav-link scrollto" href="../contact.html">צור קשר</a></li>
-
-                <li class="d-flex d-none d-md-block">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; כניסה </a>
+                <li><a href="../../he/blog/">בלוג</a></li>
+                <li><a href="../../he/contact.html">צור קשר</a></li>
+                <li><a rel="nofollow noopener" target="_blank" href="https://www.nub.art/customer/login"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#person-circle"/></svg>כניסה</a></li>
+                <li>
+                    <details name="nb-site-navigation">
+                        <summary><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#globe"/></svg><span class="nb-visually-hidden">שפות</span><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
+                        <ul class="nb-site-nav__panel" role="list">
+                            <li><a href="../../">English</a></li>
+                            <li><a href="../../es/">Español</a></li>
+                            <li><a href="../../de/">Deutsch</a></li>
+                            <li><a href="../../fr/">Français</a></li>
+                            <li><a href="../../pt-br/">Português</a></li>
+                            <li><a href="../../nl/">Nederlands</a></li>
+                            <li><a href="../../it/">Italiano</a></li>
+                            <li><a href="../../pl/">Polski</a></li>
+                            <li><a href="../../bg/">български</a></li>
+                            <li><a href="../../ja/">日本語</a></li>
+                            <li><a href="../../he/">עִברִית</a></li>
+                        </ul>
+                    </details>
                 </li>
-
-                <li class="dropdown d-none d-md-block">
-                    <a href="#"><i style="font-size: 18px;" class="bi bi-globe"></i> <i class="bi bi-chevron-down"></i></a>
-                    <ul>
-                        <li><a href="../../">English</a></li>
-                        <li><a href="../../es/">Español</a></li>
-                        <li><a href="../../de/">Deutsch</a></li>
-                        <li><a href="../../fr/">Français</a></li>
-                        <li><a href="../../nl/">Nederlands</a></li>
-                        <li><a href="../../it/">Italiano</a></li>
-                        <li><a href="../../pl/">Polski</a></li>
-                        <li><a href="../../bg/">български</a></li>
-                        <li><a href="../../ja/">日本語</a></li>
-                    </ul>
-                </li>
-
-                <!-- Mobile-only secondary menu items -->
-                <li class="mobile-secondary-menu-divider d-md-none">
-                    <hr>
-                </li>
-                <li class="mobile-secondary-header d-md-none"><span>Nubart TRANSLATE</span></li>
-
-                <li class="d-md-none"><a href="./nubart-translate-instructions.html" target="_blank">
-                    הוראות</a>
-                </li>
-
-                <li class="d-md-none">
-                    <a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" onclick="ZohoLightbox.open(); return false;">בקש ערכת התנסות חינם</a>
-                </li>
-                <li class="d-flex d-md-none">
-                    <a class="nav-link scrollto" rel="nofollow" target="_blank"
-                       href="https://www.nub.art/customer/login">
-                        <i class="bi bi-person-circle"></i>&nbsp; כניסה </a>
-                </li>
+<!-- nubart:mobile-items:start -->
+                <li class="nb-site-nav__mobile nb-site-nav__product-label">Nubart TRANSLATE</li>
+                <li class="nb-site-nav__mobile"><a href="nubart-translate-instructions.html" target="_blank" rel="noopener">הוראות</a></li>
+                <li class="nb-site-nav__mobile"><a href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">בקש ערכת התנסות חינם</a></li>
+                <!-- nubart:mobile-items:end -->
             </ul>
-            <i class="bi bi-list mobile-nav-toggle"></i>
         </nav>
     </div>
-</header><!-- End Header -->
-
-<!-- Second Navbar - Desktop Only -->
-<header class="sticky-top d-none d-md-block" style="top: 60px; background: #c9301e">
-    <div class="container d-flex align-items-center justify-content-between"
-         style="padding-top: 5px; padding-bottom: 5px;">
-        <nav id="secondary-navbar" class="navbar" style="width: 100%;">
-            <div class="d-flex justify-content-between align-items-center" style="width: 100%;">
-                <div style="color: white;">
-                    <a href="./" style="font-size: 20px;">
-                        <i class="bi bi-translate product-icon" style="font-size: inherit;"></i>&nbsp;&nbsp;
-                        <b>Nubart TRANSLATE:</b>
-                    </a>
-                </div>
-
-                <ul id="secondary-menu-items" class="secondary-menu-list"
-                    style="margin-left: 10px; display: flex; align-items: center;">
-
-                    <li style="margin-right: 22px;"><a target="_blank"
-                                                       href="./nubart-translate-instructions.html">
-                        <i class="bi bi-box-arrow-down" style="font-size: 1.2em; color: white;"></i>&nbsp;&nbsp;הוראות</a>
-                    </li>
-                    <li style="margin-right: 22px;"><a href="./#faq">שאלות נפוצות</a></li>
-                    <li style="margin-right: 22px;"><a href="./#pricing">תמחור</a></li>
-                    <li style="margin-right: 22px;"><a href="./terms-and-conditions.html">תנאים</a></li>
-                    <li>
-                        <a class="getstarted scrollto"
-                           href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" onclick="ZohoLightbox.open(); return false;">להזמנת ערכת הדגמה ללא תשלום</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
+</div>
 </header>
-<div class="d-md-none" style="height: 60px;"></div>
-<section class="breadcrumbs d-none d-md-block">
-    <div class="container">
-        <ol>
-            <li><a href="../">דף הבית</a></li>
-            <li><a href="../blog/">בלוג</a></li>
-            <li>ציפיות מתרגום AI לעומת מתורגמן אנושי</li>
-        </ol>
-    </div>
-</section>
-
-<main id="main">
-
-    <section class="inner-page services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3">
-                    <div>
-                        <img src="../../assets/img/team/rosa.webp"
-                             class="img-thumbnail rounded-circle d-none d-lg-block" style="margin-left:30px;"
-                             width="45%" alt="Rosa Sala - Nubart">
-                    </div>
-                    <div>
-                        <h4 class="fs-5">Dr. Rosa Sala</h4>
-                        <p class="nubart-blog-author">CEO, Nubart</p>
-                    </div>
+<!-- nubart:header:end -->
+<main id="main" tabindex="-1">
+    <nav id="secondary-navbar" class="nb-product-nav nb-product-nav--translate" aria-label="Nubart TRANSLATE">
+        <div class="nb-wrap nb-product-nav__inner">
+            <a class="nb-product-nav__brand" href="./"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#translate"/></svg>Nubart TRANSLATE</a>
+            <div class="nb-product-nav__links">
+                <a class="nb-product-nav__extra" href="nubart-translate-instructions.html" target="_blank" rel="noopener">הוראות</a>
+                <a href="./#faq">שאלות נפוצות</a>
+                <a href="./#pricing">תמחור</a>
+                <a class="nb-product-nav__extra" href="terms-and-conditions.html">תנאים</a>
+                <a class="nb-button nb-button--outline" href="https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he" data-nb-zoho="Nubart TRANSLATE" aria-haspopup="dialog">להזמנת ערכת הדגמה ללא תשלום</a>
+            </div>
+        </div>
+    </nav>
+    <article class="nb-article" aria-labelledby="nb-article-title">
+        <header class="nb-inner-intro nb-section nb-section--tint" data-nb-back-top-threshold>
+            <div class="nb-wrap">
+                <nav class="nb-breadcrumb" aria-label="Breadcrumb">
+                    <a class="nb-link" href="../">דף הבית</a>
+                    <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <a class="nb-link" href="../blog/">בלוג</a>
+                    <svg class="nb-icon nb-breadcrumb__separator--context" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
+                    <span class="nb-breadcrumb__context nb-breadcrumb__context--inline" aria-current="page">ציפיות מתרגום AI לעומת מתורגמן אנושי</span>
+                </nav>
+                <h1 class="nb-title nb-title--display" id="nb-article-title">מה לצפות (ומה לא) מתרגום סימולטני מבוסס AI לעומת מתורגמן אנושי</h1>
+                <div class="nb-article__byline">
+                    <img src="../../assets/img/team/rosa.webp" width="325" height="325" alt="">
+                    <p><strong>Dr. Rosa Sala</strong><br>CEO, Nubart</p>
                 </div>
+            </div>
+        </header>
 
-                <div class="col-md-7 nubart-blog">
-
-                    <h1>מה לצפות (ומה לא) מתרגום סימולטני מבוסס AI לעומת מתורגמן אנושי</h1>
-                    <img src="../../assets/img/blog/expectations-ai-interpretation.webp" class="img-fluid"
-                         alt="מתורגמנית בתא תרגום סימולטני במהלך כנס, עם אוזניות ומיקרופון."><br><br>
-                    <p class="lead">
-                        סוף הסלחנות: למה אנחנו דורשים מ-AI שלמות שמעולם לא דרשנו מבני אדם. מנקודת המבט של מתורגמנית מקצועית שעבדה עשרות שנים בתאי תרגום סימולטני, וכיום מובילה פיתוח של מערכות תרגום מבוססות AI (כולל <a href="./">Nubart TRANSLATE</a> לאירועים).</p>
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
-
-                    <p class="fs-3">תוכן המאמר</p>
-                    <ul class="list-unstyled">
-                        <li class="fs-5">
-                            <i class="bi bi-1-circle"></i>
-                            <a href="#interpreter-perspective">נקודת המבט של מתורגמנית אנושית</a>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-2-circle"></i>
-                            <a href="#failures-human-vs-ai">הטעויות של תרגום אנושי לעומת תרגום AI</a>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-3-circle"></i>
-                            <a href="#incongruent-expectations">הציפיות הסותרות שיוצר תרגום סימולטני מבוסס AI</a>
-                            <ul class="me-4">
-                                <li class="fs-6"><a href="#first-fallacy">הכשל הראשון: דיוק מתמטי</a></li>
-                                <li class="fs-6"><a href="#second-fallacy">הכשל השני: תוכנה אינה תלויה בתנאים</a></li>
-                                <li class="fs-6"><a href="#third-fallacy">הכשל השלישי: המכונה המעצבנת והמושלמת</a></li>
-                                <li class="fs-6"><a href="#fourth-fallacy">הכשל הרביעי: תרגום סימולטני זהה לתרגום מכונה</a></li>
-                            </ul>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-4-circle"></i>
-                            <a href="#long-glossaries">למה מילוני מונחים ארוכים מדי פוגעים בתרגום</a>
-                        </li>
-                        <li class="fs-5">
-                            <i class="bi bi-5-circle"></i>
-                            <a href="#educational-challenge">האתגר האמיתי אינו טכנולוגי. הוא חינוכי.</a>
-                        </li>
+        <div class="nb-wrap nb-article__layout">
+            <div class="nb-article__opening">
+                <figure class="nb-article__figure nb-article__cover">
+                    <img src="../../assets/img/blog/expectations-ai-interpretation.webp" width="1000" height="500" alt="מתורגמנית בתא תרגום סימולטני במהלך כנס, עם אוזניות ומיקרופון." fetchpriority="high">
+                </figure>
+                <p class="nb-lede nb-article__intro">סוף הסלחנות: למה אנחנו דורשים מ-AI שלמות שמעולם לא דרשנו מבני אדם. מנקודת המבט של מתורגמנית מקצועית שעבדה עשרות שנים בתאי תרגום סימולטני, וכיום מובילה פיתוח של מערכות תרגום מבוססות AI (כולל <a class="nb-link" href="./">Nubart TRANSLATE</a> לאירועים).</p>
+            </div>
+            <div class="nb-article__rail">
+                <nav class="nb-card nb-article__toc" aria-labelledby="nb-article-toc">
+                    <h2 class="nb-card__title" id="nb-article-toc">תוכן המאמר</h2>
+                    <ul role="list">
+                        <li><a class="nb-link" href="#interpreter-perspective">נקודת המבט של מתורגמנית אנושית</a></li>
+                        <li><a class="nb-link" href="#failures-human-vs-ai">הטעויות של תרגום אנושי לעומת תרגום AI</a></li>
+                        <li><a class="nb-link" href="#incongruent-expectations">הציפיות הסותרות שיוצר תרגום סימולטני מבוסס AI</a>
+                            <ul role="list">
+                                <li><a class="nb-link" href="#first-fallacy">הכשל הראשון: דיוק מתמטי</a></li>
+                                <li><a class="nb-link" href="#second-fallacy">הכשל השני: תוכנה אינה תלויה בתנאים</a></li>
+                                <li><a class="nb-link" href="#third-fallacy">הכשל השלישי: המכונה המעצבנת והמושלמת</a></li>
+                                <li><a class="nb-link" href="#fourth-fallacy">הכשל הרביעי: תרגום סימולטני זהה לתרגום מכונה</a></li>
+                            </ul></li>
+                        <li><a class="nb-link" href="#long-glossaries">למה מילוני מונחים ארוכים מדי פוגעים בתרגום</a></li>
+                        <li><a class="nb-link" href="#educational-challenge">האתגר האמיתי אינו טכנולוגי. הוא חינוכי.</a></li>
                     </ul>
+                </nav>
+            </div>
+            <div class="nb-article__body">
+                <h2 id="interpreter-perspective">נקודת המבט של מתורגמנית אנושית</h2>
 
-                    <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
+                    <p>מסיבות משפחתיות אני דו-לשונית בגרמנית ובספרדית. לפני שהקמתי את Nubart עסקתי בדברים אחרים, ואחד המוצלחים שבהם, ולמה להכחיש, גם הרווחיים שבהם, היה מתורגמנות. התחלתי בגיל 16 כשעבדתי כמזכירה בחברת נדל"ן: הייתי צריכה ללוות את הבוס הספרדי שלי ולתמוך בו מבחינה לשונית כשהראה דירות על החוף ללקוחות גרמנים. מהר מאוד הבנתי שאוכל לסיים את היום וללכת לאכול צהריים הרבה יותר מוקדם אם במקום לתרגם כל משפט בזה אחר זה, אתרגם בו-זמנית, בלחישה לאוזן של הבוס או של הלקוח. לקח לי שנים לגלות שלטכניקה הזו, שחשבתי שהמצאתי, קוראים "<a class="nb-link" href="https://linkterpreting.uvigo.es/chuchotage/?lang=en" rel="nofollow">chuchotage</a>" (תרגום בלחישה).</p>
 
+                    <p>זמן קצר לאחר מכן הפכתי את העיסוק הצדדי הזה למקצוע. עבדתי בפגישות עסקיות ובקונגרסים בינלאומיים, והצעתי את שירותיי בכל צורת מתורגמנות שאפשר להעלות על הדעת: סימולטני בתא, עוקב, <a class="nb-link" href="https://linkterpreting.uvigo.es/rele/?lang=en" rel="nofollow">תרגום ממסר (relay)</a> עבור מתורגמנים אחרים...</p>
 
-                    <h2 id="interpreter-perspective">נקודת המבט של מתורגמנית אנושית</h2>
-
-                    <p>מסיבות משפחתיות אני דו-לשונית בגרמנית ובספרדית. לפני שהקמתי את Nubart עסקתי בדברים אחרים, ואחד המוצלחים שבהם, ולמה להכחיש, גם הרווחיים שבהם, היה מתורגמנות. התחלתי בגיל 16 כשעבדתי כמזכירה בחברת נדל"ן: הייתי צריכה ללוות את הבוס הספרדי שלי ולתמוך בו מבחינה לשונית כשהראה דירות על החוף ללקוחות גרמנים. מהר מאוד הבנתי שאוכל לסיים את היום וללכת לאכול צהריים הרבה יותר מוקדם אם במקום לתרגם כל משפט בזה אחר זה, אתרגם בו-זמנית, בלחישה לאוזן של הבוס או של הלקוח. לקח לי שנים לגלות שלטכניקה הזו, שחשבתי שהמצאתי, קוראים "<a href="https://linkterpreting.uvigo.es/chuchotage/?lang=en" rel="nofollow">chuchotage</a>" (תרגום בלחישה).</p>
-
-                    <p>זמן קצר לאחר מכן הפכתי את העיסוק הצדדי הזה למקצוע. עבדתי בפגישות עסקיות ובקונגרסים בינלאומיים, והצעתי את שירותיי בכל צורת מתורגמנות שאפשר להעלות על הדעת: סימולטני בתא, עוקב, <a href="https://linkterpreting.uvigo.es/rele/?lang=en" rel="nofollow">תרגום ממסר (relay)</a> עבור מתורגמנים אחרים...</p>
-
-                    <figure class="figure">
-                        <img src="../../assets/img/blog/cabin-interpreter.webp"
-                             class="figure-img img-fluid rounded"
-                             alt="מתורגמנית בתא תרגום סימולטני"/>
-                        <figcaption class="figure-caption text-center">הכותבת ממתינה לתחילת ההרצאה בתא תרגום אטום לרעש
-                        </figcaption>
-                    </figure>
+                    <figure class="nb-article__figure">
+                    <img src="../../assets/img/blog/cabin-interpreter.webp" width="768" height="512" alt="מתורגמנית בתא תרגום סימולטני" loading="lazy" decoding="async">
+                    <figcaption>הכותבת ממתינה לתחילת ההרצאה בתא תרגום אטום לרעש</figcaption>
+                </figure>
 
                     <p>לעיתים קרובות קיבלתי מהלקוח מסמכי רקע כדי להתכונן: מילוני מונחים, או לעיתים רחוקות אפילו את הטקסט המלא של הדובר. תמיד עשיתי כמיטב יכולתי. אבל גם עם הכנה יסודית ימים לפני האירוע, מתורגמן לעולם אינו יכול להגיע לתרגום מושלם.</p>
 
@@ -490,9 +377,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <p>הפער הקטן שהפריד ביני לבין עמיתיי הטובים ביותר לבין השלמות לא הפריע לאף אחד. הלקוחות שלי התפעלו מהיכולת האנושית לקפוץ במהירות מסחררת בין שפות, ותמיד היו מרוצים מהתוצאה. הם תגמלו את ימי העבודה שלי לא רק ב-500 אירו ליום בלי למצמץ, אלא גם במחמאות חמות. זו הייתה עבודה מתישה, אבל מספקת מאוד.</p>
                 <h2 id="failures-human-vs-ai">הטעויות של תרגום אנושי לעומת תרגום AI</h2>
 
-                <p>היום אני עובדת במשרה מלאה כמנכ"לית ואחת ממייסדי Nubart. בקיץ 2025 השקנו את <a href="./">Nubart TRANSLATE, מערכת לתרגום סימולטני מבוסס AI (בקול ובטקסט)</a>. למעשה, מבחינה טכנולוגית זה מוצר שמקביל למה שהייתה העבודה שלי כמתורגמנית במשך עשרות שנים. הניסיון שלי תרם רבות לפיתוח המוצר הזה. ובכל זאת, המצב השתנה מן הקצה אל הקצה.</p>
+                <p>היום אני עובדת במשרה מלאה כמנכ"לית ואחת ממייסדי Nubart. בקיץ 2025 השקנו את <a class="nb-link" href="./">Nubart TRANSLATE, מערכת לתרגום סימולטני מבוסס AI (בקול ובטקסט)</a>. למעשה, מבחינה טכנולוגית זה מוצר שמקביל למה שהייתה העבודה שלי כמתורגמנית במשך עשרות שנים. הניסיון שלי תרם רבות לפיתוח המוצר הזה. ובכל זאת, המצב השתנה מן הקצה אל הקצה.</p>
 
-                <p>אני לא מרגישה שבתרגום מבוסס AI כמו <a href="./">Nubart TRANSLATE</a> יש יותר או פחות טעויות מאשר אצל מתורגמן אנושי טוב. פשוט, הטעויות של ה-AI הן מסוג אחר.</p>
+                <p>אני לא מרגישה שבתרגום מבוסס AI כמו <a class="nb-link" href="./">Nubart TRANSLATE</a> יש יותר או פחות טעויות מאשר אצל מתורגמן אנושי טוב. פשוט, הטעויות של ה-AI הן מסוג אחר.</p>
 
                 <p>למודלים של שפה מבוססי AI, למשל, יש זיכרון על-אנושי, ולעיתים קרובות הם מתרגמים מונחים טכניים טוב יותר ממתורגמן בשר ודם. הם יעילים מאוד כשדובר מקריא רשימה של מספרים (סיוט קלאסי של מתורגמן אנושי).</p>
 
@@ -529,17 +416,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <p>תרגום מכונה מסורתי עובד עם טקסטים שלמים. המערכת יודעת מהו סוף כל משפט לפני שהיא מתרגמת אותו, ויכולה לייעל את התוצאה בעזרת המידע הזה. תרגום סימולטני, בין אם אנושי ובין אם מבוסס AI, עובד באופן שונה מהיסוד: הוא מתרחש בשידור חי, בלי לדעת איך המשפט יימשך, ומחייב החלטות לשוניות בזמן אמת, על בסיס ציפייה והסתברות.</p>
 
-                <p>יש קושי נוסף שלעיתים קרובות מתעלמים ממנו: לפני התרגום, ה-AI צריך להבין את הדובר. המרה של שפה מדוברת לטקסט אמין בזמן אמת, עם מבטאים, רעשי רקע ומיקרופונים לא מושלמים, היא אתגר טכני עצום, שלעיתים מורכב כמו התרגום עצמו. במאמר נפרד אני מסבירה <a href="../../ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html" hreflang="en">למה ה-AI עדיין יכול לשמוע שם לא נכון גם אחרי הכנה, ומה עוזר</a> (באנגלית).</p>
+                <p>יש קושי נוסף שלעיתים קרובות מתעלמים ממנו: לפני התרגום, ה-AI צריך להבין את הדובר. המרה של שפה מדוברת לטקסט אמין בזמן אמת, עם מבטאים, רעשי רקע ומיקרופונים לא מושלמים, היא אתגר טכני עצום, שלעיתים מורכב כמו התרגום עצמו. במאמר נפרד אני מסבירה <a class="nb-link" href="../../ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html" hreflang="en">למה ה-AI עדיין יכול לשמוע שם לא נכון גם אחרי הכנה, ומה עוזר</a> (באנגלית).</p>
 
                 <p>להשוות תרגום סימולטני לתרגום טקסט מושהה זה כמו להשוות שידור חי לסרטון שנערך באולפן: שניהם יכולים להיות מצוינים, אבל הם פועלים לפי כללים שונים לחלוטין.</p>
                 <h2 id="long-glossaries">למה מילוני מונחים ארוכים מדי פוגעים בתרגום</h2>
                 <p>אבל אם כך, אי אפשר לשכלל את התוצאה של ה-AI בעזרת מילון מונחים?</p>
 
-                <p>רשימה קצרה של מונחי מפתח יכולה לעזור ל-AI להשתמש במינוח המועדף על הלקוח, בדיוק כפי שהיא עוזרת למתורגמן אנושי. ב-Nubart אנחנו לא מבקשים ממארגנים מילוני מונחים: הצוות שלנו מכין את ה-AI מתוך המסמכים שהם היו נותנים למתורגמן אנושי, ורשימה קצרה נחוצה רק למונחים שחייבים להיות מתורגמים תמיד בדרך אחת. גם כך, שם מתוך המסמכים האלה עדיין יכול לצאת שגוי, ואני מסבירה <a href="../../ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html" hreflang="en">למה תרגום מבוסס AI עדיין טועה בשמות אחרי הכנה</a> במאמר נפרד (באנגלית). רשימות המונחים האלה נולדות מעניין אמיתי בשיפור האיכות, אבל לפעמים גם מרצון של המארגן לשלוט, ומהפנטזיה שאירועים צפויים לחלוטין.</p>
+                <p>רשימה קצרה של מונחי מפתח יכולה לעזור ל-AI להשתמש במינוח המועדף על הלקוח, בדיוק כפי שהיא עוזרת למתורגמן אנושי. ב-Nubart אנחנו לא מבקשים ממארגנים מילוני מונחים: הצוות שלנו מכין את ה-AI מתוך המסמכים שהם היו נותנים למתורגמן אנושי, ורשימה קצרה נחוצה רק למונחים שחייבים להיות מתורגמים תמיד בדרך אחת. גם כך, שם מתוך המסמכים האלה עדיין יכול לצאת שגוי, ואני מסבירה <a class="nb-link" href="../../ai-simultaneous-interpretation/why-ai-interpretation-gets-names-wrong.html" hreflang="en">למה תרגום מבוסס AI עדיין טועה בשמות אחרי הכנה</a> במאמר נפרד (באנגלית). רשימות המונחים האלה נולדות מעניין אמיתי בשיפור האיכות, אבל לפעמים גם מרצון של המארגן לשלוט, ומהפנטזיה שאירועים צפויים לחלוטין.</p>
 
                 <p>כמתורגמנית, ביליתי ימים בשינון אוצרות מילים שלמים שהלקוח שלח, ובסוף כמעט לא השתמשתי בהם. כשמילוני המונחים היו ארוכים מאוד (200 מונחים ספציפיים על יישום רובוטי של צבע יסוד, למשל), כל זה הרגיש כמו רעש קוגניטיבי והעלה משמעותית את רמת הלחץ שלי, כך שהעבודה הרגישה מאולצת ונוקשה במקום זורמת. רשימה קצרה של מונחים בעלי השפעה גבוהה, יחד עם טקסט הסבר שהיה עוזר לי להבין את ההקשר הטכנולוגי, הייתה מובילה לתרגום טוב בהרבה. אף מתורגמן מקצועי לא משתמש ביותר ממספר מוגבל של מונחים פעילים בכל רגע נתון. מעבר לכך, ההכנה הופכת למזיקה.</p>
 
-                <p>מערכות תרגום נוירוניות עובדות על ידי חישוב הסתברויות בין מילים: איזו מילה מופיעה בדרך כלל ליד איזו מילה אחרת. בכל פעם שמילון מונחים כופה תרגום של מונח מסוים, הוא משנה לא רק את המונח הזה, אלא גם את הסתברויות התרגום של כל שאר המילים במשפט. לכך נותנת תוקף OneWord, חברה גרמנית שמתמחה באופטימיזציה של תרגום מכונה, שמצאה ש<a href="https://www.oneword.de/en/glossary-for-ai-translation/" rel="nofollow">״מילון מונחים עמוס מדי עלול אפילו להוביל ליותר טעויות״</a>, בגלל אפקט השרשרת הזה על ההסתברויות של המערכת הנוירונית.</p>
+                <p>מערכות תרגום נוירוניות עובדות על ידי חישוב הסתברויות בין מילים: איזו מילה מופיעה בדרך כלל ליד איזו מילה אחרת. בכל פעם שמילון מונחים כופה תרגום של מונח מסוים, הוא משנה לא רק את המונח הזה, אלא גם את הסתברויות התרגום של כל שאר המילים במשפט. לכך נותנת תוקף OneWord, חברה גרמנית שמתמחה באופטימיזציה של תרגום מכונה, שמצאה ש<a class="nb-link" href="https://www.oneword.de/en/glossary-for-ai-translation/" rel="nofollow">״מילון מונחים עמוס מדי עלול אפילו להוביל ליותר טעויות״</a>, בגלל אפקט השרשרת הזה על ההסתברויות של המערכת הנוירונית.</p>
 
                 <p>שפה לא עובדת כמו משוואה מתמטית שתמיד מצייתת לאותם כללים. לקוח עשוי לרצות שנתרגם את "market-driven sustainability strategy" ל"אסטרטגיית קיימות מונעת שוק". אבל מה שהדובר אומר בפועל הוא "the tactic we use at our company to be sustainable is always based on the impulses that the market has provided us". אותו רעיון, בניסוח אחר.</p>
 
@@ -553,7 +440,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <p>פער הציפיות הזה לא ייפתר בזכות AI מתקדם יותר. הוא ייפתר בזכות הבנה טובה יותר של מהו באמת תרגום סימולטני, אנושי או מלאכותי: תרגיל מורכב במיוחד של תרגום בזמן אמת, שעובד עם חומר נזיל מאוד כמו שפה ופועל בגבולות של מצוינות מקצועית, לא של שלמות.</p>
 
-                <p>תרגום סימולטני מבוסס AI כמו <a href="./">Nubart TRANSLATE</a> יכול להגיע לרמת איכות שדומה לזו של מתורגמנים אנושיים טובים, עם היתרונות של ה-AI: עלות נגישה, זמינות בהתראה קצרה והתרחבות קלה לאולמות ולשפות רבים.</p>
+                <p>תרגום סימולטני מבוסס AI כמו <a class="nb-link" href="./">Nubart TRANSLATE</a> יכול להגיע לרמת איכות שדומה לזו של מתורגמנים אנושיים טובים, עם היתרונות של ה-AI: עלות נגישה, זמינות בהתראה קצרה והתרחבות קלה לאולמות ולשפות רבים.</p>
 
                 <p>האם הוא מושלם? לא. האם הוא מקצועי, יעיל ומהפכני? בהחלט. האם הוא בר-שיפור? ללא ספק. וב-Nubart אנחנו עובדים על כך ללא לאות.</p>
 
@@ -563,85 +450,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                 <p>אם אתם שוקלים להציע תרגום סימולטני מבוסס AI באירוע הבא שלכם, נשמח לעזור לכם לתכנן אותו עם ציפיות מציאותיות והשפעה מרבית על הקהל שלכם.</p>
 
-                <hr class="hr hr-blurry" style="color:#6ec7ba;"/>
+                <hr>
 
                 <p>
-                    אנחנו מקווים שמצאתם את המאמר הזה מועיל. <a href="https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q" rel="nofollow">הירשמו לניוזלטר שלנו</a> כדי להישאר מעודכנים בפרסומים האחרונים שלנו.
+                    אנחנו מקווים שמצאתם את המאמר הזה מועיל. <a class="nb-link" href="https://share.hsforms.com/1IO1Es54OSVOrAJQh7gwFTw1g33q" rel="nofollow">הירשמו לניוזלטר שלנו</a> כדי להישאר מעודכנים בפרסומים האחרונים שלנו.
                 </p>
-                </div>
             </div>
         </div>
-    </section>
+    </article>
 </main>
-
-<!-- ======= Footer ======= -->
-<footer id="footer">
-    <div class="footer-top">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-md-12">
-                    <div class="footer-info">
-                        <p class="fs-3">Nubart</p>
-                        <p>
-                            ברצלונה - ברלין<br>
-
-                            <strong>דוא"ל :</strong> info@nubart.eu<br>
-                        </p>
-                        <div class="social-links mt-3">
-                            <a href="https://www.linkedin.com/company/nubart-eu/" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
-                            <a href="https://twitter.com/nubartEN" class="twitter" target="_blank"><i class="bi bi-twitter"></i></a>
-                            <a href="https://www.facebook.com/Nubart/" class="facebook" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/nubart.eu/" class="instagram" target="_blank"><i class="bi bi-instagram"></i></a>
-
-                        </div>
-                    </div>
+<!-- nubart:footer:start -->
+<footer id="footer" class="nb-footer nb-section--dark">
+    <div class="nb-wrap">
+        <div class="nb-footer__layout">
+            <div class="nb-footer__identity">
+                <p class="nb-footer__brand">Nubart</p>
+                <p>ברצלונה – ברלין<br><strong>דוא״ל:</strong> info@nubart.eu</p>
+                <div class="nb-footer__social">
+                    <a href="https://www.linkedin.com/company/nubart-eu/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#linkedin"/></svg></a>
+                    <a href="https://twitter.com/nubartEN" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#twitter"/></svg></a>
+                    <a href="https://www.facebook.com/Nubart/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#facebook"/></svg></a>
+                    <a href="https://www.instagram.com/nubart.eu/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#instagram"/></svg></a>
                 </div>
-
-                <div class="col-lg-3 col-md-6 footer-links">
-                    <p class="fs-5">קישורים שימושיים</p>
-                    <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="../contact.html">צור קשר</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="./terms-and-conditions.html" rel="nofollow">תנאי שימוש - Nubart TRANSLATE</a></li>
-                    </ul>
-                </div>
-
             </div>
+            <nav aria-labelledby="nb-footer-links-title">
+                <h2 class="nb-footer__title" id="nb-footer-links-title">קישורים שימושיים</h2>
+                <ul class="nb-footer__links" role="list">
+                    <li><a href="../../he/contact.html">צור קשר</a></li>
+                    <li><a href="terms-and-conditions.html" rel="nofollow">תנאי שימוש - Nubart TRANSLATE</a></li>
+                    <li><button class="nb-cookie" type="button" data-cc="show-preferencesModal">העדפות עוגיות</button></li>
+                </ul>
+            </nav>
         </div>
+        <p class="nb-footer__copyright">&copy; <strong>Nubart 2026</strong>. כל הזכויות שמורות</p>
     </div>
+    <a href="#top" class="nb-back-top" aria-label="חזרה לראש העמוד" hidden><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#arrow-up-short"/></svg></a>
+</footer>
+<!-- nubart:footer:end -->
 
-    <div class="container">
-        <div class="copyright">
-            © כל הזכויות שמורות ל-<strong><span>Nubart 2026</span></strong>
-        </div>
-
-    </div>
-</footer><!-- End Footer -->
-<div id="preloader"></div>
-<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-<!-- Critical JS Files -->
-<script src="../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-<script src="../../assets/vendor/swiper/swiper-bundle.min.js" defer></script>
-<script src="../../assets/vendor/glightbox/js/glightbox.min.js" defer></script>
-
-<!-- Non-Critical JS Files -->
-<script src="../../assets/vendor/aos/aos.js" defer></script>
-<script src="../../assets/vendor/isotope-layout/isotope.pkgd.min.js" defer></script>
-<script src="../../assets/js/main-min.js" defer></script>
+<script src="../../assets/js/zoho-lightbox.js?v=2" defer></script>
+<script src="../../assets/js/nubart-chrome.js?v=19" defer></script>
 
 <!-- Hubspot Analytics -->
 <script type="text/plain" data-category="analytics" id="hs-script-loader" async
         src="//js.hs-scripts.com/2430134.js"></script>
-
-<!-- Zoho Forms Lightbox -->
-<script src="../../assets/js/zoho-lightbox.js" defer></script>
-<script>
-    window.addEventListener('DOMContentLoaded', function () {
-        ZohoLightbox.init('https://forms.zohopublic.eu/rosasala/form/NubartTRANSLATERequestaTrial/formperma/7ghj0xlQ-TcTGpfqs2Vd1V3i96nQQNddJh5xIrumeJ4?zf_lang=he');
-    });
-</script>
-
-<script type="module" src="/js/cookieconsent-config.js"></script>
 </body>
 </html>
