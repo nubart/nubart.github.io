@@ -1,0 +1,28 @@
+/* Quote and sample request pages: native request form and embedded Zoho form. */
+.nb-quote-form { max-inline-size: 46rem; margin-inline: auto; }
+.nb-quote-form__fields { display: grid; gap: var(--nb-space-4); }
+.nb-quote-form__field { display: grid; gap: var(--nb-space-1); }
+.nb-quote-form__field label { font-weight: 600; color: var(--nb-ink); }
+.nb-quote-form__field input[type="text"] {
+    inline-size: 100%;
+    min-block-size: var(--nb-hit);
+    padding: .6em .85em;
+    border: 1px solid var(--nb-muted);
+    border-radius: var(--nb-radius-small);
+    background: var(--nb-surface);
+    color: var(--nb-ink);
+    font: inherit;
+    transition: border-color var(--nb-feedback), background-color var(--nb-feedback);
+}
+.nb-quote-form__field input[type="text"]::placeholder { color: var(--nb-muted); opacity: 1; }
+@media (hover: hover) {
+    .nb-quote-form__field input[type="text"]:hover { border-color: var(--nb-action); }
+}
+.nb-quote-form__submit { margin-block-start: var(--nb-space-5); }
+.nb-quote-form--embed { max-inline-size: none; }
+.nb-quote-form--embed iframe {
+    inline-size: 100%;
+    block-size: 700px;
+    border: 0;
+    overflow-y: scroll;
+}
