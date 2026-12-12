@@ -35,7 +35,7 @@
       "name": "Wie erkennt ein KI-Audioguide für Museen ein Objekt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bei Nubart GUIDE AI richtet der Besucher die Smartphone-Kamera auf das Objekt oder sein Schild. Nubart GUIDE AI vergleicht das Bild zunächst mit Objekten, die sich wahrscheinlich in der Nähe befinden, kann Beschriftungen und Inventarnummern lesen, nutzt dezente Marker für sehr kleine Objekte wie Münzen und bittet den Besucher um eine Auswahl, wenn es sich nicht sicher ist. Besucher müssen niemals ihren Standort teilen."
+        "text": "Bei Nubart GUIDE AI richtet der Besucher die Smartphone-Kamera auf das Objekt oder sein Schild. Die Erkennung läuft im Browser auf dem Smartphone, das Kamerabild wird nie hochgeladen. Nubart GUIDE AI vergleicht das Bild zunächst mit Objekten, die sich wahrscheinlich in der Nähe befinden, kann Beschriftungen und Inventarnummern lesen, nutzt dezente Marker für sehr kleine Objekte wie Münzen und bittet den Besucher um eine Auswahl, wenn es sich nicht sicher ist. Besucher müssen niemals ihren Standort teilen."
       }
     },
     {
@@ -84,6 +84,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nubart GUIDE AI ist kein Chatbot. Besucher tippen keine Fragen ein. Sie richten die Kamera auf ein Objekt und hören eine kurze Erzählung, die auf den vom Museum freigegebenen Quellen beruht. Jede Erzählung wird einmal geschrieben und gespeichert, sodass Kuratorinnen und Kuratoren genau das lesen und ändern können, was die Besucher hören."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lädt ein KI-Audioguide Kamerabilder von Besuchern in die Cloud hoch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Nubart GUIDE AI lädt ein kompaktes Erkennungsmodell auf das Smartphone des Besuchers und erkennt Exponate direkt im Browser. Das Kamerabild wird nie hochgeladen, daher verlassen keine Fotos von Exponaten oder anderen Besuchern das Gerät. Besucher brauchen kein Benutzerkonto und müssen ihren Standort nie freigeben. Alle übrigen Daten verarbeitet Nubart GUIDE AI auf Servern in der EU, im Einklang mit der DSGVO."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum sollten Besucher den KI-Audioguide des Museums nutzen statt ChatGPT oder Google Lens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eine allgemeine KI-App antwortet mit Informationen aus dem Internet, oft allgemein und manchmal falsch. Nubart GUIDE AI erzählt die Geschichte, die das Kuratorenteam entwickelt hat, ausschließlich auf Basis der freigegebenen Quellen des Museums, und sagt offen, wenn ein Detail dort nicht steht. Besucher behalten außerdem jedes entdeckte Exponat in ihrer persönlichen Sammlung, verknüpft mit ihrer Nubart-Karte. Und anders als eine allgemeine KI-App kann Nubart GUIDE AI dem Museum über die Nubart-Karten Einnahmen bringen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funktioniert ein KI-Audioguide für Museen ohne Internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Teilweise. Nubart GUIDE AI erkennt Exponate auf dem Smartphone des Besuchers. Um die Erzählung zu laden, braucht der Guide jedoch Mobilfunk oder WLAN in den Ausstellungsräumen. Die klassischen Tracks eines bestehenden Nubart GUIDE funktionieren auch offline."
       }
     }
   ]
@@ -159,7 +183,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ki.html" hreflang="de" />
     <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ki.html" hreflang="de-ch" />
     <link rel="alternate" href="https://www.nubart.eu/es/audioguias/nubart-guide-con-inteligencia-artificial.html" hreflang="es" />
-    <link rel="alternate" href="https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html" hreflang="fr" />
+    <link rel="alternate" href="https://www.nubart.eu/fr/audioguide/nubart-guide-avec-ia.html" hreflang="fr" />
 
     <!-- OpenGraph for LinkedIn -->
     <meta property="og:title" content="Nubart GUIDE AI: ein Audioguide für jedes Exponat" />
@@ -358,7 +382,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../../assets/img/icons/nubart-icons.svg#phone"/></svg></span>
                     <h2 class="nb-card__title">Keine App, kein Benutzerkonto</h2>
-                    <p>Der Guide wird mit einer Nubart-Karte direkt im Browser geöffnet. Besucher müssen ihren Standort nie freigeben.</p>
+                    <p>Der Guide wird mit einer Nubart-Karte direkt im Browser geöffnet. Besucher müssen ihren Standort nie freigeben, und Kamerabilder verlassen das Smartphone nicht.</p>
                 </article>
             </div>
         </div>
@@ -420,6 +444,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="gai-col-side">
                     <h3 class="nb-card__title">Wie der Guide ein Exponat erkennt</h3>
                     <ul class="gai-checks">
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Die Erkennung läuft im Browser des Besuchers. Der Guide lädt ein kompaktes Erkennungsmodell auf das Smartphone, daher wird das Kamerabild nie hochgeladen, und keine Fotos von Exponaten oder anderen Besuchern verlassen das Gerät.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Bei der Einrichtung wird jedes Exponat vor Ort aus den Höhen erfasst, aus denen Besucher es sehen, auch aus der Perspektive von Rollstuhlfahrern und Kindern.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Das Kamerabild wird mit den Exponaten abgeglichen, die sich wahrscheinlich in der Nähe des Besuchers befinden, zum Beispiel im Raum, in dem zuletzt ein Objekt gescannt wurde.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Der Guide kann die Beschriftung oder Inventarnummer eines Objekts erkennen.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Sehr kleine Objekte, etwa Münzen, können mit einer unauffälligen Markierung versehen werden, die ihre Erkennung erleichtert.</span></li>
@@ -614,7 +640,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Eine Ansprechperson aus Ihrem Kuratorenteam oder Ihrer Vermittlungsabteilung, die Fragen zu den Quellen und zur Ausspracheliste beantworten kann</span></li>
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Eine gute Mobilfunk- oder WLAN-Abdeckung in den Ausstellungsräumen</span></li>
                 </ul>
-                <p class="gai-box-note">Objekterkennung und Erstellung der Erzählungen erfolgen online. Die KI-Ebene funktioniert daher nicht offline. Die klassischen Tracks eines bestehenden Nubart GUIDE können jedoch weiterhin offline genutzt werden.</p>
+                <p class="gai-box-note">Die Objekterkennung läuft auf dem Smartphone. Um die Erzählung zu laden, braucht der Guide Mobilfunk oder WLAN. Die klassischen Tracks eines bestehenden Nubart GUIDE können weiterhin offline genutzt werden.</p>
             </div>
         </div>
     </section>
@@ -705,6 +731,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div id="gaiFaq2" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead2" data-bs-parent="#gaiFaq">
                         <div class="accordion-body">
                             <p>Nein. Besucher geben keine Fragen ein. Sie richten die Kamera auf ein Exponat und hören eine kurze Erzählung, die auf Ihren Quellen basiert. Jede Erzählung wird einmalig erstellt und gespeichert. So kann Ihr Kuratorenteam genau nachlesen und ändern, was die Besucher hören.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq3" aria-expanded="false" aria-controls="gaiFaq3">
+                            <span class="nb-accordion__label">Lädt ein KI-Audioguide Kamerabilder von Besuchern in die Cloud hoch?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq3" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead3" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Nein. Nubart GUIDE AI lädt ein kompaktes Erkennungsmodell auf das Smartphone des Besuchers und erkennt Exponate direkt im Browser. Das Kamerabild wird nie hochgeladen, daher verlassen keine Fotos von Exponaten oder anderen Besuchern das Gerät. Besucher brauchen kein Benutzerkonto und müssen ihren Standort nie freigeben. Alle übrigen Daten verarbeitet Nubart GUIDE AI auf Servern in der EU, im Einklang mit der DSGVO.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq4" aria-expanded="false" aria-controls="gaiFaq4">
+                            <span class="nb-accordion__label">Warum sollten Besucher den KI-Audioguide des Museums nutzen statt ChatGPT oder Google Lens?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq4" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead4" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Eine allgemeine KI-App antwortet mit Informationen aus dem Internet, oft allgemein und manchmal falsch. Nubart GUIDE AI erzählt die Geschichte, die das Kuratorenteam entwickelt hat, ausschließlich auf Basis der freigegebenen Quellen des Museums, und sagt offen, wenn ein Detail dort nicht steht. Besucher behalten außerdem jedes entdeckte Exponat in ihrer persönlichen Sammlung, verknüpft mit ihrer Nubart-Karte. Und anders als eine allgemeine KI-App kann Nubart GUIDE AI dem Museum über die Nubart-Karten Einnahmen bringen.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq5" aria-expanded="false" aria-controls="gaiFaq5">
+                            <span class="nb-accordion__label">Funktioniert ein KI-Audioguide für Museen ohne Internet?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq5" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead5" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Teilweise. Nubart GUIDE AI erkennt Exponate auf dem Smartphone des Besuchers. Um die Erzählung zu laden, braucht der Guide jedoch Mobilfunk oder WLAN in den Ausstellungsräumen. Die klassischen Tracks eines bestehenden Nubart GUIDE funktionieren auch offline.</p>
                         </div>
                     </div>
                 </div>

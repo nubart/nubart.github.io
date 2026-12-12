@@ -35,7 +35,7 @@
       "name": "How does an AI museum audio guide recognise an object?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Nubart GUIDE AI, the visitor points the phone camera at the object or its label. Nubart GUIDE AI first compares the image with objects likely to be nearby, can read labels and inventory numbers, uses discreet markers for very small objects such as coins, and asks the visitor to choose when it is not sure. Visitors never have to share their location."
+        "text": "In Nubart GUIDE AI, the visitor points the phone camera at the object or its label. Recognition runs in the browser on the phone, and the camera image is never uploaded. Nubart GUIDE AI first compares the image with objects likely to be nearby, can read labels and inventory numbers, uses discreet markers for very small objects such as coins, and asks the visitor to choose when it is not sure. Visitors never have to share their location."
       }
     },
     {
@@ -84,6 +84,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nubart GUIDE AI is not a chatbot. Visitors do not type questions. They point the camera at an object and hear a short narration based on the museum's approved sources. Each narration is written once and kept, so curators can read and change exactly what visitors hear."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an AI audio guide send visitors' camera images to the cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nubart GUIDE AI downloads a compact recognition model to the visitor's phone and recognises objects directly in the browser. The camera image is never uploaded, so no photos of objects or of other visitors leave the device. Visitors do not need an account and never have to share their location. All other data is processed by Nubart GUIDE AI on servers in the EU, in line with the GDPR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why would visitors use a museum's AI guide instead of ChatGPT or Google Lens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A general AI app answers with information found across the internet, which is often generic and sometimes wrong. Nubart GUIDE AI tells the story the museum's curators have built, using only the museum's approved sources, and says so when a detail is not covered. Visitors also keep every object they discover in a personal collection, linked to their Nubart card. And unlike a general AI app, Nubart GUIDE AI can earn revenue for the museum through Nubart cards."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an AI museum audio guide work without internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Partly. Nubart GUIDE AI recognises objects on the visitor's phone, but loading the narration needs mobile or Wi-Fi coverage in the exhibition rooms. The human-made tracks in an existing Nubart GUIDE also work offline."
       }
     }
   ]
@@ -159,7 +183,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ki.html" hreflang="de" />
     <link rel="alternate" href="https://www.nubart.eu/de/audioguides/nubart-guide-ki.html" hreflang="de-ch" />
     <link rel="alternate" href="https://www.nubart.eu/es/audioguias/nubart-guide-con-inteligencia-artificial.html" hreflang="es" />
-    <link rel="alternate" href="https://www.nubart.eu/fr/audioguide/nubart-guide-ia.html" hreflang="fr" />
+    <link rel="alternate" href="https://www.nubart.eu/fr/audioguide/nubart-guide-avec-ia.html" hreflang="fr" />
 
     <!-- OpenGraph for LinkedIn -->
     <meta property="og:title" content="Nubart GUIDE AI: An Audio Guide for Every Exhibit" />
@@ -358,7 +382,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <article class="nb-card">
                     <span class="nb-card__badge"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone"/></svg></span>
                     <h2 class="nb-card__title">No app, no account</h2>
-                    <p>Opened in the browser with a Nubart card. Visitors never have to share their location.</p>
+                    <p>Opened in the browser with a Nubart card. No location needed, and camera images never leave the phone.</p>
                 </article>
             </div>
         </div>
@@ -420,6 +444,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="gai-col-side">
                     <h3 class="nb-card__title">How the guide recognises an object</h3>
                     <ul class="gai-checks">
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Recognition runs in the visitor's browser. The guide downloads a compact recognition model to the phone, so the camera image is never uploaded and no photos of objects or of other visitors leave the device.</span></li>
+                        <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>During setup, every object is captured on site from the heights at which visitors see it, including from a wheelchair or at a child's height.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>It compares the camera image with objects likely to be near the visitor, for example in the room where they last scanned an object.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>It can read an object's label or inventory number.</span></li>
                         <li><i class="bi bi-check-lg" aria-hidden="true"></i><span>Very small objects, such as coins, can carry a discreet marker to help identify them.</span></li>
@@ -616,7 +642,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>One contact person from your curatorial or education team, to answer questions about sources and the pronunciation list</span></li>
                     <li><span class="gai-tick"><i class="bi bi-check-lg" aria-hidden="true"></i></span><span>Good mobile or Wi-Fi coverage in the exhibition rooms</span></li>
                 </ul>
-                <p class="gai-box-note">Object recognition and narration happen online, so the AI layer does not work offline. However, the human-made tracks in an existing Nubart GUIDE can still be used offline.</p>
+                <p class="gai-box-note">Object recognition runs on the phone. To load the narration, the guide needs mobile or Wi-Fi coverage. The human-made tracks in an existing Nubart GUIDE can still be used offline.</p>
             </div>
         </div>
     </section>
@@ -708,6 +734,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div id="gaiFaq2" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead2" data-bs-parent="#gaiFaq">
                         <div class="accordion-body">
                             <p>No. Visitors do not type questions. They point the camera at an object and hear a short narration based on your sources. Each narration is written once and kept, so your curators can read and change exactly what visitors hear.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq3" aria-expanded="false" aria-controls="gaiFaq3">
+                            <span class="nb-accordion__label">Does an AI audio guide send visitors' camera images to the cloud?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq3" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead3" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>No. Nubart GUIDE AI downloads a compact recognition model to the visitor's phone and recognises objects directly in the browser. The camera image is never uploaded, so no photos of objects or of other visitors leave the device. Visitors do not need an account and never have to share their location. All other data is processed by Nubart GUIDE AI on servers in the EU, in line with the GDPR.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq4" aria-expanded="false" aria-controls="gaiFaq4">
+                            <span class="nb-accordion__label">Why would visitors use a museum's AI guide instead of ChatGPT or Google Lens?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq4" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead4" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>A general AI app answers with information found across the internet, which is often generic and sometimes wrong. Nubart GUIDE AI tells the story the museum's curators have built, using only the museum's approved sources, and says so when a detail is not covered. Visitors also keep every object they discover in a personal collection, linked to their Nubart card. And unlike a general AI app, Nubart GUIDE AI can earn revenue for the museum through Nubart cards.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header" id="gaiFaqHead5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gaiFaq5" aria-expanded="false" aria-controls="gaiFaq5">
+                            <span class="nb-accordion__label">Does an AI museum audio guide work without internet?</span>
+                        </button>
+                    </h3>
+                    <div id="gaiFaq5" class="accordion-collapse collapse" aria-labelledby="gaiFaqHead5" data-bs-parent="#gaiFaq">
+                        <div class="accordion-body">
+                            <p>Partly. Nubart GUIDE AI recognises objects on the visitor's phone, but loading the narration needs mobile or Wi-Fi coverage in the exhibition rooms. The human-made tracks in an existing Nubart GUIDE also work offline.</p>
                         </div>
                     </div>
                 </div>
