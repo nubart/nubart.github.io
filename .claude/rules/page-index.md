@@ -543,10 +543,10 @@
 - FR: fr/audioguide/conditions-generales-service.html
 - JA: ja/audio-guides/terms-conditions.html
 - NL: nl/audiogidsen/algemene-voorwaarden.html
+- PT-BR: pt-br/audioguia/condicoes-gerais-de-servico.html (2026-12-21, AI-translated from ES; Brazil contracts via Digital Tangible SL)
 - PL: (still pending)
 - HE: (still pending)
 - BG: (still pending)
-- PT-BR: (still pending)
 
 **Multimedia features:**
 - EN: audio-guides/multimedia-features.html
