@@ -10,9 +10,9 @@
                     <details name="nb-site-navigation">
                         <summary>מוצרים <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#chevron-down"/></svg></summary>
                         <ul class="nb-site-nav__panel" role="list">
-                            <li><a href="{{root}}he/audio-guides/"{{current_guide}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong><small>סיורי אודיו עצמאיים מבוססי QR (PWA)</small></span></a></li>
-                            <li><a href="{{root}}he/ai-simultaneous-interpretation/"{{current_translate}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong><small>תרגום סימולטני מבוסס AI בזמן אמת לאירועים שלכם</small></span></a></li>
-                            <li><a href="{{root}}sync/"{{current_sync}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong><small>קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם</small></span></a></li>
+                            <li><a href="{{root}}he/audio-guides/"{{current_guide}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#headphones"/></svg><span><strong>Nubart GUIDE</strong> <small>סיורי אודיו עצמאיים מבוססי QR (PWA)</small></span></a></li>
+                            <li><a href="{{root}}he/ai-simultaneous-interpretation/"{{current_translate}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#translate"/></svg><span><strong>Nubart TRANSLATE</strong> <small>תרגום סימולטני מבוסס AI בזמן אמת לאירועים שלכם</small></span></a></li>
+                            <li><a href="{{root}}sync/"{{current_sync}}><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="{{root}}assets/img/icons/nubart-icons.svg#person-video3"/></svg><span><strong>Nubart SYNC</strong> <small>קוד QR להזרמת אודיו רב-לשוני של הסרטונים שלכם באתר בסנכרון מושלם</small></span></a></li>
                         </ul>
                     </details>
                 </li>
