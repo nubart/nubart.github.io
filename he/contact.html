@@ -11,30 +11,28 @@
     <!-- Structured data -->
 
     <script type="application/ld+json">
-
-        {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@id": "https://www.nubart.eu/he/",
-                        "name": "Nubart"
-                    }
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "item": {
-                        "@id": "https://www.nubart.eu/he/contact.html",
-                        "name": "איש קשר"
-                    }
-                }
-            ]
-        }
-
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ContactPage",
+                "@id": "https://www.nubart.eu/he/contact.html#webpage",
+                "url": "https://www.nubart.eu/he/contact.html",
+                "name": "צור קשר עם Nubart",
+                "inLanguage": "he",
+                "dateModified": "2026-12-31",
+                "breadcrumb": {"@id": "https://www.nubart.eu/he/contact.html#breadcrumb"}
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://www.nubart.eu/he/contact.html#breadcrumb",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Nubart", "item": "https://www.nubart.eu/he/"},
+                    {"@type": "ListItem", "position": 2, "name": "צור קשר", "item": "https://www.nubart.eu/he/contact.html"}
+                ]
+            }
+        ]
+    }
     </script>
 
     <!-- End Structured data -->
@@ -61,10 +59,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <!-- 3. Cookie consent config (MOVED HERE) -->
     <script type="module" src="/js/cookieconsent-config.js"></script>
 
-    <title>צור קשר | נוברט עברית</title>
+    <title>צור קשר | Nubart עברית</title>
 
     <meta name="description"
-          content="צור קשר. נשמח לשמוע על הפרויקט שלך ולייעץ לך על האפשרויות הרבות שנובארט יכולה להציע לך.">
+          content="צור קשר. נשמח לשמוע על הפרויקט שלכם ולייעץ לכם לגבי האפשרויות הרבות ש-Nubart יכולה להציע לכם.">
     <meta name="author" content="Nubart">
 
     <!-- hreflang -->
@@ -136,29 +134,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <section class="nb-section nb-section--tint nb-inner-intro" aria-labelledby="nb-contact-title">
         <div class="nb-wrap">
             <nav class="nb-breadcrumb" aria-label="נתיב ניווט">
-                <a class="nb-link" href="./">בַּיִת</a>
+                <a class="nb-link" href="./">דף הבית</a>
                 <svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#chevron-right"/></svg>
                 <span aria-current="page">צור קשר</span>
             </nav>
-            <h1 class="nb-title nb-title--display" id="nb-contact-title">צור קשר עם נובארט</h1>
+            <h1 class="nb-title nb-title--display" id="nb-contact-title">צור קשר עם Nubart</h1>
         </div>
     </section>
 
-    <section class="nb-section" id="contact-direct" aria-label="צור קשר עם נובארט">
+    <section class="nb-section" id="contact-direct" aria-label="צור קשר עם Nubart">
         <div class="nb-wrap">
             <div class="nb-grid nb-grid--three nb-contact__grid">
                 <article class="nb-card">
-                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg></span><span>דואר אלקטרוני:</span></h3>
-                    <div class="nb-actions"><a class="nb-button" role="button" href="mailto:info@nubart.eu" target="_blank" rel="noopener">כתוב לנו</a></div>
+                    <h2 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg></span><span>דואר אלקטרוני:</span></h2>
+                    <p><a class="nb-link" href="mailto:info@nubart.eu">info@nubart.eu</a></p>
                 </article>
                 <article class="nb-card">
-                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg></span><span>ייצוג בישראל:</span></h3>
+                    <h2 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#envelope"/></svg></span><span>ייצוג בישראל:</span></h2>
                     <p><a class="nb-link" href="mailto:udi.landau@nubart.eu">udi.landau@nubart.eu</a></p>
                 </article>
                 <article class="nb-card">
-                    <h3 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone"/></svg></span><span>טלפון:</span></h3>
-                    <p><strong>ישראל:</strong> <span dir="ltr">+972-54-4697447</span><br>
-                       <strong>האיחוד האירופי, בריטניה ואסיה:</strong> <span dir="ltr">+49 (0)30 216 02 001</span></p>
+                    <h2 class="nb-card__title nb-contact__card-title"><span class="nb-card__badge nb-card__badge--inline"><svg class="nb-icon" aria-hidden="true" focusable="false"><use href="../assets/img/icons/nubart-icons.svg#phone"/></svg></span><span>טלפון:</span></h2>
+                    <p><strong>ישראל:</strong> <a class="nb-link nb-contact__phone" dir="ltr" href="tel:+972544697447">+972-54-4697447</a><br>
+                       <strong>האיחוד האירופי, בריטניה ואסיה:</strong> <a class="nb-link nb-contact__phone" dir="ltr" href="tel:+493021602001">+49 (0)30 216 02 001</a></p>
                 </article>
             </div>
         </div>
